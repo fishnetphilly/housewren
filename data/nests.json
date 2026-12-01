@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T19:06:13-05:00",
+ "generated_at": "2026-12-01T08:00:03-05:00",
  "last_check": {
-  "finished_at": "2026-11-30T19:06:12-05:00",
+  "finished_at": "2026-12-01T08:00:02-05:00",
   "outcome": "reauthorize",
   "message": "Scheduled checks are not authorized yet, so nothing was read. Run 'Authorize scheduled checks' once (house_wren_check.py --authorize).",
   "new": 0
