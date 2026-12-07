@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T08:00:25-05:00",
+ "generated_at": "2026-12-07T18:00:13-05:00",
  "last_check": {
-  "finished_at": "2026-12-07T08:00:16-05:00",
+  "finished_at": "2026-12-07T18:00:13-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 14
+  "new": 12
  },
  "nests": [
   {
@@ -5695,6 +5695,29 @@
    "first_seen": "2026-11-15T21:16:55-05:00"
   },
   {
+   "id": "cl:6aCnFB6XWrC8TEGLD23A4m",
+   "url": "https://www.craigslist.org/view/d/thorndale-bed-25-bath-townhome-with/6aCnFB6XWrC8TEGLD23A4m",
+   "title": "3 Bed/2.5 Bath Townhome With Attached One Car Garage!!",
+   "price": 2650,
+   "bedrooms": 3,
+   "sqft": 1800,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-07T18:00:13-05:00"
+  },
+  {
    "id": "cl:w6uj9qYPrmsDBPUYot2Q1s",
    "url": "https://www.craigslist.org/view/d/thorndale-bed-25-bath-townhome-with/w6uj9qYPrmsDBPUYot2Q1s",
    "title": "3 Bed/2.5 Bath Townhome With Attached One Car Garage!!",
@@ -5739,6 +5762,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
+  },
+  {
+   "id": "cl:hj3UkdvE9h87mt3DZDycU3",
+   "url": "https://www.craigslist.org/view/d/thorndale-end-unit-bed-25-bath-townhome/hj3UkdvE9h87mt3DZDycU3",
+   "title": "END UNIT 3 Bed, 2.5 Bath Townhome W/Garage and Walkout Basement!",
+   "price": 2800,
+   "bedrooms": 3,
+   "sqft": 2005,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-07T18:00:13-05:00"
   },
   {
    "id": "cl:utWnrYgUFmpRcTKjZuWBBp",
@@ -6145,6 +6191,30 @@
    "odd_price": false,
    "duplicate": true,
    "first_seen": "2026-11-23T18:00:13-05:00"
+  },
+  {
+   "id": "cl:3PCWd22KW5JzYuT2CzvuWM",
+   "url": "https://www.craigslist.org/view/d/silverdale-bedroom-and-sharing-large/3PCWd22KW5JzYuT2CzvuWM",
+   "title": "Bedroom and Sharing Large Luxury Upscale House/Quite Neighborhood",
+   "price": 950,
+   "bedrooms": 4,
+   "sqft": 2400,
+   "location": "Perkasie Hilltown / Dublin",
+   "type": "room",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T18:00:13-05:00"
   },
   {
    "id": "cl:8m6AZKZWhVHwzCfpT4kdEQ",
@@ -6817,6 +6887,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-25T08:00:14-05:00"
+  },
+  {
+   "id": "cl:93p2kVdPnPG79bGVAGF7MY",
+   "url": "https://www.craigslist.org/view/d/media-one-bedroom-garage-apartment-for/93p2kVdPnPG79bGVAGF7MY",
+   "title": "One bedroom Garage Apartment for rent",
+   "price": 1250,
+   "bedrooms": 1,
+   "sqft": 850,
+   "location": "Rose Valley",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T18:00:13-05:00"
   },
   {
    "id": "cl:dcJdbuExA4kzSFjG4kD8FM",
@@ -7683,6 +7777,30 @@
    "first_seen": "2026-11-18T20:46:27-05:00"
   },
   {
+   "id": "cl:tUtGR3B8jhYj8WyazHQswN",
+   "url": "https://www.craigslist.org/view/d/thorndale-huge-bed-apartment-with-huge/tUtGR3B8jhYj8WyazHQswN",
+   "title": "HUGE 1 Bed Apartment With HUGE Kitchen!!!",
+   "price": 1925,
+   "bedrooms": 1,
+   "sqft": 910,
+   "location": "Thorndale",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-07T18:00:13-05:00"
+  },
+  {
    "id": "cl:8FiqbtBQcPvcBnZxZ1eRpC",
    "url": "https://www.craigslist.org/view/d/morrisville-1-on-the-delaware-canal/8FiqbtBQcPvcBnZxZ1eRpC",
    "title": "3/1 on the Delaware Canal with paid utilities",
@@ -7803,6 +7921,30 @@
    "first_seen": "2026-11-24T08:00:16-05:00"
   },
   {
+   "id": "cl:1LSVaPdkn4tHjRiaDyA4xA",
+   "url": "https://www.craigslist.org/view/d/thorndale-2nd-floor-bed-bath-with/1LSVaPdkn4tHjRiaDyA4xA",
+   "title": "2nd Floor 2 Bed, 2 Bath With Balcony and HUGE Kitchen!!!",
+   "price": 2090,
+   "bedrooms": 2,
+   "sqft": 1070,
+   "location": "Thorndale",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-07T18:00:13-05:00"
+  },
+  {
    "id": "cl:61szFbPGd442ekoQrhjm9q",
    "url": "https://www.craigslist.org/view/d/thorndale-2nd-floor-bed-bath-with/61szFbPGd442ekoQrhjm9q",
    "title": "2nd Floor 2 Bed, 2 Bath With Balcony and HUGE Kitchen!!!",
@@ -7851,6 +7993,30 @@
    "first_seen": "2026-11-15T21:16:55-05:00"
   },
   {
+   "id": "cl:qKP92EamywA7tWr8aeEMeg",
+   "url": "https://www.craigslist.org/view/d/thorndale-awesome-balcony-overlooking/qKP92EamywA7tWr8aeEMeg",
+   "title": "Awesome Balcony Overlooking Golf Course!!",
+   "price": 2090,
+   "bedrooms": 2,
+   "sqft": 1070,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-07T18:00:13-05:00"
+  },
+  {
    "id": "cl:8aa7u1NfCUurvQErqudjdB",
    "url": "https://www.craigslist.org/view/d/thorndale-gas-fireplace-surrounded-by/8aa7u1NfCUurvQErqudjdB",
    "title": "Gas Fireplace Surrounded By Built-In Bookshelves!!",
@@ -7873,6 +8039,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
+  },
+  {
+   "id": "cl:8pDwXQP1G4FTk4phmN6ojK",
+   "url": "https://www.craigslist.org/view/d/thorndale-gas-fireplace-surrounded-by/8pDwXQP1G4FTk4phmN6ojK",
+   "title": "Gas Fireplace Surrounded By Built-In Bookshelves!!",
+   "price": 2200,
+   "bedrooms": 2,
+   "sqft": 1170,
+   "location": "Thorndale",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-07T18:00:13-05:00"
   },
   {
    "id": "cl:ev13S8K4Kk8KfgpwaVgPx3",
@@ -7921,6 +8111,54 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T00:18:41-05:00"
+  },
+  {
+   "id": "cl:c2VyVf6o1VjnSQrWy5xBX3",
+   "url": "https://www.craigslist.org/view/d/north-wales-make-yourself-at-home/c2VyVf6o1VjnSQrWy5xBX3",
+   "title": "Make yourself at home! Beautiful 1 bed, 1 bath in North Wales",
+   "price": 2216,
+   "bedrooms": 1,
+   "sqft": 680,
+   "location": "North Wales - Oxford Park",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T18:00:13-05:00"
+  },
+  {
+   "id": "cl:psNG2WfmyhvvTodwXzh1BS",
+   "url": "https://www.craigslist.org/view/d/north-wales-well-equipped-kitchen/psNG2WfmyhvvTodwXzh1BS",
+   "title": "Well-equipped kitchen! Dishwasher included! Hunt Club Apartments",
+   "price": 2216,
+   "bedrooms": 1,
+   "sqft": 680,
+   "location": "North Wales - Oxford Park",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T18:00:13-05:00"
   },
   {
    "id": "cl:tAcxokig4B63VGNX12NmC2",
@@ -9210,236 +9448,6 @@
    "odd_price": false,
    "duplicate": true,
    "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:bcEZULp42GDvrGuDUBhHcK",
-   "url": "https://www.craigslist.org/view/d/wynnewood-updated-ardmore-one-bedroom/bcEZULp42GDvrGuDUBhHcK",
-   "title": "Updated Ardmore One Bedroom Apartment - Central Air, Balcony & Parking",
-   "price": 1895,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "Ardmore",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:hVDv5SDSoHdh9ncAEzGqjL",
-   "url": "https://www.craigslist.org/view/d/king-of-prussia-1bdrm-welcome-home/hVDv5SDSoHdh9ncAEzGqjL",
-   "title": "1bdrm Welcome Home Great Location, Pet Friendly Laundry on Site",
-   "price": 1926,
-   "bedrooms": null,
-   "sqft": null,
-   "location": "King of Prussia",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-26T18:00:12-05:00"
-  },
-  {
-   "id": "cl:2Kqteu9W6HMEW5EKLoFCHr",
-   "url": "https://www.craigslist.org/view/d/west-chester-welcome-to-your-new-bed/2Kqteu9W6HMEW5EKLoFCHr",
-   "title": "Welcome to your new 1 bed, 1 bath! Washer & dryer in unit!",
-   "price": 1931,
-   "bedrooms": 1,
-   "sqft": 842,
-   "location": "West Chester - 1515 Manley Rd",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:aFg3wEu8JkLtoBsKFZVcQ1",
-   "url": "https://www.craigslist.org/view/d/west-chester-spacious-layout-with/aFg3wEu8JkLtoBsKFZVcQ1",
-   "title": "Spacious layout with private washer & dryer! 842 SqFt 1 Bed, 1 Bath",
-   "price": 1931,
-   "bedrooms": 1,
-   "sqft": 842,
-   "location": "West Chester - West Chester",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:gFKSHTWEe2FuAMzGnH73mT",
-   "url": "https://www.craigslist.org/view/d/west-chester-come-tour-our-beautiful/gFKSHTWEe2FuAMzGnH73mT",
-   "title": "Come tour our beautiful 1 bed, 1 bath! Full size washer and dryer!",
-   "price": 1931,
-   "bedrooms": 1,
-   "sqft": 842,
-   "location": "West Chester - The Gateway Apartments",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-25T08:00:14-05:00"
-  },
-  {
-   "id": "cl:s9wpzmG2D9HmaMzKJtd5YK",
-   "url": "https://www.craigslist.org/view/d/west-chester-spacious-layout-with/s9wpzmG2D9HmaMzKJtd5YK",
-   "title": "Spacious layout with private washer & dryer! 842 SqFt 1 Bed, 1 Bath",
-   "price": 1931,
-   "bedrooms": 1,
-   "sqft": 842,
-   "location": "West Chester - West Chester",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:vKiUZNWcbQ7BogpGcno5Qc",
-   "url": "https://www.craigslist.org/view/d/west-chester-come-tour-our-beautiful/vKiUZNWcbQ7BogpGcno5Qc",
-   "title": "Come tour our beautiful 1 bed, 1 bath! Full size washer and dryer!",
-   "price": 1931,
-   "bedrooms": 1,
-   "sqft": 842,
-   "location": "West Chester - West Chester",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:vU676izeNAstQ7q2W8aqE2",
-   "url": "https://www.craigslist.org/view/d/west-chester-welcome-to-your-new-bed/vU676izeNAstQ7q2W8aqE2",
-   "title": "Welcome to your new 1 bed, 1 bath! Washer & dryer in unit!",
-   "price": 1931,
-   "bedrooms": 1,
-   "sqft": 842,
-   "location": "West Chester - West Chester",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-21T11:54:13-05:00"
-  },
-  {
-   "id": "cl:aq5wBFzeEFCgXuEFFyNkzg",
-   "url": "https://www.craigslist.org/view/d/coatesville-come-home-to-millview/aq5wBFzeEFCgXuEFFyNkzg",
-   "title": "Come home to Millview Apartments! Washer/dryer in unit. Tour today!",
-   "price": 1996,
-   "bedrooms": 2,
-   "sqft": 1178,
-   "location": "Coatesville",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-22T17:50:29-05:00"
-  },
-  {
-   "id": "cl:gegDzKNhZn9ynEUNREnLBh",
-   "url": "https://www.craigslist.org/view/d/coatesville-come-home-to-millview/gegDzKNhZn9ynEUNREnLBh",
-   "title": "Come home to Millview Apartments! Washer/dryer in unit. Tour today!",
-   "price": 1996,
-   "bedrooms": 2,
-   "sqft": 1178,
-   "location": "Coatesville",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-21T22:24:19-05:00"
   }
  ]
 }
