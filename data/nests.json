@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T00:18:42-05:00",
+ "generated_at": "2026-12-07T08:00:25-05:00",
  "last_check": {
-  "finished_at": "2026-12-07T00:18:42-05:00",
+  "finished_at": "2026-12-07T08:00:16-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 98
+  "new": 14
  },
  "nests": [
   {
@@ -27,6 +27,27 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-19T19:36:39-05:00"
+  },
+  {
+   "id": "cl:fuHcAYxUAaKGUeaF9Nmhxt",
+   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-br-apartment/fuHcAYxUAaKGUeaF9Nmhxt",
+   "title": "Spacious 2 BR Apartment \u00e2 Parking, Central AC, Washer/Dryer \u00e2 $1,495",
+   "price": 1495,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Northeast Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "Heating",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-07T08:00:14-05:00"
   },
   {
    "id": "cl:h2EZQVY8kPJMr78Yoxyncb",
@@ -3018,6 +3039,30 @@
    "first_seen": "2026-11-07T19:26:00-05:00"
   },
   {
+   "id": "cl:hnPbZQAeFCiaj9PLbWXKRy",
+   "url": "https://www.craigslist.org/view/d/philadelphia-cozy-arden-home-to-share/hnPbZQAeFCiaj9PLbWXKRy",
+   "title": "Cozy Arden home to share",
+   "price": 525,
+   "bedrooms": null,
+   "sqft": null,
+   "location": "2600 Ann St Room 5, Philadelphia, PA",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:13-05:00"
+  },
+  {
    "id": "cl:5HRV4VCakWJAnxgji1sNqM",
    "url": "https://www.craigslist.org/view/d/philadelphia-big-size-room-available/5HRV4VCakWJAnxgji1sNqM",
    "title": "Big size room available for rent",
@@ -3282,6 +3327,54 @@
    "first_seen": "2026-11-15T21:16:55-05:00"
   },
   {
+   "id": "cl:k2J6YHfvnSTDRyUdBidtgA",
+   "url": "https://www.craigslist.org/view/d/philadelphia-charming-bedroom-apartment/k2J6YHfvnSTDRyUdBidtgA",
+   "title": "Charming 1-Bedroom Apartment",
+   "price": 600,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:14-05:00"
+  },
+  {
+   "id": "cl:k763JFpooYkcSN51u4RsY3",
+   "url": "https://www.craigslist.org/view/d/philadelphia-completely-renovated-bed/k763JFpooYkcSN51u4RsY3",
+   "title": "Completely renovated 1 bed 1 bath apartment",
+   "price": 600,
+   "bedrooms": 1,
+   "sqft": 740,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:14-05:00"
+  },
+  {
    "id": "cl:ksapgGoyDyQdxLN2btySNW",
    "url": "https://www.craigslist.org/view/d/philadelphia-housing-near-temple/ksapgGoyDyQdxLN2btySNW",
    "title": "HOUSING NEAR TEMPLE UNIVERSITY (18th and Cecil)",
@@ -3330,6 +3423,30 @@
    "first_seen": "2026-11-25T08:00:14-05:00"
   },
   {
+   "id": "cl:8tR2ZVdGa1ipw2yb5m9Pse",
+   "url": "https://www.craigslist.org/view/d/philadelphia-calm-clean-tidy-non/8tR2ZVdGa1ipw2yb5m9Pse",
+   "title": "Calm clean tidy non-Smoking all utils included",
+   "price": 630,
+   "bedrooms": null,
+   "sqft": null,
+   "location": "2603 N 12th St 1, Philadelphia, PA",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:14-05:00"
+  },
+  {
    "id": "cl:1acpodErSUgRTYpjmU31dV",
    "url": "https://www.craigslist.org/view/d/philadelphia-perfect-for-living/1acpodErSUgRTYpjmU31dV",
    "title": "PERFECT FOR LIVING",
@@ -3376,6 +3493,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-20T12:22:36-05:00"
+  },
+  {
+   "id": "cl:9MKz4PKcy7KSr1rJuHyAdL",
+   "url": "https://www.craigslist.org/view/d/philadelphia-beautiful-and-inviting-two/9MKz4PKcy7KSr1rJuHyAdL",
+   "title": "Beautiful and inviting two-bedroom single-family home",
+   "price": 650,
+   "bedrooms": 2,
+   "sqft": 842,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:14-05:00"
   },
   {
    "id": "cl:bpPhciAUC3dGQGdxwqFeAs",
@@ -3738,6 +3879,54 @@
    "first_seen": "2026-11-17T16:23:59-05:00"
   },
   {
+   "id": "cl:95bQyFtH44FkfaXuQRfkkV",
+   "url": "https://www.craigslist.org/view/d/philadelphia-recently-renovated-bedroom/95bQyFtH44FkfaXuQRfkkV",
+   "title": "Recently renovated 2-bedroom 1.5 bath home",
+   "price": 750,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:14-05:00"
+  },
+  {
+   "id": "cl:dBsHNaQ8nRPPZ1yeHUgeuk",
+   "url": "https://www.craigslist.org/view/d/philadelphia-charming-bed-15-bath-home/dBsHNaQ8nRPPZ1yeHUgeuk",
+   "title": "Charming 2 bed 1.5 bath home",
+   "price": 750,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:14-05:00"
+  },
+  {
    "id": "cl:s8TpghpK16Tk8dBNwz4eSv",
    "url": "https://www.craigslist.org/view/d/philadelphia-find-your-happy-place/s8TpghpK16Tk8dBNwz4eSv",
    "title": "Find Your Happy Place \u00e2 Apartment for Rent!",
@@ -4026,6 +4215,30 @@
    "first_seen": "2026-11-26T08:00:15-05:00"
   },
   {
+   "id": "cl:oVTMrZ5UnB9PHTTk4xkBUH",
+   "url": "https://www.craigslist.org/view/d/philadelphia-beautiful-bedroom-bathroom/oVTMrZ5UnB9PHTTk4xkBUH",
+   "title": "**Beautiful 1 Bedroom, 1 Bathroom Apartment with Natural Light**",
+   "price": 800,
+   "bedrooms": 1,
+   "sqft": 796,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:14-05:00"
+  },
+  {
    "id": "cl:om5CFQ1L9B5ms1fFvEDmKg",
    "url": "https://www.craigslist.org/view/d/philadelphia-lovely-apartment-featuring/om5CFQ1L9B5ms1fFvEDmKg",
    "title": "+++Lovely Apartment Featuring Bright Natural Light+++",
@@ -4168,6 +4381,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-26T08:00:15-05:00"
+  },
+  {
+   "id": "cl:9sQ7UcyZA6R6aHeKeDY8iv",
+   "url": "https://www.craigslist.org/view/d/philadelphia-bright-modern-2br-1ba/9sQ7UcyZA6R6aHeKeDY8iv",
+   "title": "Bright & Modern 2BR/1BA Apartment in Philadelphia",
+   "price": 850,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "1609 N 16th St, # A9, Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:14-05:00"
   },
   {
    "id": "cl:fYxEgj6hG2EuhobPDv1iPn",
@@ -4770,6 +5007,30 @@
    "first_seen": "2026-11-21T22:24:19-05:00"
   },
   {
+   "id": "cl:24YnBZmDpzsGR28JgPNfGf",
+   "url": "https://www.craigslist.org/view/d/philadelphia-two-story-3bed-home-with/24YnBZmDpzsGR28JgPNfGf",
+   "title": "Two Story 3Bed Home With Fromt Porch",
+   "price": 1200,
+   "bedrooms": 3,
+   "sqft": 1030,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:14-05:00"
+  },
+  {
    "id": "cl:2AB27DaGCcbujpzWsT8bME",
    "url": "https://www.craigslist.org/view/d/philadelphia-brewerytown-furnished/2AB27DaGCcbujpzWsT8bME",
    "title": "Brewerytown Furnished Rental \u00e2 3 Bedrooms, 2 Bathrooms & Backyard",
@@ -4840,6 +5101,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-25T18:00:13-05:00"
+  },
+  {
+   "id": "cl:ox73phzDgAsJyAeMJ9bm9m",
+   "url": "https://www.craigslist.org/view/d/philadelphia-two-story-philadelphia/ox73phzDgAsJyAeMJ9bm9m",
+   "title": "Two Story Philadelphia 3Bed Home",
+   "price": 1200,
+   "bedrooms": 3,
+   "sqft": 1030,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:14-05:00"
   },
   {
    "id": "cl:qWrpA7fLiYdTXyebF5UmvR",
@@ -7278,6 +7563,30 @@
    "first_seen": "2026-11-19T19:36:39-05:00"
   },
   {
+   "id": "cl:73FiPC6MiYApSjBqG4mjPi",
+   "url": "https://www.craigslist.org/view/d/kapolei-completely-remodeled-bed-1bath/73FiPC6MiYApSjBqG4mjPi",
+   "title": "Completely Remodeled 2-Bed, 1Bath Apartment | Brand-New Everything",
+   "price": 1850,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Kapolei, HI",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T08:00:14-05:00"
+  },
+  {
    "id": "cl:fMTEB7RmPePdzEg8KbFyGC",
    "url": "https://www.craigslist.org/view/d/gwynedd-celebrate-space-and-comfort-in/fMTEB7RmPePdzEg8KbFyGC",
    "title": "Celebrate space and comfort in our 1 BR.",
@@ -9131,317 +9440,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-21T22:24:19-05:00"
-  },
-  {
-   "id": "cl:5Kq9Bxz52anpD3EUmmJYHq",
-   "url": "https://www.craigslist.org/view/d/jenkintown-story-townhousefenced-yard/5Kq9Bxz52anpD3EUmmJYHq",
-   "title": "3 STORY TOWNHOUSE,FENCED YARD BASEMNT AND CARPORT",
-   "price": 2795,
-   "bedrooms": 3,
-   "sqft": 1816,
-   "location": "JENKINTOWN",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:tqKibYaLmueYMDAMyrs9wv",
-   "url": "https://www.craigslist.org/view/d/warminster-helping-ladies-in-need-queen/tqKibYaLmueYMDAMyrs9wv",
-   "title": "Helping Ladies In Need Queen Bed & Couch Large Apt. Living Room",
-   "price": 1,
-   "bedrooms": null,
-   "sqft": 550,
-   "location": "Warminster,PA",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": true,
-   "duplicate": false,
-   "first_seen": "2026-11-07T19:26:00-05:00"
-  },
-  {
-   "id": "cl:eSHPUCAqQEUJBBRtNwuZ9e",
-   "url": "https://www.craigslist.org/view/d/dublin-looking-for-female-roommate/eSHPUCAqQEUJBBRtNwuZ9e",
-   "title": "looking for a female roommate",
-   "price": 100,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "doylestown area",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": true,
-   "duplicate": false,
-   "first_seen": "2026-11-18T20:46:27-05:00"
-  },
-  {
-   "id": "cl:hyLtf94C7PbCidiksLPSey",
-   "url": "https://www.craigslist.org/view/d/dublin-looking-for-female-rooomate/hyLtf94C7PbCidiksLPSey",
-   "title": "looking for a female rooomate",
-   "price": 100,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "doylestown area",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": true,
-   "duplicate": false,
-   "first_seen": "2026-11-24T18:00:13-05:00"
-  },
-  {
-   "id": "cl:k5seRriV3Us3kZdyKzK6dS",
-   "url": "https://www.craigslist.org/view/d/dublin-looking-for-mid-aged-female/k5seRriV3Us3kZdyKzK6dS",
-   "title": "looking for a mid aged female roommate",
-   "price": 100,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "bucks county",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": true,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:gYkwLMR89QfBkaK73EYjhU",
-   "url": "https://www.craigslist.org/view/d/bristol-room-and-lift-for-rent/gYkwLMR89QfBkaK73EYjhU",
-   "title": "Room and lift for rent",
-   "price": 120,
-   "bedrooms": 3,
-   "sqft": null,
-   "location": "Bristol",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": true,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:87dYaBgqiSQ4tnThki28gn",
-   "url": "https://www.craigslist.org/view/d/bensalem-yoga-included-in-rent/87dYaBgqiSQ4tnThki28gn",
-   "title": "Yoga included in rent!",
-   "price": 200,
-   "bedrooms": 5,
-   "sqft": null,
-   "location": "Bensalem",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-20T12:22:36-05:00"
-  },
-  {
-   "id": "cl:o4Akt1uwjGPyFuAHeDAPxS",
-   "url": "https://www.craigslist.org/view/d/bensalem-rooms-for-rent/o4Akt1uwjGPyFuAHeDAPxS",
-   "title": "Rooms for rent",
-   "price": 200,
-   "bedrooms": 5,
-   "sqft": null,
-   "location": "Bensalem",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-25T18:00:13-05:00"
-  },
-  {
-   "id": "cl:gP8a9vzecDJWhY9XCPUJpB",
-   "url": "https://www.craigslist.org/view/d/glenside-furnished-master-bedroom-with/gP8a9vzecDJWhY9XCPUJpB",
-   "title": "Furnished Master Bedroom with Private Bathroom \u00e2 $500/mo, Glenside",
-   "price": 500,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "Glenside",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-17T16:23:59-05:00"
-  },
-  {
-   "id": "cl:jdyFhEWKooKuMdSY1GUmM6",
-   "url": "https://www.craigslist.org/view/d/west-chester-private-room-with-private/jdyFhEWKooKuMdSY1GUmM6",
-   "title": "Private room with private bath in excellent location",
-   "price": 550,
-   "bedrooms": 1,
-   "sqft": 209,
-   "location": "Chadds Ford PA",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-07T19:26:00-05:00"
-  },
-  {
-   "id": "cl:qXUtVdJuLSxkVDQVhCbyQU",
-   "url": "https://www.craigslist.org/view/d/drexel-hill-private-bedroom-in-quiet/qXUtVdJuLSxkVDQVhCbyQU",
-   "title": "Private Bedroom in a Quiet and Comfortable Setting",
-   "price": 580,
-   "bedrooms": null,
-   "sqft": null,
-   "location": "Drexel Hill",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:2hkcFEvE4Nab1WJTrDzC3i",
-   "url": "https://www.craigslist.org/view/d/philadelphia-female-only-cozy-private/2hkcFEvE4Nab1WJTrDzC3i",
-   "title": "***Female Only Cozy Private Room in Lansdale PA***",
-   "price": 700,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "Philadelphia",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:8FQGMSpdwmJg9MFQcPKFNK",
-   "url": "https://www.craigslist.org/view/d/chester-springs-private-room-for-rent/8FQGMSpdwmJg9MFQcPKFNK",
-   "title": "private room for rent",
-   "price": 750,
-   "bedrooms": 3,
-   "sqft": 100,
-   "location": "Chester Springs",
-   "type": "room",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-07T19:26:00-05:00"
   }
  ]
 }
