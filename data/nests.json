@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T18:00:13-05:00",
+ "generated_at": "2026-12-08T08:00:54-05:00",
  "last_check": {
-  "finished_at": "2026-12-07T18:00:13-05:00",
+  "finished_at": "2026-12-08T08:00:53-05:00",
   "outcome": "ok",
   "message": "finished",
   "new": 12
@@ -729,6 +729,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-16T08:00:14-05:00"
+  },
+  {
+   "id": "cl:i58RwPLtNt5YsH7bPcnmam",
+   "url": "https://www.craigslist.org/view/d/philadelphia-modern-bedroom-bath-home/i58RwPLtNt5YsH7bPcnmam",
+   "title": "Modern 2 bedroom, 1 bath home in the heart of South Philly!",
+   "price": 915,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T08:00:53-05:00"
   },
   {
    "id": "cl:5qqQ3xyB4ayeKdo6MBZ9tk",
@@ -1743,6 +1766,29 @@
    "first_seen": "2026-11-15T21:16:55-05:00"
   },
   {
+   "id": "cl:rjp1MJsYjfu5SWo8fvoxPZ",
+   "url": "https://www.craigslist.org/view/d/philadelphia-brand-new-bedroom-by/rjp1MJsYjfu5SWo8fvoxPZ",
+   "title": "Brand new 2 bedroom by woodcrest Garden$1600",
+   "price": 1575,
+   "bedrooms": 3,
+   "sqft": 1356,
+   "location": "Roxborough",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T08:00:53-05:00"
+  },
+  {
    "id": "cl:m4nnQbcJCvifESrRbmThPc",
    "url": "https://www.craigslist.org/view/d/philadelphia-fresh-bright-great/m4nnQbcJCvifESrRbmThPc",
    "title": "Fresh & Bright, Great Location on Cul-De -Sac Street, Parking!!!!",
@@ -2663,6 +2709,29 @@
    "first_seen": "2026-11-26T08:00:15-05:00"
   },
   {
+   "id": "cl:ce4B4MHNJqNcsonsqWoUFp",
+   "url": "https://www.craigslist.org/view/d/philadelphia-renovated-2br-full-ba/ce4B4MHNJqNcsonsqWoUFp",
+   "title": "Renovated, 2BR/2 Full BA, Spacious Bi-Level Unit, Central H/A,",
+   "price": 3000,
+   "bedrooms": 2,
+   "sqft": 1400,
+   "location": "Old City",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T08:00:53-05:00"
+  },
+  {
    "id": "cl:na3zWDeKPHpVVwgkSzjsyk",
    "url": "https://www.craigslist.org/view/d/philadelphia-br-brand-new-luxury-new/na3zWDeKPHpVVwgkSzjsyk",
    "title": "$3,600 / 5br - BRAND-NEW LUXURY NEW CONSTRUCTION 135 E Springer St, Ph",
@@ -2941,6 +3010,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-07T19:26:00-05:00"
+  },
+  {
+   "id": "cl:bb3X8EhygszNpFJosXTrAp",
+   "url": "https://www.craigslist.org/view/d/philadelphia-furnished-private-room-for/bb3X8EhygszNpFJosXTrAp",
+   "title": "Furnished Private Room for Female Tenant",
+   "price": 500,
+   "bedrooms": null,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T08:00:53-05:00"
   },
   {
    "id": "cl:dVsRUweA343V5ZncsqRzJX",
@@ -4213,6 +4306,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-26T08:00:15-05:00"
+  },
+  {
+   "id": "cl:i9HdLwbrtJGenDzcTQwWxk",
+   "url": "https://www.craigslist.org/view/d/philadelphia-beautifully-remodeled/i9HdLwbrtJGenDzcTQwWxk",
+   "title": "Beautifully remodeled townhouse",
+   "price": 800,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T08:00:53-05:00"
   },
   {
    "id": "cl:oVTMrZ5UnB9PHTTk4xkBUH",
@@ -9332,121 +9449,6 @@
    ],
    "odd_price": false,
    "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:n3AUSCsWB5No1ZbuSyv3kT",
-   "url": "https://www.craigslist.org/view/d/bristol-natural-gas-heat-and-hot-water/n3AUSCsWB5No1ZbuSyv3kT",
-   "title": "@@Natural gas heat and hot water help keep utility costs manageable",
-   "price": 1305,
-   "bedrooms": 2,
-   "sqft": 1100,
-   "location": "Bristol, PA",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-20T12:22:36-05:00"
-  },
-  {
-   "id": "cl:5Ljt8DxH6koqhrQLPtKKzb",
-   "url": "https://www.craigslist.org/view/d/merion-station-garage-free-live-in/5Ljt8DxH6koqhrQLPtKKzb",
-   "title": "Garage Free! - Live in charming Narberth Boro!",
-   "price": 1575,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "Narberth",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-24T08:00:16-05:00"
-  },
-  {
-   "id": "cl:5vepLCm2ArigS2DzYFeoaL",
-   "url": "https://www.craigslist.org/view/d/merion-station-garage-free-live-in/5vepLCm2ArigS2DzYFeoaL",
-   "title": "Garage Free! - Live in charming Narberth Boro!",
-   "price": 1575,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "Narberth",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-18T08:00:19-05:00"
-  },
-  {
-   "id": "cl:3bt1UEMZ1yzTE1JwsX7NeE",
-   "url": "https://www.craigslist.org/view/d/conshohocken-updated-one-bedroom/3bt1UEMZ1yzTE1JwsX7NeE",
-   "title": "Updated One Bedroom Apartment in West Conshohocken - AC & Parking",
-   "price": 1650,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "West Conshohocken",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:f4FcKZftDtcxKx3eUxDn1w",
-   "url": "https://www.craigslist.org/view/d/conshohocken-updated-one-bedroom/f4FcKZftDtcxKx3eUxDn1w",
-   "title": "Updated One Bedroom Apartment in West Conshohocken - AC & Parking",
-   "price": 1650,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "West Conshohocken",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
    "first_seen": "2026-12-07T00:18:41-05:00"
   }
  ]
