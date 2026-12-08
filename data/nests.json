@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T08:00:54-05:00",
+ "generated_at": "2026-12-08T18:00:46-05:00",
  "last_check": {
-  "finished_at": "2026-12-08T08:00:53-05:00",
+  "finished_at": "2026-12-08T18:00:46-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 12
+  "new": 9
  },
  "nests": [
   {
@@ -890,6 +890,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
+  },
+  {
+   "id": "cl:ftkxreHU5n4eRztnek9c1f",
+   "url": "https://www.craigslist.org/view/d/philadelphia-germantown-all-new-must-see/ftkxreHU5n4eRztnek9c1f",
+   "title": "Germantown ALL NEW MUST SEE",
+   "price": 1050,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T18:00:46-05:00"
   },
   {
    "id": "cl:kEUoDM2vbwY2njP2sZ9smx",
@@ -1925,6 +1948,52 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T00:18:41-05:00"
+  },
+  {
+   "id": "cl:oSJ4RRp5akFdf3CBxge8C6",
+   "url": "https://www.craigslist.org/view/d/philadelphia-beautiful-2bed-2bath-for/oSJ4RRp5akFdf3CBxge8C6",
+   "title": "Beautiful 2bed 2bath For Rent!",
+   "price": 1670,
+   "bedrooms": 2,
+   "sqft": 870,
+   "location": "Roxborough",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T18:00:46-05:00"
+  },
+  {
+   "id": "cl:sABfR28hoKJRWUDgu47CVS",
+   "url": "https://www.craigslist.org/view/d/philadelphia-beautiful-2bed-2bath-for/sABfR28hoKJRWUDgu47CVS",
+   "title": "Beautiful 2bed 2bath For Rent!",
+   "price": 1670,
+   "bedrooms": 2,
+   "sqft": 870,
+   "location": "Roxborough",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-08T18:00:46-05:00"
   },
   {
    "id": "cl:2Z6tfmFyevaUaMUmXdUm8g",
@@ -5292,6 +5361,30 @@
    "first_seen": "2026-11-25T18:00:13-05:00"
   },
   {
+   "id": "cl:b1j9VXzW5bZysxmRWXytqn",
+   "url": "https://www.craigslist.org/view/d/philadelphia-spencer-place/b1j9VXzW5bZysxmRWXytqn",
+   "title": "Spencer Place",
+   "price": 1250,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T18:00:46-05:00"
+  },
+  {
    "id": "cl:47cgxjQU7hZb9cg72Qpu2K",
    "url": "https://www.craigslist.org/view/d/philadelphia-special-offering-newly/47cgxjQU7hZb9cg72Qpu2K",
    "title": "SPECIAL OFFERING! newly constructed apartment 2-BR Near SEPTA",
@@ -6094,6 +6187,30 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:s2KzAPkKq7HG92iuEeGYhx",
+   "url": "https://www.craigslist.org/view/d/media-happy-home-clean-quiet-safe-room/s2KzAPkKq7HG92iuEeGYhx",
+   "title": "Happy home- Clean quiet, safe room in a cute walkable town!",
+   "price": 600,
+   "bedrooms": 4,
+   "sqft": null,
+   "location": "Media",
+   "type": "room",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-08T18:00:46-05:00"
+  },
+  {
    "id": "cl:xtKD6rdoAgQoTpayMiv5Y2",
    "url": "https://www.craigslist.org/view/d/media-happy-home-clean-quiet-safe-room/xtKD6rdoAgQoTpayMiv5Y2",
    "title": "Happy home- Clean quiet, safe room in a cute walkable town!",
@@ -6380,6 +6497,54 @@
    "odd_price": false,
    "duplicate": true,
    "first_seen": "2026-11-25T18:00:13-05:00"
+  },
+  {
+   "id": "cl:enc7ZFgt6ZoXfEp6nuMMx3",
+   "url": "https://www.craigslist.org/view/d/aston-dont-miss-your-chance-to-see-this/enc7ZFgt6ZoXfEp6nuMMx3",
+   "title": "Dont miss your chance to see this cutie!",
+   "price": 980,
+   "bedrooms": 3,
+   "sqft": 1050,
+   "location": "Aston, PA",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T18:00:46-05:00"
+  },
+  {
+   "id": "cl:ihDtqPujbmQDqo2QgSKcfP",
+   "url": "https://www.craigslist.org/view/d/aston-perfect-place-to-plant-roots/ihDtqPujbmQDqo2QgSKcfP",
+   "title": "Perfect place to plant \u00f0 \u00aa\u00b4 \u00f0 \u00b1 Roots",
+   "price": 980,
+   "bedrooms": 3,
+   "sqft": 1050,
+   "location": "Aston, PA",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T18:00:46-05:00"
   },
   {
    "id": "cl:aSvg7MmdpMR3ukTZpCA6o6",
@@ -8374,6 +8539,30 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:vySyqqEGBVzCTwiYt5t9gi",
+   "url": "https://www.craigslist.org/view/d/north-wales-the-essence-of-graceful/vySyqqEGBVzCTwiYt5t9gi",
+   "title": "The essence of graceful living",
+   "price": 2301,
+   "bedrooms": 2,
+   "sqft": 1048,
+   "location": "North Wales - Oxford Park",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T18:00:46-05:00"
+  },
+  {
    "id": "cl:adDfYnSxGz2bALvJmy1btM",
    "url": "https://www.craigslist.org/view/d/north-wales-ask-about-our-furnished/adDfYnSxGz2bALvJmy1btM",
    "title": "Ask about our furnished units! You'll love our apartment homes!",
@@ -9190,6 +9379,30 @@
    "first_seen": "2026-11-25T08:00:14-05:00"
   },
   {
+   "id": "cl:FkOUyjjz8RG5XtqOc0L7hg",
+   "url": "https://www.craigslist.org/view/d/philadelphia-newly-remodel/FkOUyjjz8RG5XtqOc0L7hg",
+   "title": "$1700.00 - 3br - 1300ft2 - Newly Remodel",
+   "price": null,
+   "bedrooms": null,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-08T18:00:46-05:00"
+  },
+  {
    "id": "cl:RL6JZJbf8RGGptkhr8lIiA",
    "url": "https://www.craigslist.org/view/d/philadelphia-peridot-suite-furnished/RL6JZJbf8RGGptkhr8lIiA",
    "title": "$1150.00 - 1br - Peridot Suite (Furnished Private Room)",
@@ -9236,220 +9449,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:aHmadLbi8RG8H4fjx81UXQ",
-   "url": "https://www.craigslist.org/view/d/immaculata-upgraded-and-fresh/aHmadLbi8RG8H4fjx81UXQ",
-   "title": "$2775.00 - 3br - 1300ft2 - Upgraded and Fresh",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-18T08:00:19-05:00"
-  },
-  {
-   "id": "cl:ntltHePp8RGwgeNbkFiMJQ",
-   "url": "https://www.craigslist.org/view/d/philadelphia-selenite/ntltHePp8RGwgeNbkFiMJQ",
-   "title": "$1295.00 - 1br - Selenite",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-27T08:00:15-05:00"
-  },
-  {
-   "id": "cl:oPqZgvzp8RGqeP",
-   "url": "https://www.craigslist.org/view/d/philadelphia-obsidian/oPqZgvzp8RGqeP",
-   "title": "$1445.00 - 1br - Obsidian",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-27T08:00:15-05:00"
-  },
-  {
-   "id": "cl:wEw2Arzi8RGQrvGDmSam8w",
-   "url": "https://www.craigslist.org/view/d/philadelphia-frame-factory-lofts/wEw2Arzi8RGQrvGDmSam8w",
-   "title": "$1295.00 - 950ft2 - Frame Factory Lofts",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-18T08:00:19-05:00"
-  },
-  {
-   "id": "cl:wPCT3SsNnMLDUKeBRWVPf1",
-   "url": "https://www.craigslist.org/view/d/croydon-roommate-wanted/wPCT3SsNnMLDUKeBRWVPf1",
-   "title": "Roommate wanted",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
-   "type": "room",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-21T22:24:19-05:00"
-  },
-  {
-   "id": "cl:zkudk5Dl8RGFt",
-   "url": "https://www.craigslist.org/view/d/philadelphia-safe-space-tailored/zkudk5Dl8RGFt",
-   "title": "$770.00 - 1br - Safe Space: Tailored Housing for professionals on the move",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-21T11:54:13-05:00"
-  },
-  {
-   "id": "cl:zv6tPZff8RGRAsxUitoTbw",
-   "url": "https://www.craigslist.org/view/d/philadelphia-carnelian/zv6tPZff8RGRAsxUitoTbw",
-   "title": "$1295.00 - 1br - Carnelian",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:9mpwrSMTbVGvF1d3Q4VLDD",
-   "url": "https://www.craigslist.org/view/d/upper-darby-studio-apartment-in-unit/9mpwrSMTbVGvF1d3Q4VLDD",
-   "title": "Studio Apartment- in unit washer and dryer",
-   "price": 713,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "Upper Darby, PA",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:cRVpGw3e3iYACxYzSmcZm5",
-   "url": "https://www.craigslist.org/view/d/upper-darby-studio-apartment-in-unit/cRVpGw3e3iYACxYzSmcZm5",
-   "title": "Studio Apartment- in unit washer and dryer",
-   "price": 713,
-   "bedrooms": 1,
-   "sqft": 432,
-   "location": "Upper Darby, PA",
-   "type": "entire",
-   "area": "outside",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
   }
  ]
 }
