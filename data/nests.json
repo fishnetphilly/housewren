@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T18:00:46-05:00",
+ "generated_at": "2026-12-09T18:00:34-05:00",
  "last_check": {
-  "finished_at": "2026-12-08T18:00:46-05:00",
+  "finished_at": "2026-12-09T18:00:33-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 9
+  "new": 5
  },
  "nests": [
   {
@@ -6571,6 +6571,30 @@
    "first_seen": "2026-11-21T11:54:13-05:00"
   },
   {
+   "id": "cl:tvCPP7wCLQUnvhFqe7XeGM",
+   "url": "https://www.craigslist.org/view/d/southampton-apt-bedroom-bathroom/tvCPP7wCLQUnvhFqe7XeGM",
+   "title": "*Apt. 1 bedroom + bathroom + kitchen / private property/ Available Now",
+   "price": 1000,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Churchville, Richboro , Buck county",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-09T18:00:33-05:00"
+  },
+  {
    "id": "cl:fPfHCbLufxBojaHADzSVTh",
    "url": "https://www.craigslist.org/view/d/glenolden-natural-brightness-enhances/fPfHCbLufxBojaHADzSVTh",
    "title": "Natural brightness enhances every daily activity",
@@ -7891,30 +7915,6 @@
    "first_seen": "2026-11-18T08:00:19-05:00"
   },
   {
-   "id": "cl:t325eu5Y7ZWe1riVdRcbFH",
-   "url": "https://www.craigslist.org/view/d/upper-darby-duplex-house-for-rent-near/t325eu5Y7ZWe1riVdRcbFH",
-   "title": "Duplex house for rent near 69th Street",
-   "price": 1800,
-   "bedrooms": 3,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
    "id": "cl:at5XQiKBM4k37uQbSRjJfh",
    "url": "https://www.craigslist.org/view/d/hatboro-renovated-bedroom-in-beautiful/at5XQiKBM4k37uQbSRjJfh",
    "title": "Renovated 2 Bedroom in Beautiful Community with Amazing Reviews",
@@ -8105,6 +8105,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T00:18:41-05:00"
+  },
+  {
+   "id": "cl:t325eu5Y7ZWe1riVdRcbFH",
+   "url": "https://www.craigslist.org/view/d/upper-darby-duplex-house-for-rent-near/t325eu5Y7ZWe1riVdRcbFH",
+   "title": "Duplex house for rent near 69th Street",
+   "price": 1999,
+   "bedrooms": 3,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-11-15T21:16:55-05:00"
   },
   {
    "id": "cl:2V6a9hM4ct4M9FrseHyoHF",
@@ -9406,30 +9430,6 @@
    "id": "cl:RL6JZJbf8RGGptkhr8lIiA",
    "url": "https://www.craigslist.org/view/d/philadelphia-peridot-suite-furnished/RL6JZJbf8RGGptkhr8lIiA",
    "title": "$1150.00 - 1br - Peridot Suite (Furnished Private Room)",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:WIKttpPf8RGGptkhr8lIiA",
-   "url": "https://www.craigslist.org/view/d/philadelphia-big-bi-lvl-2br-aptincludes/WIKttpPf8RGGptkhr8lIiA",
-   "title": "$1945.00 - 2br - 1390ft2 - BIG Bi-Lvl 2Br APT!*Includes PARKING!*Orig Detail+*Huge Bedrooms*Refin",
    "price": null,
    "bedrooms": null,
    "sqft": null,
