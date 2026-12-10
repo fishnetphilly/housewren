@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T18:00:34-05:00",
+ "generated_at": "2026-12-10T08:00:26-05:00",
  "last_check": {
-  "finished_at": "2026-12-09T18:00:33-05:00",
+  "finished_at": "2026-12-10T08:00:26-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 5
+  "new": 7
  },
  "nests": [
   {
@@ -2939,6 +2939,29 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:kKu40hn08RGu1pFPgaSRVg",
+   "url": "https://www.craigslist.org/view/d/philadelphia-selenite-cozy-furnished/kKu40hn08RGu1pFPgaSRVg",
+   "title": "$1295.00 - 1br - Selenite | Cozy Furnished Private Retreat in South Philly",
+   "price": null,
+   "bedrooms": null,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-10T08:00:26-05:00"
+  },
+  {
    "id": "cl:tFZLh2Lv8RGVOdtUrzW2CA",
    "url": "https://www.craigslist.org/view/d/philadelphia-quartz-bright-and-cozy/tFZLh2Lv8RGVOdtUrzW2CA",
    "title": "$1150.00 - 1br - Quartz | Bright and Cozy Furnished Private Room in South Philly",
@@ -4857,6 +4880,30 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:tDVPQRA45f8zj5wh6eCGt8",
+   "url": "https://www.craigslist.org/view/d/philadelphia-renovated-interior-makes/tDVPQRA45f8zj5wh6eCGt8",
+   "title": "Renovated interior makes this 3 bedroom, 1 bath Haddington",
+   "price": 970,
+   "bedrooms": 3,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-10T08:00:26-05:00"
+  },
+  {
    "id": "cl:wLcsRxX6gYGopu1sGCrkyE",
    "url": "https://www.craigslist.org/view/d/philadelphia-two-story-home-located-in/wLcsRxX6gYGopu1sGCrkyE",
    "title": "Two-Story Home located in quiet neighborhood in Philadelphia, PA",
@@ -5455,6 +5502,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
+  },
+  {
+   "id": "cl:9Wod9mznsrpir2KTYjQyBY",
+   "url": "https://www.craigslist.org/view/d/philadelphia-newly-updated-bedroom-bath/9Wod9mznsrpir2KTYjQyBY",
+   "title": "Newly updated 3-bedroom, 1-bath KAYR home!!",
+   "price": 1500,
+   "bedrooms": 3,
+   "sqft": 900,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-10T08:00:26-05:00"
   },
   {
    "id": "cl:ruA2sk3z5sKCrF4pLLXgNM",
@@ -8491,6 +8562,30 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:43RgtA1xjb1K2yJatUemGM",
+   "url": "https://www.craigslist.org/view/d/upper-darby-3bd-15-ba-1476-sq-ft/43RgtA1xjb1K2yJatUemGM",
+   "title": "3bd/1.5 ba 1,476 sq ft",
+   "price": 2300,
+   "bedrooms": 3,
+   "sqft": 1522,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-10T08:00:26-05:00"
+  },
+  {
    "id": "cl:4XmaUPw9APg4TNy6HhzPTH",
    "url": "https://www.craigslist.org/view/d/north-wales-privacy-and-ventilation/4XmaUPw9APg4TNy6HhzPTH",
    "title": "Privacy and ventilation! Window coverings in every apartment",
@@ -9338,102 +9433,6 @@
    "bedrooms": 6,
    "sqft": 2662,
    "location": "WEST CONSHOCKEN",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:6um7P2Hl8RGi8qKYZYXgOQ",
-   "url": "https://www.craigslist.org/view/d/philadelphia-big-bi-lvl-2br-aptsecure/6um7P2Hl8RGi8qKYZYXgOQ",
-   "title": "$1845.00 - 2br - 1390ft2 - BIG Bi-Lvl 2Br APT!*SECURE PARKING!*Orig Detail+*Huge Bedrooms*Refinis",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-21T11:54:13-05:00"
-  },
-  {
-   "id": "cl:8EZwKVPo8RGkWOeSCO5TZQ",
-   "url": "https://www.craigslist.org/view/d/philadelphia-4442-ridge-ave/8EZwKVPo8RGkWOeSCO5TZQ",
-   "title": "$1895.00 - 1br - 633ft2 - 4442 Ridge Ave",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-25T08:00:14-05:00"
-  },
-  {
-   "id": "cl:FkOUyjjz8RG5XtqOc0L7hg",
-   "url": "https://www.craigslist.org/view/d/philadelphia-newly-remodel/FkOUyjjz8RG5XtqOc0L7hg",
-   "title": "$1700.00 - 3br - 1300ft2 - Newly Remodel",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-08T18:00:46-05:00"
-  },
-  {
-   "id": "cl:RL6JZJbf8RGGptkhr8lIiA",
-   "url": "https://www.craigslist.org/view/d/philadelphia-peridot-suite-furnished/RL6JZJbf8RGGptkhr8lIiA",
-   "title": "$1150.00 - 1br - Peridot Suite (Furnished Private Room)",
-   "price": null,
-   "bedrooms": null,
-   "sqft": null,
-   "location": null,
    "type": "entire",
    "area": "unclear",
    "verified": false,
