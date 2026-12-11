@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T18:00:23-05:00",
+ "generated_at": "2026-12-11T08:00:37-05:00",
  "last_check": {
-  "finished_at": "2026-12-10T18:00:23-05:00",
+  "finished_at": "2026-12-11T08:00:36-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 4
+  "new": 8
  },
  "nests": [
   {
@@ -246,6 +246,28 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
+  },
+  {
+   "id": "cl:e6ZVStTXKQLyduG4WiEK3X",
+   "url": "https://www.craigslist.org/view/d/philadelphia-great-bed-apt-in-city/e6ZVStTXKQLyduG4WiEK3X",
+   "title": "*******GREAT 4 BED APT IN U CITY **WASHER AND DRYER *GRANITE",
+   "price": 3000,
+   "bedrooms": 4,
+   "sqft": null,
+   "location": "UNIVERSITY CITY / CLARK PARK",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-11T08:00:36-05:00"
   },
   {
    "id": "cl:rDfqjc672LDbJ6oXucTSYn",
@@ -1143,6 +1165,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-17T16:23:59-05:00"
+  },
+  {
+   "id": "cl:6STPLkC5KpWdFaz9K97Ad8",
+   "url": "https://www.craigslist.org/view/d/philadelphia-totally-renovated-bedroom/6STPLkC5KpWdFaz9K97Ad8",
+   "title": "Totally renovated 1 Bedroom apartment for rent in Point Breeze",
+   "price": 1159,
+   "bedrooms": 1,
+   "sqft": 750,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-11T08:00:36-05:00"
   },
   {
    "id": "cl:6x9UyVzFfBw8GuCFa8ZhBq",
@@ -2893,6 +2938,29 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:0OyJH7v08RGwHqCRMjSVBA",
+   "url": "https://www.craigslist.org/view/d/philadelphia-carnelian-fully-furnished/0OyJH7v08RGwHqCRMjSVBA",
+   "title": "$1295.00 - 1br - Carnelian | Fully Furnished Private Room in South Philly",
+   "price": null,
+   "bedrooms": null,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-11T08:00:36-05:00"
+  },
+  {
    "id": "cl:7iBkXWXv8RGBfrdhFsCLhA",
    "url": "https://www.craigslist.org/view/d/philadelphia-obsidian-elegant-furnished/7iBkXWXv8RGBfrdhFsCLhA",
    "title": "$1445.00 - 1br - Obsidian | Elegant Furnished Private Bedroom in South Philly",
@@ -3943,6 +4011,30 @@
    "first_seen": "2026-11-23T08:00:14-05:00"
   },
   {
+   "id": "cl:iQ1rKtDCrDuiGMwNfJ6FjJ",
+   "url": "https://www.craigslist.org/view/d/philadelphia-3009-hemberger-st/iQ1rKtDCrDuiGMwNfJ6FjJ",
+   "title": "**3009 N Hemberger St------------- Philadelphia, PA 19132",
+   "price": 700,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-11T08:00:36-05:00"
+  },
+  {
    "id": "cl:nXVwJjqbLXLnvNHmC7PZuu",
    "url": "https://www.craigslist.org/view/d/philadelphia-welcome-to-306-south-camac/nXVwJjqbLXLnvNHmC7PZuu",
    "title": "Welcome to 306 South Camac St-2bed /2bath home",
@@ -4349,6 +4441,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
+  },
+  {
+   "id": "cl:8aS6QpBQiADvhDEtRgNV1C",
+   "url": "https://www.craigslist.org/view/d/philadelphia-fresh-and-bright-one/8aS6QpBQiADvhDEtRgNV1C",
+   "title": "\u00f0 \u00bb **Fresh And Bright One Bedroom Apartment Ready For Occupancy** \u00f0 \u00bb",
+   "price": 800,
+   "bedrooms": 1,
+   "sqft": 799,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-11T08:00:36-05:00"
   },
   {
    "id": "cl:bDpSq8QwFwvvgLrUVbaggh",
@@ -9327,126 +9443,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-17T16:23:59-05:00"
-  },
-  {
-   "id": "cl:jVSNS95Pc7gK92YvcHTMKh",
-   "url": "https://www.craigslist.org/view/d/west-chester-sophisticated-and-spacious/jVSNS95Pc7gK92YvcHTMKh",
-   "title": "Sophisticated and Spacious 2B2BA Loft - FREE PARKING!!",
-   "price": 2975,
-   "bedrooms": 2,
-   "sqft": 1143,
-   "location": "Sharples Works",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:xfoDSgMNFhG4QH2n1hPay6",
-   "url": "https://www.craigslist.org/view/d/royersford-enjoy-the-privacy-in-this-br/xfoDSgMNFhG4QH2n1hPay6",
-   "title": "Enjoy the Privacy in This 4 BR, 2.5 Bath Single Family Home!",
-   "price": 3200,
-   "bedrooms": 4,
-   "sqft": 1816,
-   "location": "Royersford",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:g7V5kt5iGEpdYFoXGoei97",
-   "url": "https://www.craigslist.org/view/d/wayne-luxury-condominium-on-12/g7V5kt5iGEpdYFoXGoei97",
-   "title": "LUXURY CONDOMINIUM ON 12",
-   "price": 3250,
-   "bedrooms": 3,
-   "sqft": 1800,
-   "location": "Valley Forge",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-17T16:23:59-05:00"
-  },
-  {
-   "id": "cl:jVCPEHthu5gS2L7BRsCDoU",
-   "url": "https://www.craigslist.org/view/d/west-chester-elegant-spacious-2b15ba/jVCPEHthu5gS2L7BRsCDoU",
-   "title": "Elegant & Spacious 2B1.5BA Bilevel - Free Parking",
-   "price": 3320,
-   "bedrooms": 2,
-   "sqft": 1305,
-   "location": "Sharples Works",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:5dz6xbG8FNiAK6wy7r3UWs",
-   "url": "https://www.craigslist.org/view/d/west-chester-private-entrance-spacious/5dz6xbG8FNiAK6wy7r3UWs",
-   "title": "Private Entrance, Spacious & Sunny 2B2BA Loft - Free Parking!",
-   "price": 3375,
-   "bedrooms": 2,
-   "sqft": 1379,
-   "location": "Sharples Works",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
   }
  ]
 }
