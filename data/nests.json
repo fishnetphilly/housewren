@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T08:00:37-05:00",
+ "generated_at": "2026-12-11T18:00:22-05:00",
  "last_check": {
-  "finished_at": "2026-12-11T08:00:36-05:00",
+  "finished_at": "2026-12-11T18:00:22-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 8
+  "new": 9
  },
  "nests": [
   {
@@ -92,6 +92,28 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
+  },
+  {
+   "id": "cl:rrDfdnaKwiyV2m8jsGxVgj",
+   "url": "https://www.craigslist.org/view/d/philadelphia-bed-bath-west-germantown/rrDfdnaKwiyV2m8jsGxVgj",
+   "title": "1 bed/1 bath , West germantown, mt airy, heat/water paid by landlord",
+   "price": 925,
+   "bedrooms": 1,
+   "sqft": 400,
+   "location": "5908 Greene St Philadelphia PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-11T18:00:22-05:00"
   },
   {
    "id": "cl:ifTos2p9BCWSC3tiQZNwGx",
@@ -845,6 +867,29 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:boxh4t2j6MD1rfHjinidW8",
+   "url": "https://www.craigslist.org/view/d/philadelphia-studios-us-happy-tenant/boxh4t2j6MD1rfHjinidW8",
+   "title": "STUDIO'S R US ! HAPPY TENANT ARE YOU? call now! We will show you how!",
+   "price": 950,
+   "bedrooms": 1,
+   "sqft": 800,
+   "location": "Northeast Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-11T18:00:22-05:00"
+  },
+  {
    "id": "cl:nCgNgV3Ffucau6ygRWvrSB",
    "url": "https://www.craigslist.org/view/d/philadelphia-during-the-breeze-our/nCgNgV3Ffucau6ygRWvrSB",
    "title": "During the breeze, Our Stunning \" Efficiency\" you will seize, !",
@@ -914,6 +959,29 @@
    "first_seen": "2026-11-17T16:23:59-05:00"
   },
   {
+   "id": "cl:aoERQwP9C6NW7JWKzc15Fw",
+   "url": "https://www.craigslist.org/view/d/philadelphia-private-studio-apartment/aoERQwP9C6NW7JWKzc15Fw",
+   "title": "Private Studio Apartment with Separate Kitchen! At Verona Plaza",
+   "price": 995,
+   "bedrooms": null,
+   "sqft": null,
+   "location": "University City",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-11T18:00:22-05:00"
+  },
+  {
    "id": "cl:5EcPLjYvzWGwUR6pRsawv9",
    "url": "https://www.craigslist.org/view/d/philadelphia-1200-big-bedroom-oxford/5EcPLjYvzWGwUR6pRsawv9",
    "title": "$1200 BIg 1 bedroom - oxford circle",
@@ -958,6 +1026,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-08T18:00:46-05:00"
+  },
+  {
+   "id": "cl:4ywsCWothSD4wxCaVCo3rm",
+   "url": "https://www.craigslist.org/view/d/philadelphia-1br-1ba-apartment-in/4ywsCWothSD4wxCaVCo3rm",
+   "title": "1BR/1BA Apartment in Verona Plaza at 4715 Walnut Street!",
+   "price": 1095,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "University City",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-11T18:00:22-05:00"
   },
   {
    "id": "cl:kEUoDM2vbwY2njP2sZ9smx",
@@ -1673,6 +1764,29 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:ngaau9nsnuXmfKMUXR5XKv",
+   "url": "https://www.craigslist.org/view/d/philadelphia-1br-1ba-with-parking-in/ngaau9nsnuXmfKMUXR5XKv",
+   "title": "1BR/1BA with Parking in Packer Park Court! Monthly Parking Available!",
+   "price": 1450,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Packer Park",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-11T18:00:22-05:00"
+  },
+  {
    "id": "cl:xxGv35aWaFii3t6NwnVMJ7",
    "url": "https://www.craigslist.org/view/d/philadelphia-victorian-1br-in/xxGv35aWaFii3t6NwnVMJ7",
    "title": "Victorian 1BR in Germantown - With $250 Move-In Credit",
@@ -1740,6 +1854,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-17T16:23:59-05:00"
+  },
+  {
+   "id": "cl:cqs4FLgzDrtLGbjaNGviZX",
+   "url": "https://www.craigslist.org/view/d/philadelphia-2br-1ba-apartment-with/cqs4FLgzDrtLGbjaNGviZX",
+   "title": "2BR/1BA Apartment with Monthly Parking at 2619 S. 19th St, Oregon Arms",
+   "price": 1495,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "South Philly",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-11T18:00:22-05:00"
   },
   {
    "id": "cl:vGz7zSNxc6UBZ8uPfKDwoN",
@@ -2798,6 +2935,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
+  },
+  {
+   "id": "cl:6k8zcd1rH7c21Bd84mK67N",
+   "url": "https://www.craigslist.org/view/d/philadelphia-2br-2ba-in-old-city-at/6k8zcd1rH7c21Bd84mK67N",
+   "title": "2BR/2BA in Old City at Mulberry Court! Jan/Feb Move In",
+   "price": 2595,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Old City",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-11T18:00:22-05:00"
   },
   {
    "id": "cl:gXtiY3pTv6jrYmne5BzJ9q",
@@ -7957,6 +8117,30 @@
    "first_seen": "2026-11-23T18:00:13-05:00"
   },
   {
+   "id": "cl:hvv1QphPiFjUpdeFnE5oX4",
+   "url": "https://www.craigslist.org/view/d/bridgeport-two-bedrooms-1600-month/hvv1QphPiFjUpdeFnE5oX4",
+   "title": "Two Bedrooms. $1,600 a Month. Three Bills You Can Forget.",
+   "price": 1600,
+   "bedrooms": 2,
+   "sqft": 2600,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-11T18:00:22-05:00"
+  },
+  {
    "id": "cl:fpC4ok3eLc9wZLNKTq5i4J",
    "url": "https://www.craigslist.org/view/d/washington-crossing-yardleyriver-road-bd/fpC4ok3eLc9wZLNKTq5i4J",
    "title": "Yardley.River Road. 1 Bd",
@@ -8533,6 +8717,30 @@
    "first_seen": "2026-12-07T18:00:13-05:00"
   },
   {
+   "id": "cl:psNG2WfmyhvvTodwXzh1BS",
+   "url": "https://www.craigslist.org/view/d/north-wales-let-us-show-you-the-home-of/psNG2WfmyhvvTodwXzh1BS",
+   "title": "Let us show you the home of your dreams! Tour our 1 Bed, 1 bath!",
+   "price": 2166,
+   "bedrooms": 1,
+   "sqft": 680,
+   "location": "North Wales - Oxford Park",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T18:00:13-05:00"
+  },
+  {
    "id": "cl:8aa7u1NfCUurvQErqudjdB",
    "url": "https://www.craigslist.org/view/d/thorndale-gas-fireplace-surrounded-by/8aa7u1NfCUurvQErqudjdB",
    "title": "Gas Fireplace Surrounded By Built-In Bookshelves!!",
@@ -8632,30 +8840,6 @@
    "id": "cl:c2VyVf6o1VjnSQrWy5xBX3",
    "url": "https://www.craigslist.org/view/d/north-wales-make-yourself-at-home/c2VyVf6o1VjnSQrWy5xBX3",
    "title": "Make yourself at home! Beautiful 1 bed, 1 bath in North Wales",
-   "price": 2216,
-   "bedrooms": 1,
-   "sqft": 680,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T18:00:13-05:00"
-  },
-  {
-   "id": "cl:psNG2WfmyhvvTodwXzh1BS",
-   "url": "https://www.craigslist.org/view/d/north-wales-well-equipped-kitchen/psNG2WfmyhvvTodwXzh1BS",
-   "title": "Well-equipped kitchen! Dishwasher included! Hunt Club Apartments",
    "price": 2216,
    "bedrooms": 1,
    "sqft": 680,
@@ -9251,198 +9435,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:7qxFzbeSJMbKeDZYjeN1or",
-   "url": "https://www.craigslist.org/view/d/norristown-bedroom-bath-luxury/7qxFzbeSJMbKeDZYjeN1or",
-   "title": "2 Bedroom 2 Bath Luxury Apartments The Kenrick",
-   "price": 2637,
-   "bedrooms": 2,
-   "sqft": 1026,
-   "location": "East Norriton",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-20T18:00:13-05:00"
-  },
-  {
-   "id": "cl:kTJJ64ySuazRbQNURq6jv9",
-   "url": "https://www.craigslist.org/view/d/thorndale-end-unit-bed-25-bath-finished/kTJJ64ySuazRbQNURq6jv9",
-   "title": "END UNIT 2 Bed, 2.5 Bath W/FINISHED WALKOUT BASEMENT!!",
-   "price": 2645,
-   "bedrooms": 2,
-   "sqft": 1800,
-   "location": "Thorndale",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-24T08:00:16-05:00"
-  },
-  {
-   "id": "cl:uaLkjZ6w7W4perXHCQVDHw",
-   "url": "https://www.craigslist.org/view/d/thorndale-end-unit-bed-25-bath-finished/uaLkjZ6w7W4perXHCQVDHw",
-   "title": "END UNIT 2 Bed, 2.5 Bath W/FINISHED WALKOUT BASEMENT!!",
-   "price": 2645,
-   "bedrooms": 2,
-   "sqft": 1800,
-   "location": "Thorndale",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:4dqX5bsrJwSkMQN5dk4NbD",
-   "url": "https://www.craigslist.org/view/d/collegeville-dont-miss-this-br-bath/4dqX5bsrJwSkMQN5dk4NbD",
-   "title": "Don't Miss This 3 BR, 2 Bath Collegeville Beauty!",
-   "price": 2850,
-   "bedrooms": 3,
-   "sqft": 1568,
-   "location": "Collegeville",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:kqwbicxpFssab62dk4nHu4",
-   "url": "https://www.craigslist.org/view/d/jamison-bedrooms-and-25-townhouse-unit/kqwbicxpFssab62dk4nHu4",
-   "title": "3 bedrooms and 2.5 townhouse unit for rent",
-   "price": 2850,
-   "bedrooms": 3,
-   "sqft": 1800,
-   "location": "Jamison",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:3e9AEzZAHX9bPURNjwUnbq",
-   "url": "https://www.craigslist.org/view/d/gwynedd-fantastic-neighborhood-great/3e9AEzZAHX9bPURNjwUnbq",
-   "title": "Fantastic neighborhood! Great 3 bed, 2 bath, 1101 Sq Ft!",
-   "price": 2885,
-   "bedrooms": 3,
-   "sqft": 1101,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:8QatMbo1sTeY9QhXse9CpP",
-   "url": "https://www.craigslist.org/view/d/gwynedd-fabulous-1101-sq-ft-bed-bath-in/8QatMbo1sTeY9QhXse9CpP",
-   "title": "Fabulous 1101 sq ft 3 bed, 2 bath in sought-after North Wales area",
-   "price": 2885,
-   "bedrooms": 3,
-   "sqft": 1101,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:mhk5FAp91ueMo8QQD7MUh5",
-   "url": "https://www.craigslist.org/view/d/wayne-breath-taking-luxury-condo/mhk5FAp91ueMo8QQD7MUh5",
-   "title": "Breath taking LUXURY CONDO 9",
-   "price": 2950,
-   "bedrooms": 2,
-   "sqft": 1500,
-   "location": "Valley Forge",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-17T16:23:59-05:00"
   }
  ]
 }
