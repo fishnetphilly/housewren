@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T18:00:22-05:00",
+ "generated_at": "2026-12-12T08:00:13-05:00",
  "last_check": {
-  "finished_at": "2026-12-11T18:00:22-05:00",
+  "finished_at": "2026-12-12T08:00:12-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 9
+  "new": 10
  },
  "nests": [
   {
@@ -1026,6 +1026,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-08T18:00:46-05:00"
+  },
+  {
+   "id": "cl:tEPJ4XgVvryxmMDswS1Rh4",
+   "url": "https://www.craigslist.org/view/d/philadelphia-apartment-for-germantown/tEPJ4XgVvryxmMDswS1Rh4",
+   "title": "Apartment for Germantown",
+   "price": 1075,
+   "bedrooms": 1,
+   "sqft": 750,
+   "location": "Germantown",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-12T08:00:12-05:00"
   },
   {
    "id": "cl:4ywsCWothSD4wxCaVCo3rm",
@@ -6160,6 +6183,29 @@
    "first_seen": "2026-11-23T08:00:14-05:00"
   },
   {
+   "id": "cl:dHJi8bYsVz5TSpXtALk3hg",
+   "url": "https://www.craigslist.org/view/d/north-wales-cozy-bd-ba-complete-with/dHJi8bYsVz5TSpXtALk3hg",
+   "title": "Cozy 2 BD / 2 BA complete with a private washer and dryer!",
+   "price": 2251,
+   "bedrooms": 2,
+   "sqft": 1048,
+   "location": "North Wales - Oxford Park",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-11-20T18:00:13-05:00"
+  },
+  {
    "id": "cl:f1YwA9nk29fJmBSwnxFQGH",
    "url": "https://www.craigslist.org/view/d/north-wales-just-what-you-need-washer/f1YwA9nk29fJmBSwnxFQGH",
    "title": "Just what you need! Washer/dryer in this 932 sq ft 2 bed / 2 bath!",
@@ -8717,6 +8763,30 @@
    "first_seen": "2026-12-07T18:00:13-05:00"
   },
   {
+   "id": "cl:nSkHqrXQSyM2UDbEX7xn3h",
+   "url": "https://www.craigslist.org/view/d/north-wales-well-equipped-kitchen/nSkHqrXQSyM2UDbEX7xn3h",
+   "title": "Well-equipped kitchen! Dishwasher included! Hunt Club Apartments",
+   "price": 2114,
+   "bedrooms": 2,
+   "sqft": 932,
+   "location": "North Wales - Oxford Park",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-12T08:00:12-05:00"
+  },
+  {
    "id": "cl:psNG2WfmyhvvTodwXzh1BS",
    "url": "https://www.craigslist.org/view/d/north-wales-let-us-show-you-the-home-of/psNG2WfmyhvvTodwXzh1BS",
    "title": "Let us show you the home of your dreams! Tour our 1 Bed, 1 bath!",
@@ -8813,6 +8883,30 @@
    "first_seen": "2026-11-18T20:46:27-05:00"
   },
   {
+   "id": "cl:4irnxEMdUDtAALpqdqR1ag",
+   "url": "https://www.craigslist.org/view/d/north-wales-make-yourself-at-home/4irnxEMdUDtAALpqdqR1ag",
+   "title": "Make yourself at home! Beautiful 1 bed, 1 bath in North Wales",
+   "price": 2216,
+   "bedrooms": 1,
+   "sqft": 680,
+   "location": "North Wales - Oxford Park",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-12T08:00:12-05:00"
+  },
+  {
    "id": "cl:6vLEQC8z6VzCTFdvZa3fYG",
    "url": "https://www.craigslist.org/view/d/north-wales-home-is-where-the-heart-is/6vLEQC8z6VzCTFdvZa3fYG",
    "title": "Home is Where the Heart is \u00e2 Make Yours Shine Brightly Here!",
@@ -8885,6 +8979,30 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:1SazVBweaSThax1y53oS44",
+   "url": "https://www.craigslist.org/view/d/north-wales-ask-about-our-furnished/1SazVBweaSThax1y53oS44",
+   "title": "Ask about our furnished units! You'll love our apartment homes!",
+   "price": 2251,
+   "bedrooms": 2,
+   "sqft": 1048,
+   "location": "North Wales - Oxford Park",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-12T08:00:12-05:00"
+  },
+  {
    "id": "cl:43RgtA1xjb1K2yJatUemGM",
    "url": "https://www.craigslist.org/view/d/upper-darby-3bd-15-ba-1476-sq-ft/43RgtA1xjb1K2yJatUemGM",
    "title": "3bd/1.5 ba 1,476 sq ft",
@@ -8931,30 +9049,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:dHJi8bYsVz5TSpXtALk3hg",
-   "url": "https://www.craigslist.org/view/d/north-wales-you-will-love-this-bed-bath/dHJi8bYsVz5TSpXtALk3hg",
-   "title": "You will love this 2 bed / 2 bath. A Higher Quality of Living!",
-   "price": 2301,
-   "bedrooms": 2,
-   "sqft": 1048,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-20T18:00:13-05:00"
   },
   {
    "id": "cl:nf13JSJvEV57yfXedTmDM4",
@@ -9221,6 +9315,30 @@
    "first_seen": "2026-11-19T19:36:39-05:00"
   },
   {
+   "id": "cl:5hrqwYyvzCZyzKpajqoK7p",
+   "url": "https://www.craigslist.org/view/d/gwynedd-every-days-staycation-in-our/5hrqwYyvzCZyzKpajqoK7p",
+   "title": "Every day's a staycation in our charming 2 BR homes!",
+   "price": 2459,
+   "bedrooms": 2,
+   "sqft": 932,
+   "location": "North Wales - Oxford Park",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T00:18:41-05:00"
+  },
+  {
    "id": "cl:bfaJ6jYZRLaPwFvr9iDmnS",
    "url": "https://www.craigslist.org/view/d/thorndale-end-unit-bed-25-bath-townhome/bfaJ6jYZRLaPwFvr9iDmnS",
    "title": "End Unit 3 bed, 2.5 bath Townhome With Wood Burning Fireplace",
@@ -9269,30 +9387,6 @@
    "first_seen": "2026-11-15T21:16:55-05:00"
   },
   {
-   "id": "cl:5hrqwYyvzCZyzKpajqoK7p",
-   "url": "https://www.craigslist.org/view/d/gwynedd-make-yourself-at-home-beautiful/5hrqwYyvzCZyzKpajqoK7p",
-   "title": "Make yourself at home! Beautiful 2 bed, 2 bath in North Wales",
-   "price": 2509,
-   "bedrooms": 2,
-   "sqft": 932,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
    "id": "cl:a4EzhTMucJ9cuGzS2qW5tg",
    "url": "https://www.craigslist.org/view/d/gwynedd-live-the-garden-lifestyle-at/a4EzhTMucJ9cuGzS2qW5tg",
    "title": "Live the garden lifestyle at Hunt Club Apartments! Beautiful community",
@@ -9323,102 +9417,6 @@
    "price": 2509,
    "bedrooms": 2,
    "sqft": 932,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:bMN5zFW9sudY3QViCW5K8q",
-   "url": "https://www.craigslist.org/view/d/north-wales-need-more-space-theres/bMN5zFW9sudY3QViCW5K8q",
-   "title": "Need more space? There's plenty of it with our private storage units!",
-   "price": 2574,
-   "bedrooms": 2,
-   "sqft": 1048,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:qbA2ivdQX4us7mbpon5d16",
-   "url": "https://www.craigslist.org/view/d/north-wales-woof-worthy-our-bed-bath-is/qbA2ivdQX4us7mbpon5d16",
-   "title": "Woof-worthy! Our 2 Bed / 2 Bath is a pet lover's dream.",
-   "price": 2574,
-   "bedrooms": 2,
-   "sqft": 1048,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:reASiEAFAjrt71KdvyNtbN",
-   "url": "https://www.craigslist.org/view/d/north-wales-community-to-call-home/reASiEAFAjrt71KdvyNtbN",
-   "title": "A community to call home: Experience our 2 BR, 1048 Sq Ft.",
-   "price": 2574,
-   "bedrooms": 2,
-   "sqft": 1048,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:udyLMsPd9Sf66TE751QvCf",
-   "url": "https://www.craigslist.org/view/d/north-wales-dream-bigger-live-better/udyLMsPd9Sf66TE751QvCf",
-   "title": "Dream Bigger, Live Better: Move in Today!",
-   "price": 2574,
-   "bedrooms": 2,
-   "sqft": 1048,
    "location": "North Wales - Oxford Park",
    "type": "entire",
    "area": "unclear",
