@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b1426">
+<meta name="robots" content="noindex, nofollow">
+<title>Daily Films</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  :root {
+    --bg: #1b1426; --card: #261c35; --card2: #2f2342; --line: #3b2d52;
+    --text: #efe9f7; --muted: #a99bbd; --accent: #b79cff; --lyre: #d58fb4;
+    --good: #7fd6a3; --bad: #ef8a8a; --warn: #f0c26a;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); overscroll-behavior: none; overflow-x: hidden;
+    font: 16px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--bg);
+    padding: calc(12px + env(safe-area-inset-top)) 16px 8px; border-bottom: 1px solid var(--line); }
+  .top { display: flex; align-items: center; gap: 10px; }
+  .top img { width: 34px; height: 34px; border-radius: 9px; }
+  h1 { font-size: 20px; margin: 0; }
+  .sub { font-size: 12px; color: var(--muted); margin-left: auto; text-align: right; }
+  .tabs { display: flex; gap: 6px; margin-top: 10px; }
+  .tab { flex: 1; border: 1px solid var(--line); background: var(--card); color: var(--muted);
+    border-radius: 10px; padding: 8px 4px; font: inherit; font-size: 14px; }
+  .tab.on { background: var(--accent); color: #1b1426; border-color: var(--accent); font-weight: 600; }
+  main { overflow-x: clip; padding: 12px 12px calc(24px + env(safe-area-inset-bottom)); max-width: 560px; margin: 0 auto; }
+  .progress { display: flex; gap: 4px; margin: 2px 2px 12px; }
+  .progress i { flex: 1; height: 4px; border-radius: 2px; background: var(--line); }
+  .progress i.done { background: var(--lyre); }
+  .deck { position: relative; touch-action: pan-y; overflow: visible; user-select: none; -webkit-user-select: none; }
+  .film { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden;
+    transition: transform .25s ease, opacity .25s ease; will-change: transform; }
+  .film.dragging { transition: none; }
+  .poster { width: 100%; height: 46vh; object-fit: contain; display: block; background: var(--card2); pointer-events: none; }
+  .noposter { width: 100%; height: 30vh; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(160deg, #3b2d52, #261c35); color: var(--muted); font-size: 40px; }
+  .info { padding: 12px 14px 14px; }
+  .ftitle { font-size: 20px; font-weight: 700; line-height: 1.2; }
+  .fyear { color: var(--muted); font-weight: 400; }
+  .dir { color: var(--muted); font-size: 14px; margin-top: 2px; }
+  .why { color: var(--lyre); font-size: 13px; margin-top: 6px; }
+  .ov { color: #d9cfe6; font-size: 14px; margin-top: 8px; display: -webkit-box; -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical; overflow: hidden; }
+  .ov.open { -webkit-line-clamp: unset; }
+  .hint { text-align: center; color: var(--muted); font-size: 14px; margin: 12px 4px 4px; }
+  .hint b { color: var(--text); }
+  .stamp { position: absolute; top: 18px; padding: 6px 12px; border-radius: 10px; font-weight: 800;
+    font-size: 20px; border: 3px solid; opacity: 0; transform: rotate(-10deg); pointer-events: none; }
+  .stamp.r { right: 16px; color: var(--good); border-color: var(--good); transform: rotate(10deg); }
+  .stamp.l { left: 16px; color: var(--bad); border-color: var(--bad); }
+  .state { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); background: rgba(27,20,38,.9);
+    border: 1px solid var(--accent); color: var(--text); border-radius: 999px; padding: 5px 14px; font-size: 14px;
+    font-weight: 600; white-space: nowrap; }
+  .btns { display: flex; gap: 8px; margin-top: 10px; }
+  .btns button, .sheet button, .ghost { flex: 1; font: inherit; font-size: 15px; border-radius: 12px; padding: 12px 8px;
+    border: 1px solid var(--line); background: var(--card); color: var(--text); }
+  .btns .yes { border-color: var(--good); color: var(--good); }
+  .btns .no { border-color: var(--bad); color: var(--bad); }
+  .ghost { background: none; border: none; color: var(--muted); font-size: 14px; padding: 10px; width: 100%; }
+  .sheetbg { position: fixed; inset: 0; background: rgba(10,6,16,.6); z-index: 20; display: flex; align-items: flex-end; }
+  .sheet { width: 100%; max-width: 560px; margin: 0 auto; background: var(--card); border-top: 1px solid var(--line);
+    border-radius: 18px 18px 0 0; padding: 16px 16px calc(16px + env(safe-area-inset-bottom)); }
+  .sheet h2 { font-size: 17px; margin: 0 0 4px; }
+  .sheet p { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
+  .stars { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 12px; }
+  .stars button { padding: 12px 2px; font-size: 14px; }
+  .stars button.on { background: var(--lyre); color: #1b1426; border-color: var(--lyre); font-weight: 700; }
+  .check { display: flex; align-items: center; gap: 10px; font-size: 15px; margin: 4px 2px 14px; }
+  .check input { width: 22px; height: 22px; accent-color: var(--lyre); }
+  .row { display: flex; gap: 8px; }
+  .row .save { background: var(--accent); color: #1b1426; border-color: var(--accent); font-weight: 700; }
+  .empty { text-align: center; color: var(--muted); padding: 40px 16px; }
+  .empty b { color: var(--text); display: block; font-size: 18px; margin-bottom: 6px; }
+  .list .item { display: flex; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; padding: 8px; margin-bottom: 8px; }
+  .list img, .list .ph { width: 46px; height: 69px; border-radius: 6px; object-fit: cover; background: var(--card2); flex: none; }
+  .list .t { font-weight: 600; } .list .m { color: var(--muted); font-size: 13px; }
+  .list .x { margin-left: auto; background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 10px;
+    padding: 6px 10px; font: inherit; font-size: 13px; }
+  .note { color: var(--muted); font-size: 12px; text-align: center; margin-top: 14px; }
+  .warnbox { background: #3a2a1a; border: 1px solid var(--warn); color: var(--warn); border-radius: 12px;
+    padding: 10px 12px; font-size: 13px; margin-bottom: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><img src="icon-192.png" alt=""><h1>Daily Films</h1><div class="sub" id="sub"></div></div>
+  <div class="tabs">
+    <button class="tab on" data-tab="today">Today</button>
+    <button class="tab" data-tab="watch">Watch list <b id="n-watch"></b></button>
+    <button class="tab" data-tab="rewatch">Rewatch <b id="n-rewatch"></b></button>
+  </div>
+</header>
+<main id="main"></main>
+<script>
+"use strict";
+// The Mulberry Lyrebird's daily film game. Films come from data/today.json (written by the Aviary on Jeff's PC).
+// Each answer is kept on this phone and sent to a private topic that only his PC reads; the PC lists the answers
+// it has received in today.json, and anything it hasn't confirmed is sent again.
+const STORE = "dailyfilms.v1";
+const RESEND_MS = 6 * 3600 * 1000;
+const HOLD_MS = 450, SWIPE_PX = 90;
+let S = { pair: null, answers: [], lists: { watch: {}, rewatch: {} } };
+try { S = Object.assign(S, JSON.parse(localStorage.getItem(STORE) || "{}")); } catch (e) {}
+function save() { try { localStorage.setItem(STORE, JSON.stringify(S)); } catch (e) {} }
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const poster = u => /^https:\/\/image\.tmdb\.org\//.test(u || "") ? u : "";
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+
+// ---- pairing: the link from the PC carries the private topic once (#k=...&s=...), then it's kept here
+(function pair() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  const k = h.get("k"), s = h.get("s");
+  if (k && /^aviary-films-[A-Za-z0-9]{10,60}$/.test(k)) {
+    S.pair = { topic: k, server: /^https:\/\/[a-z0-9.-]+$/i.test(s || "") ? s : "https://ntfy.sh" };
+    save();
+    history.replaceState(null, "", location.pathname);
+  }
+})();
+
+const app = { tab: "today", data: null, i: 0, mode: null, offline: false };
+
+async function load() {
+  try {
+    const r = await fetch("data/today.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    app.data = await r.json(); app.offline = false;
+    try { localStorage.setItem(STORE + ".today", JSON.stringify(app.data)); } catch (e) {}
+  } catch (e) {
+    app.offline = true;
+    try { app.data = JSON.parse(localStorage.getItem(STORE + ".today") || "null"); } catch (e2) {}
+  }
+  confirmReceived(); render(); flush();
+}
+
+function answeredIds() { return new Set(S.answers.map(a => a.film)); }
+function todays() { return (app.data?.films || []); }
+function left() { const done = answeredIds(); return todays().filter(f => !done.has(f.id)); }
+
+// ---- sending
+function confirmReceived() {
+  const got = new Set(app.data?.received || []);
+  let changed = false;
+  for (const a of S.answers) if (!a.ok && got.has(a.uid)) { a.ok = true; changed = true; }
+  if (changed) save();
+}
+async function flush() {
+  if (!S.pair || !navigator.onLine) return;
+  const now = Date.now();
+  const due = S.answers.filter(a => !a.ok && (!a.sentAt || now - a.sentAt > RESEND_MS)).slice(0, 20);   // ntfy messages stay under 4 KB
+  if (!due.length) return;
+  const body = JSON.stringify({ v: 1, answers: due.map(({ uid, film, seen, verdict, stars, rewatch, at }) =>
+    ({ uid, film, seen, verdict, stars, rewatch, at })) });
+  try {
+    const r = await fetch(S.pair.server + "/" + S.pair.topic, { method: "POST", body });
+    if (r.ok) { for (const a of due) a.sentAt = now; save(); }
+  } catch (e) {}
+}
+window.addEventListener("online", flush);
+
+function record(film, seen, verdict, stars, rewatch) {
+  const a = { uid: uid(), film: film.id, seen, verdict, stars: stars ?? null, rewatch: !!rewatch,
+              at: new Date().toISOString(), title: film.title, year: film.year, poster: poster(film.poster) };
+  S.answers.push(a);
+  const item = { id: film.id, title: film.title, year: film.year, poster: poster(film.poster), director: film.director, at: a.at };
+  if (verdict === "want") S.lists.watch[film.id] = item;
+  if (rewatch) S.lists.rewatch[film.id] = item;
+  if (S.answers.length > 2000) S.answers = S.answers.filter(x => !x.ok).concat(S.answers.filter(x => x.ok).slice(-1500));
+  save(); flush();
+}
+
+// ---- drawing
+function render() {
+  document.querySelectorAll(".tab").forEach(b => b.classList.toggle("on", b.dataset.tab === app.tab));
+  $("n-watch").textContent = Object.keys(S.lists.watch).length || "";
+  $("n-rewatch").textContent = Object.keys(S.lists.rewatch).length || "";
+  const unsent = S.answers.filter(a => !a.ok).length;
+  $("sub").innerHTML = (app.offline ? "offline<br>" : "") + (unsent ? `${unsent} waiting to reach your PC` : "");
+  if (app.tab !== "today") return renderList(app.tab);
+  const films = todays(), rest = left();
+  const warn = S.pair ? "" : `<div class="warnbox">Not paired with your PC yet: open the pairing link from the
+    Aviary once. Your answers are kept here until then.</div>`;
+  if (!films.length) {
+    $("main").innerHTML = warn + `<div class="empty"><b>No films yet</b>The Lyrebird hasn't published today's picks.
+      Check back after the next sync.</div>`; return;
+  }
+  const bar = `<div class="progress">${films.map(f => `<i class="${answeredIds().has(f.id) ? "done" : ""}"></i>`).join("")}</div>`;
+  if (!rest.length) {
+    $("main").innerHTML = warn + bar + `<div class="empty"><b>That's today's ${films.length}</b>New films tomorrow.
+      The Lyrebird learns from every answer.</div>`; return;
+  }
+  const f = rest[0]; app.mode = null;
+  const img = poster(f.poster) ? `<img class="poster" src="${esc(poster(f.poster))}" alt="" draggable="false">`
+                               : `<div class="noposter">🎞</div>`;
+  $("main").innerHTML = warn + bar + `
+    <div class="deck"><div class="film" id="film">
+      ${img}<div class="stamp r" id="sr">LIKED</div><div class="stamp l" id="sl">NOPE</div>
+      <div class="info"><div class="ftitle">${esc(f.title)} <span class="fyear">${f.year ? "(" + esc(f.year) + ")" : ""}</span></div>
+        ${f.director ? `<div class="dir">${esc(f.director)}</div>` : ""}
+        ${f.because ? `<div class="why">${esc(f.because)}</div>` : ""}
+        ${f.overview ? `<div class="ov" id="ov">${esc(f.overview)}</div>` : ""}</div>
+    </div></div>
+    <div id="controls"></div>`;
+  controls(f);
+  wire(f);
+}
+
+function controls(f) {
+  const c = $("controls");
+  if (!app.mode) {
+    c.innerHTML = `<div class="hint"><b>Tap</b> if you've seen it · <b>hold</b> if you haven't</div>
+      <div class="btns"><button id="b-seen">Seen it</button><button id="b-unseen">Haven't seen it</button></div>
+      <button class="ghost" id="b-skip">I don't know this film</button>`;
+    $("b-seen").onclick = () => setMode(f, "seen");
+    $("b-unseen").onclick = () => setMode(f, "unseen");
+    $("b-skip").onclick = () => { record(f, null, "skip"); render(); };
+  } else if (app.mode === "seen") {
+    c.innerHTML = `<div class="hint">Seen it: <b>swipe right</b> if you liked it, <b>left</b> if you didn't</div>
+      <div class="btns"><button class="no" id="b-l">← Didn't like it</button><button class="yes" id="b-r">Liked it →</button></div>
+      <button class="ghost" id="b-back">Back</button>`;
+  } else {
+    c.innerHTML = `<div class="hint">Not seen: <b>swipe right</b> to add it to your watch list, <b>left</b> to pass</div>
+      <div class="btns"><button class="no" id="b-l">← Not interested</button><button class="yes" id="b-r">Want to see →</button></div>
+      <button class="ghost" id="b-back">Back</button>`;
+  }
+  if (app.mode) {
+    $("b-l").onclick = () => fling(f, "left");
+    $("b-r").onclick = () => fling(f, "right");
+    $("b-back").onclick = () => setMode(f, null);
+  }
+}
+
+function setMode(f, mode) {
+  app.mode = mode;
+  const card = $("film");
+  card.querySelector(".state")?.remove();
+  if (mode) card.insertAdjacentHTML("beforeend", `<div class="state">${mode === "seen" ? "Seen it" : "Haven't seen it"}</div>`);
+  $("sr").textContent = mode === "unseen" ? "WANT" : "LIKED";
+  $("sl").textContent = mode === "unseen" ? "PASS" : "NOPE";
+  controls(f);
+  if (navigator.vibrate) navigator.vibrate(mode === "unseen" ? 40 : 15);
+}
+
+function fling(f, dir) {
+  const card = $("film");
+  card.style.transform = `translateX(${dir === "right" ? 120 : -120}%) rotate(${dir === "right" ? 12 : -12}deg)`;
+  card.style.opacity = "0";
+  setTimeout(() => decide(f, dir), 220);
+}
+
+function decide(f, dir) {
+  if (app.mode === "unseen") { record(f, false, dir === "right" ? "want" : "not_interested"); render(); return; }
+  rate(f, dir === "right" ? "liked" : "disliked");
+}
+
+// ---- the rating step (Letterboxd's half stars): liked 3 to 5, didn't like ½ to 2½
+function rate(f, verdict) {
+  const steps = verdict === "liked" ? [3, 3.5, 4, 4.5, 5] : [0.5, 1, 1.5, 2, 2.5];
+  const label = x => "★".repeat(Math.floor(x)) + (x % 1 ? "½" : "");
+  let pick = null;
+  const bg = document.createElement("div");
+  bg.className = "sheetbg";
+  bg.innerHTML = `<div class="sheet"><h2>${verdict === "liked" ? "You liked" : "You didn't like"} ${esc(f.title)}</h2>
+    <p>How many stars? (Optional: Skip keeps it as ${verdict === "liked" ? "liked" : "didn't like"}.)</p>
+    <div class="stars">${steps.map(x => `<button data-x="${x}">${label(x)}</button>`).join("")}</div>
+    ${verdict === "liked" ? `<label class="check"><input type="checkbox" id="rw"> Add to my rewatch list</label>` : ""}
+    <div class="row"><button id="r-skip">Skip</button><button class="save" id="r-save" disabled>Save</button></div></div>`;
+  document.body.appendChild(bg);
+  bg.querySelectorAll(".stars button").forEach(b => b.onclick = () => {
+    bg.querySelectorAll(".stars button").forEach(x => x.classList.remove("on"));
+    b.classList.add("on"); pick = +b.dataset.x; $("r-save").disabled = false;
+  });
+  const done = stars => { const rw = !!$("rw")?.checked; bg.remove(); record(f, true, verdict, stars, rw); render(); };
+  $("r-skip").onclick = () => done(null);
+  $("r-save").onclick = () => done(pick);
+}
+
+// ---- touch: tap = seen, hold = not seen, then drag left or right
+function wire(f) {
+  const card = $("film");
+  let x0 = 0, y0 = 0, dx = 0, down = false, timer = null, held = false, moved = false;
+  card.addEventListener("pointerdown", e => {
+    down = true; moved = false; held = false; x0 = e.clientX; y0 = e.clientY; dx = 0;
+    try { card.setPointerCapture(e.pointerId); } catch (err) {}
+    if (!app.mode) timer = setTimeout(() => { held = true; setMode(f, "unseen"); }, HOLD_MS);
+    else card.classList.add("dragging");
+  });
+  card.addEventListener("pointermove", e => {
+    if (!down) return;
+    const mx = e.clientX - x0, my = e.clientY - y0;
+    if (Math.abs(mx) > 8 || Math.abs(my) > 8) { moved = true; clearTimeout(timer); }
+    if (!app.mode || Math.abs(my) > Math.abs(mx) * 1.2) return;
+    dx = mx;
+    card.style.transform = `translateX(${dx}px) rotate(${dx / 20}deg)`;
+    $("sr").style.opacity = Math.max(0, Math.min(1, dx / SWIPE_PX));
+    $("sl").style.opacity = Math.max(0, Math.min(1, -dx / SWIPE_PX));
+  });
+  const up = () => {
+    if (!down) return;
+    down = false; clearTimeout(timer); card.classList.remove("dragging");
+    if (!app.mode) { if (!held && !moved) setMode(f, "seen"); return; }
+    if (held) return;
+    if (Math.abs(dx) >= SWIPE_PX) { fling(f, dx > 0 ? "right" : "left"); return; }
+    card.style.transform = ""; $("sr").style.opacity = 0; $("sl").style.opacity = 0;
+    if (!moved) $("ov")?.classList.toggle("open");
+  };
+  card.addEventListener("pointerup", up);
+  card.addEventListener("pointercancel", () => { down = false; clearTimeout(timer); card.style.transform = ""; });
+  card.addEventListener("contextmenu", e => e.preventDefault());
+}
+
+function renderList(which) {
+  const items = Object.values(S.lists[which]).sort((a, b) => (b.at || "").localeCompare(a.at || ""));
+  if (!items.length) {
+    $("main").innerHTML = `<div class="empty"><b>Nothing here yet</b>${which === "watch"
+      ? "Films you swipe right on without having seen them land here."
+      : "Films you liked and ticked \"Add to my rewatch list\" land here."}</div>`; return;
+  }
+  $("main").innerHTML = `<div class="list">${items.map(it => `<div class="item">
+      ${it.poster ? `<img src="${esc(it.poster)}" alt="">` : `<div class="ph"></div>`}
+      <div><div class="t">${esc(it.title)}</div><div class="m">${[it.year, it.director].filter(Boolean).map(esc).join(" · ")}</div></div>
+      <button class="x" data-id="${esc(it.id)}">${which === "watch" ? "Watched" : "Done"}</button></div>`).join("")}</div>
+    <div class="note">These lists live on this phone. Your PC's Culture dashboard has the full catalogue.</div>`;
+  document.querySelectorAll(".list .x").forEach(b => b.onclick = () => { delete S.lists[which][b.dataset.id]; save(); render(); });
+}
+
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => { app.tab = b.dataset.tab; render(); });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+load();
+</script>
+</body>
+</html>
