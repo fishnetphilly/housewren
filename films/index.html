@@ -100,10 +100,10 @@
 <script>
 "use strict";
 // The Mulberry Lyrebird's daily film game. Films come from data/today.json (written by the Aviary on Jeff's PC).
-// Each answer is kept on this phone and sent to a private topic that only his PC reads; the PC lists the answers
-// it has received in today.json, and anything it hasn't confirmed is sent again.
+// Each answer is kept on this phone and sent to a private topic that only his PC reads (it collects once a day);
+// the PC lists the answers it has received in today.json, and anything it hasn't confirmed is sent again.
 const STORE = "dailyfilms.v1";
-const RESEND_MS = 6 * 3600 * 1000;
+const RESEND_MS = 30 * 3600 * 1000;   // the three copies cover 34 hours; after that, send again
 const HOLD_MS = 450, SWIPE_PX = 90;
 let S = { pair: null, answers: [], lists: { watch: {}, rewatch: {} } };
 try { S = Object.assign(S, JSON.parse(localStorage.getItem(STORE) || "{}")); } catch (e) {}
@@ -157,9 +157,16 @@ async function flush() {
   if (!due.length) return;
   const body = JSON.stringify({ v: 1, answers: due.map(({ uid, film, seen, verdict, stars, rewatch, at }) =>
     ({ uid, film, seen, verdict, stars, rewatch, at })) });
+  // The PC collects once a day, but the topic only keeps a message 12 hours. So each batch goes three times:
+  // now, and scheduled for 11 and 22 hours later, which covers any time in the next day and a half. The PC
+  // records each answer once (by its id) and lists what it got in today.json, which stops the re-sending.
   try {
-    const r = await fetch(S.pair.server + "/" + S.pair.topic, { method: "POST", body });
-    if (r.ok) { for (const a of due) a.sentAt = now; save(); }
+    const url = S.pair.server + "/" + S.pair.topic;
+    const r = await fetch(url, { method: "POST", body });
+    if (r.ok) {
+      for (const a of due) a.sentAt = now; save();
+      for (const d of ["11h", "22h"]) fetch(url + "?delay=" + d, { method: "POST", body }).catch(() => {});
+    }
   } catch (e) {}
 }
 window.addEventListener("online", flush);
