@@ -1,1 +1,97 @@
-{"day": null, "made_at": null, "films": [], "received": []}
+{
+ "day": "2026-12-12",
+ "made_at": "2026-12-12T20:08:51-05:00",
+ "films": [
+  {
+   "id": 471,
+   "title": "Burnt Offerings",
+   "year": 1976,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/2ipG69lXOjGMX7F7qxJQzUoiUsd.jpg",
+   "overview": "A family moves into a large old mansion in the countryside which seems to have a mysterious and sinister power over its new residents.",
+   "because": "Because you rated Carrie 5 stars"
+  },
+  {
+   "id": 472,
+   "title": "El padrino: The Latin Godfather",
+   "year": 2004,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/10J7EQ8WvMYku8lcZrLewV2Ko4I.jpg",
+   "overview": "In the streets of East Los Angeles, Manny is a formidable drug dealer. Impressed by his extravagant lifestyle and prowess, his young son, Kilo, yearns to follow in his footsteps. Kilo resolves to learn how to prosper in the drug world, and his new life as a dealer begins. In a world where a man wants everything, he may end up with nothing.",
+   "because": "Because you rated Bronson 5 stars"
+  },
+  {
+   "id": 284,
+   "title": "Hereditary",
+   "year": 2018,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/4GFPuL14eXi66V96xBWY73Y9PfR.jpg",
+   "overview": "When the matriarch of the Graham family passes away, her daughter begins to unravel cryptic and increasingly terrifying secrets about her ancestry.",
+   "because": "Because you rated Carrie 5 stars"
+  },
+  {
+   "id": 473,
+   "title": "The Entity",
+   "year": 1982,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/aUm4Jn9q55OhdHVzYWAUBXNY4G7.jpg",
+   "overview": "A single mom is raped by an invisible force. Her psychiatrist believes the experience stems from childhood trauma, while she knows something supernatural is at play.",
+   "because": "Because you rated Carrie 5 stars"
+  },
+  {
+   "id": 329,
+   "title": "Other Mommy",
+   "year": 2026,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
+   "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
+   "because": "Because you rated Carrie 5 stars"
+  },
+  {
+   "id": 474,
+   "title": "Gotti",
+   "year": 1996,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/4ZeKN0jnXHlyloMFba1Xe4C1ell.jpg",
+   "overview": "John Gotti, the head of a small New York mafia crew breaks a few of the old family rules. He rises to become the head of the Gambino family and the most well-known mafia boss in America. Life is good, but suspicion creeps in, and greed, rule-breaking and his high public profile all threaten to topple him.",
+   "because": "Because you rated Bronson 5 stars"
+  },
+  {
+   "id": 475,
+   "title": "Al Capone",
+   "year": 1959,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/xmtLUojTRYTswWEx7U9lWjZeZtx.jpg",
+   "overview": "In this unusually accurate biography, small-time hood Al Capone comes to Chicago at the dawn of Prohibition to be the bodyguard of racketeer Johnny Torrio. Capone's rise in Chicago gangdom is followed through murder, extortion, and political fraud. He becomes head of Chicago's biggest \"business,\" but moves inexorably toward his downfall and ignominious end.",
+   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
+  },
+  {
+   "id": 343,
+   "title": "Snow White and the Seven Dwarfs",
+   "year": 1938,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/3VAHfuNb6Z7UiW12iYKANSPBl8m.jpg",
+   "overview": "A beautiful girl, Snow White, takes refuge in the forest in the house of seven dwarfs to hide from her stepmother, the wicked Queen. The Queen is jealous because she wants to be known as \"the fairest in the land,\" and Snow White's beauty surpasses her own.",
+   "because": "From the classics deck: have you seen it?"
+  },
+  {
+   "id": 322,
+   "title": "The Green Mile",
+   "year": 1999,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
+   "overview": "A supernatural tale set on death row in a Southern prison, where gentle giant John Coffey possesses the mysterious power to heal people's ailments. When the cell block's head guard, Paul Edgecomb, recognizes Coffey's miraculous gift, he tries desperately to help stave off the condemned man's execution.",
+   "because": "From the classics deck: have you seen it?"
+  },
+  {
+   "id": 347,
+   "title": "Bride of Frankenstein",
+   "year": 1935,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/5241zUwe7rC17MNc2QpCBKKdp1N.jpg",
+   "overview": "After recovering from injuries sustained in the mob attack upon himself and his creation, Dr. Henry Frankenstein falls under control of his former mentor, Dr. Pretorius, who insists the now-chastened doctor resume his experiments in creating new life. Meanwhile, the Monster remains on the run from those who wish to destroy him.",
+   "because": "From the classics deck: have you seen it?"
+  }
+ ],
+ "received": []
+}
