@@ -1,97 +1,99 @@
 {
- "day": "2026-12-12",
- "made_at": "2026-12-12T20:08:51-05:00",
+ "day": "2026-12-13",
+ "made_at": "2026-12-13T06:40:08-05:00",
  "films": [
   {
-   "id": 471,
-   "title": "Burnt Offerings",
-   "year": 1976,
+   "id": 476,
+   "title": "Conan the Destroyer",
+   "year": 1984,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/2ipG69lXOjGMX7F7qxJQzUoiUsd.jpg",
-   "overview": "A family moves into a large old mansion in the countryside which seems to have a mysterious and sinister power over its new residents.",
-   "because": "Because you rated Carrie 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/m5i7S46DT1ESy7URkh2l92awGRr.jpg",
+   "overview": "Conan is commissioned by the evil queen Taramis to safely escort a teen princess and her powerful bodyguard to a far away castle to retrieve the magic Horn of Dagoth. Unknown to Conan, the queen plans to sacrifice the princess when she returns and inherit her kingdom after the bodyguard kills Conan. The queen's plans fail to take into consideration Conan's strength and cunning and the abilities of",
+   "because": "Because you rated Conan the Barbarian 5 stars"
   },
   {
-   "id": 472,
-   "title": "El padrino: The Latin Godfather",
-   "year": 2004,
+   "id": 477,
+   "title": "Being James Bond",
+   "year": 2021,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/10J7EQ8WvMYku8lcZrLewV2Ko4I.jpg",
-   "overview": "In the streets of East Los Angeles, Manny is a formidable drug dealer. Impressed by his extravagant lifestyle and prowess, his young son, Kilo, yearns to follow in his footsteps. Kilo resolves to learn how to prosper in the drug world, and his new life as a dealer begins. In a world where a man wants everything, he may end up with nothing.",
+   "poster": "https://image.tmdb.org/t/p/w342/kKG9gieki5wgEcVXLfnX1lbOcrO.jpg",
+   "overview": "Daniel Craig candidly reflects on his 15 year adventure as James Bond. Including never-before-seen archival footage from Casino Royale to the upcoming 25th film No Time To Die, Craig shares his personal memories in conversation with 007 producers, Michael G Wilson and Barbara Broccoli.",
+   "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
+  },
+  {
+   "id": 478,
+   "title": "Convict",
+   "year": 2014,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/mnvkok7eVau9Fg8BMDuwmk8JCZw.jpg",
+   "overview": "Set in the dark and old Parramatta prison built by the original convicts our lead character Ray a war veteran finds himself serving 18 months for manslaughter after defending his fiance. He soon realizes that the prison boss has it in for him and does everything possible to break Ray even going after his fiance.",
    "because": "Because you rated Bronson 5 stars"
   },
   {
-   "id": 284,
-   "title": "Hereditary",
-   "year": 2018,
+   "id": 479,
+   "title": "Filth",
+   "year": 2013,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/4GFPuL14eXi66V96xBWY73Y9PfR.jpg",
-   "overview": "When the matriarch of the Graham family passes away, her daughter begins to unravel cryptic and increasingly terrifying secrets about her ancestry.",
-   "because": "Because you rated Carrie 5 stars"
-  },
-  {
-   "id": 473,
-   "title": "The Entity",
-   "year": 1982,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/aUm4Jn9q55OhdHVzYWAUBXNY4G7.jpg",
-   "overview": "A single mom is raped by an invisible force. Her psychiatrist believes the experience stems from childhood trauma, while she knows something supernatural is at play.",
-   "because": "Because you rated Carrie 5 stars"
-  },
-  {
-   "id": 329,
-   "title": "Other Mommy",
-   "year": 2026,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
-   "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
-   "because": "Because you rated Carrie 5 stars"
-  },
-  {
-   "id": 474,
-   "title": "Gotti",
-   "year": 1996,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/4ZeKN0jnXHlyloMFba1Xe4C1ell.jpg",
-   "overview": "John Gotti, the head of a small New York mafia crew breaks a few of the old family rules. He rises to become the head of the Gambino family and the most well-known mafia boss in America. Life is good, but suspicion creeps in, and greed, rule-breaking and his high public profile all threaten to topple him.",
-   "because": "Because you rated Bronson 5 stars"
-  },
-  {
-   "id": 475,
-   "title": "Al Capone",
-   "year": 1959,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/xmtLUojTRYTswWEx7U9lWjZeZtx.jpg",
-   "overview": "In this unusually accurate biography, small-time hood Al Capone comes to Chicago at the dawn of Prohibition to be the bodyguard of racketeer Johnny Torrio. Capone's rise in Chicago gangdom is followed through murder, extortion, and political fraud. He becomes head of Chicago's biggest \"business,\" but moves inexorably toward his downfall and ignominious end.",
+   "poster": "https://image.tmdb.org/t/p/w342/tzTKDgF6GcGaxKvRHR5J4MeWJ7b.jpg",
+   "overview": "A bigoted junkie cop suffering from borderline personality disorder and drug addiction manipulates and hallucinates his way in a bid to secure promotion.",
    "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
   },
   {
-   "id": 343,
-   "title": "Snow White and the Seven Dwarfs",
-   "year": 1938,
+   "id": 480,
+   "title": "The Number 23",
+   "year": 2007,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/3VAHfuNb6Z7UiW12iYKANSPBl8m.jpg",
-   "overview": "A beautiful girl, Snow White, takes refuge in the forest in the house of seven dwarfs to hide from her stepmother, the wicked Queen. The Queen is jealous because she wants to be known as \"the fairest in the land,\" and Snow White's beauty surpasses her own.",
+   "poster": "https://image.tmdb.org/t/p/w342/iPJwdvgX3I5dEw9QhDOG3hxUvMp.jpg",
+   "overview": "Animal control officer Walter Sparrow becomes obsessed with a novel that he believes was written about him, as more and more similarities between himself and his literary alter ego seem to arise.",
+   "because": "Because you rated The Double 5 stars"
+  },
+  {
+   "id": 481,
+   "title": "Rapid Fire",
+   "year": 1992,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/sjZ3eS5Cvi7aS6nf4qwcTL2NS6P.jpg",
+   "overview": "College student Jake Lo is pursued by smugglers, mobsters and crooked federal agents after he witnesses a murder by a Mafia kingpin.",
+   "because": "Because you rated Training Day 5 stars"
+  },
+  {
+   "id": 482,
+   "title": "Kiss Kiss Bang Bang",
+   "year": 2005,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/aWfjIkpENFX6Uw82pET7EQ6jnrd.jpg",
+   "overview": "A petty thief posing as an actor is brought to Los Angeles for an unlikely audition and finds himself in the middle of a murder investigation along with his high school dream girl and a detective who's been training him for his upcoming role...",
+   "because": "Because you rated Hit Man 5 stars"
+  },
+  {
+   "id": 326,
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "year": 2026,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/jNcZH8yplxttRlf0wwqfGGMKHxX.jpg",
+   "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
    "because": "From the classics deck: have you seen it?"
   },
   {
-   "id": 322,
-   "title": "The Green Mile",
-   "year": 1999,
+   "id": 351,
+   "title": "All Quiet on the Western Front",
+   "year": 1930,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
-   "overview": "A supernatural tale set on death row in a Southern prison, where gentle giant John Coffey possesses the mysterious power to heal people's ailments. When the cell block's head guard, Paul Edgecomb, recognizes Coffey's miraculous gift, he tries desperately to help stave off the condemned man's execution.",
+   "poster": "https://image.tmdb.org/t/p/w342/1wZUB08igw8iLUgF1r4T6aJD65b.jpg",
+   "overview": "When a group of idealistic young men join the German Army during the Great War, they are assigned to the Western Front, where their patriotism is destroyed by the harsh realities of combat.",
    "because": "From the classics deck: have you seen it?"
   },
   {
-   "id": 347,
-   "title": "Bride of Frankenstein",
-   "year": 1935,
+   "id": 330,
+   "title": "Hope",
+   "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/5241zUwe7rC17MNc2QpCBKKdp1N.jpg",
-   "overview": "After recovering from injuries sustained in the mob attack upon himself and his creation, Dr. Henry Frankenstein falls under control of his former mentor, Dr. Pretorius, who insists the now-chastened doctor resume his experiments in creating new life. Meanwhile, the Monster remains on the run from those who wish to destroy him.",
+   "poster": "https://image.tmdb.org/t/p/w342/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+   "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
    "because": "From the classics deck: have you seen it?"
   }
  ],
- "received": []
+ "received": [
+  "mxl5erq8qw9to9pa"
+ ]
 }
