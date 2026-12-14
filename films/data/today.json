@@ -1,99 +1,109 @@
 {
- "day": "2026-12-13",
- "made_at": "2026-12-13T06:40:08-05:00",
+ "day": "2026-12-14",
+ "made_at": "2026-12-14T06:40:03-05:00",
  "films": [
   {
-   "id": 476,
-   "title": "Conan the Destroyer",
-   "year": 1984,
+   "id": 84,
+   "title": "The Exorcist",
+   "year": 1973,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/m5i7S46DT1ESy7URkh2l92awGRr.jpg",
-   "overview": "Conan is commissioned by the evil queen Taramis to safely escort a teen princess and her powerful bodyguard to a far away castle to retrieve the magic Horn of Dagoth. Unknown to Conan, the queen plans to sacrifice the princess when she returns and inherit her kingdom after the bodyguard kills Conan. The queen's plans fail to take into consideration Conan's strength and cunning and the abilities of",
-   "because": "Because you rated Conan the Barbarian 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg",
+   "overview": "When a demonic entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life.",
+   "because": "Because you rated Carrie 5 stars"
   },
   {
-   "id": 477,
-   "title": "Being James Bond",
-   "year": 2021,
+   "id": 483,
+   "title": "Case 39",
+   "year": 2009,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/kKG9gieki5wgEcVXLfnX1lbOcrO.jpg",
-   "overview": "Daniel Craig candidly reflects on his 15 year adventure as James Bond. Including never-before-seen archival footage from Casino Royale to the upcoming 25th film No Time To Die, Craig shares his personal memories in conversation with 007 producers, Michael G Wilson and Barbara Broccoli.",
-   "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/b16EjFeHd2AwoYXWUne7DA346pU.jpg",
+   "overview": "In her many years as a social worker, Emily Jenkins believes she has seen it all, until she meets 10-year-old Lilith and the girl's cruel parents. Emily's worst fears are confirmed when the parents try to harm the child, and so Emily assumes custody of Lilith while she looks for a foster family. However, Emily soon finds that dark forces surround the seemingly innocent girl, and the more she tries",
+   "because": "Because you rated Carrie 5 stars"
   },
   {
-   "id": 478,
-   "title": "Convict",
-   "year": 2014,
+   "id": 484,
+   "title": "Borat Subsequent Moviefilm: Delivery of Prodigious Bribe to American Regime for Make Benefit Once Glorious Nation of Kazakhstan",
+   "year": 2020,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/mnvkok7eVau9Fg8BMDuwmk8JCZw.jpg",
-   "overview": "Set in the dark and old Parramatta prison built by the original convicts our lead character Ray a war veteran finds himself serving 18 months for manslaughter after defending his fiance. He soon realizes that the prison boss has it in for him and does everything possible to break Ray even going after his fiance.",
-   "because": "Because you rated Bronson 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/3L1Ml5RWjFVfVq3rQENvgFymT0U.jpg",
+   "overview": "14 years after making a film about his journey across the USA, Borat risks life and limb when he returns to the United States with his young daughter, and reveals more about the culture, the COVID-19 pandemic, and the political elections.",
+   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
   },
   {
-   "id": 479,
-   "title": "Filth",
-   "year": 2013,
+   "id": 485,
+   "title": "Mo' Better Blues",
+   "year": 1990,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/tzTKDgF6GcGaxKvRHR5J4MeWJ7b.jpg",
-   "overview": "A bigoted junkie cop suffering from borderline personality disorder and drug addiction manipulates and hallucinates his way in a bid to secure promotion.",
-   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/sEa6m5RjfrqfTzY1eHkC85shiUF.jpg",
+   "overview": "Talented but self-centered trumpeter Bleek Gilliam is obsessed with his music and indecisive about his girlfriends Indigo and Clarke. When he is forced to come to the aid of his manager and childhood friend, Bleek finds his world more fragile than he ever imagined.",
+   "because": "Because you rated Whiplash 5 stars"
   },
   {
-   "id": 480,
-   "title": "The Number 23",
-   "year": 2007,
+   "id": 486,
+   "title": "Gerald's Game",
+   "year": 2017,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/iPJwdvgX3I5dEw9QhDOG3hxUvMp.jpg",
-   "overview": "Animal control officer Walter Sparrow becomes obsessed with a novel that he believes was written about him, as more and more similarities between himself and his literary alter ego seem to arise.",
-   "because": "Because you rated The Double 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/32dippiypDdaKv7XFEfUlQ7kPup.jpg",
+   "overview": "When her husband's sex game goes wrong, Jessie (who is handcuffed to a bed in a remote lake house) faces warped visions, dark secrets and a dire choice.",
+   "because": "Because you rated Carrie 5 stars"
   },
   {
-   "id": 481,
-   "title": "Rapid Fire",
-   "year": 1992,
+   "id": 392,
+   "title": "Idiocracy",
+   "year": 2006,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/sjZ3eS5Cvi7aS6nf4qwcTL2NS6P.jpg",
-   "overview": "College student Jake Lo is pursued by smugglers, mobsters and crooked federal agents after he witnesses a murder by a Mafia kingpin.",
-   "because": "Because you rated Training Day 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/6cTHBq49ApwsJaRr3ojlY1cmiXk.jpg",
+   "overview": "To test its top-secret Human Hibernation Project, the Pentagon picks the most average European-Americans it can find - an Army private and a prostitute - and sends them to the year 2505 after a series of freak events. But when they arrive, they find a civilization so dumbed-down that they're the smartest people around.",
+   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
   },
   {
-   "id": 482,
-   "title": "Kiss Kiss Bang Bang",
-   "year": 2005,
+   "id": 487,
+   "title": "Fame",
+   "year": 1980,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/aWfjIkpENFX6Uw82pET7EQ6jnrd.jpg",
-   "overview": "A petty thief posing as an actor is brought to Los Angeles for an unlikely audition and finds himself in the middle of a murder investigation along with his high school dream girl and a detective who's been training him for his upcoming role...",
-   "because": "Because you rated Hit Man 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/ewuGn4kxsqbYfgSO8Y5kzYlBcKE.jpg",
+   "overview": "A chronicle of the lives of several teenagers who attend a New York high school for students gifted in the performing arts.",
+   "because": "Because you rated Whiplash 5 stars"
   },
   {
-   "id": 326,
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "id": 309,
+   "title": "Batman: Knightfall Part 1: Knightfall",
    "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/jNcZH8yplxttRlf0wwqfGGMKHxX.jpg",
-   "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+   "poster": "https://image.tmdb.org/t/p/w342/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+   "overview": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
    "because": "From the classics deck: have you seen it?"
   },
   {
-   "id": 351,
-   "title": "All Quiet on the Western Front",
-   "year": 1930,
+   "id": 334,
+   "title": "Guarding Stars",
+   "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/1wZUB08igw8iLUgF1r4T6aJD65b.jpg",
-   "overview": "When a group of idealistic young men join the German Army during the Great War, they are assigned to the Western Front, where their patriotism is destroyed by the harsh realities of combat.",
+   "poster": "https://image.tmdb.org/t/p/w342/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+   "overview": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
    "because": "From the classics deck: have you seen it?"
   },
   {
-   "id": 330,
-   "title": "Hope",
-   "year": 2026,
+   "id": 16,
+   "title": "King Kong",
+   "year": 1933,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-   "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+   "poster": "https://image.tmdb.org/t/p/w342/lHlnxKL5GbgRibyRFI7n1Ey850i.jpg",
+   "overview": "Adventurous filmmaker Carl Denham sets out to produce a motion picture unlike anything the world has seen before. Alongside his leading lady Ann Darrow and his first mate Jack Driscoll, they arrive on an island and discover a legendary creature said to be neither beast nor man. Denham captures the monster to be displayed on Broadway as King Kong, the eighth wonder of the world.",
    "because": "From the classics deck: have you seen it?"
   }
  ],
  "received": [
+  "mxmoq1tga5mtrbsb",
+  "mxmoqbgslbfo5w6b",
+  "mxmoqj83sx87g6zo",
+  "mxmoqrfztchb40wr",
+  "mxmoqum17xxx9vow",
+  "mxmor0ynsg8hew0m",
+  "mxmore2z3akl3rrz",
+  "mxmorh40063aeubr",
+  "mxmorjogzs7tximc",
+  "mxmorrlqiwq5twe1",
   "mxl5erq8qw9to9pa"
  ]
 }
