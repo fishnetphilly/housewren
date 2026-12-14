@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-14T08:00:15-05:00",
+ "generated_at": "2026-12-14T18:00:13-05:00",
  "last_check": {
-  "finished_at": "2026-12-14T08:00:15-05:00",
+  "finished_at": "2026-12-14T18:00:12-05:00",
   "outcome": "ok",
   "message": "finished",
   "new": 16
@@ -2270,6 +2270,29 @@
    "first_seen": "2026-11-21T22:24:19-05:00"
   },
   {
+   "id": "cl:xfRrLmTFYJAg5su9DBEXPP",
+   "url": "https://www.craigslist.org/view/d/philadelphia-last-one-bedroom-apartment/xfRrLmTFYJAg5su9DBEXPP",
+   "title": "Last one bedroom apartment for the next sixty days! Parking.",
+   "price": 1595,
+   "bedrooms": 1,
+   "sqft": 616,
+   "location": "Roxborough Manayunk",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T18:00:12-05:00"
+  },
+  {
    "id": "cl:fkxDRdnT93wM8zppcR9XXN",
    "url": "https://www.craigslist.org/view/d/philadelphia-wake-up-fall-in-love/fkxDRdnT93wM8zppcR9XXN",
    "title": "\u00f0 Wake Up & Fall in Love! Stunning East Falls 1 bed with a Sunrise Vi",
@@ -3921,6 +3944,30 @@
    "first_seen": "2026-11-15T21:16:56-05:00"
   },
   {
+   "id": "cl:1mqNG2DGCaGHzvmgUe4gtV",
+   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-and-cozy-bedroom/1mqNG2DGCaGHzvmgUe4gtV",
+   "title": "Spacious and Cozy Bedroom in Quiet Neighborhood",
+   "price": 600,
+   "bedrooms": null,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T18:00:12-05:00"
+  },
+  {
    "id": "cl:6z3RvnLrRRYqk1gUjDWFxb",
    "url": "https://www.craigslist.org/view/d/philadelphia-furnished-rooms-for-rent/6z3RvnLrRRYqk1gUjDWFxb",
    "title": "Furnished rooms for rent Logan 480ft",
@@ -4831,6 +4878,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-17T16:23:59-05:00"
+  },
+  {
+   "id": "cl:tQjjoUuB3pfESLhhjvktfE",
+   "url": "https://www.craigslist.org/view/d/philadelphia-private-furnished-space/tQjjoUuB3pfESLhhjvktfE",
+   "title": "Private Furnished Space for Female Residents",
+   "price": 750,
+   "bedrooms": null,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T18:00:12-05:00"
   },
   {
    "id": "cl:quhjMajRTwrV2xbXRpPdek",
@@ -6057,6 +6128,30 @@
    "first_seen": "2026-12-12T18:00:14-05:00"
   },
   {
+   "id": "cl:au1tSJbg2RY3eXDmbJS1oG",
+   "url": "https://www.craigslist.org/view/d/philadelphia-ready-to-move-in-furnished/au1tSJbg2RY3eXDmbJS1oG",
+   "title": "Ready-to-Move-In Furnished Bedroom Available",
+   "price": 1070,
+   "bedrooms": null,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T18:00:12-05:00"
+  },
+  {
    "id": "cl:bbpRKhBT2QkYM2gNeoMTDY",
    "url": "https://www.craigslist.org/view/d/philadelphia-sunny-apartment-with-great/bbpRKhBT2QkYM2gNeoMTDY",
    "title": "Sunny Apartment with Great View, Shared Backyard & Parking Available",
@@ -6705,6 +6800,30 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:8gfZqrGxbRNXR5YjhNgYTo",
+   "url": "https://www.craigslist.org/view/d/philadelphia-bedroom-apartment/8gfZqrGxbRNXR5YjhNgYTo",
+   "title": "1 Bedroom apartment",
+   "price": 1600,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Fishtown/Olde Kensington/ Norris Square",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T18:00:12-05:00"
+  },
+  {
    "id": "cl:frMCf3i6WV3w11zkTP4wak",
    "url": "https://www.craigslist.org/view/d/philadelphia-928-moyamensing-ave/frMCf3i6WV3w11zkTP4wak",
    "title": "928 E. Moyamensing Ave",
@@ -6892,6 +7011,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-23T08:00:14-05:00"
+  },
+  {
+   "id": "cl:xsbhJ7Sxc6zufKef179SDU",
+   "url": "https://www.craigslist.org/view/d/gwynedd-luxurious-bed-bath-available/xsbhJ7Sxc6zufKef179SDU",
+   "title": "Luxurious 1 bed / 1 bath available with convenient washer & dryer",
+   "price": 1900,
+   "bedrooms": 1,
+   "sqft": 680,
+   "location": "North Wales - Oxford Park",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T18:00:12-05:00"
   },
   {
    "id": "cl:dHJi8bYsVz5TSpXtALk3hg",
@@ -7359,6 +7501,30 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:s2KzAPkKq7HG92iuEeGYhx",
+   "url": "https://www.craigslist.org/view/d/media-happy-home-clean-quiet-safe-room/s2KzAPkKq7HG92iuEeGYhx",
+   "title": "Happy home- Clean quiet, safe room in a cute walkable town!",
+   "price": 550,
+   "bedrooms": 4,
+   "sqft": null,
+   "location": "Media",
+   "type": "room",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-08T18:00:46-05:00"
+  },
+  {
    "id": "cl:rxUgnHvB7UCvUCMMZhZLN3",
    "url": "https://www.craigslist.org/view/d/media-nice-room-cozy-clean-house-and/rxUgnHvB7UCvUCMMZhZLN3",
    "title": "Nice room , cozy clean house and a safe, walkable family town",
@@ -7381,30 +7547,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:s2KzAPkKq7HG92iuEeGYhx",
-   "url": "https://www.craigslist.org/view/d/media-happy-home-clean-quiet-safe-room/s2KzAPkKq7HG92iuEeGYhx",
-   "title": "Happy home- Clean quiet, safe room in a cute walkable town!",
-   "price": 600,
-   "bedrooms": 4,
-   "sqft": null,
-   "location": "Media",
-   "type": "room",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-12-08T18:00:46-05:00"
   },
   {
    "id": "cl:xtKD6rdoAgQoTpayMiv5Y2",
@@ -7741,6 +7883,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-08T18:00:46-05:00"
+  },
+  {
+   "id": "cl:9TxCqT5PepzpRJNZbJVdtU",
+   "url": "https://www.craigslist.org/view/d/southampton-apt-bedroom-bathroom/9TxCqT5PepzpRJNZbJVdtU",
+   "title": "*Apt. 1 bedroom + bathroom + kitchen / private property/ Available Now",
+   "price": 1000,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Churchville, Richboro , Buck county",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-14T18:00:12-05:00"
   },
   {
    "id": "cl:aSvg7MmdpMR3ukTZpCA6o6",
@@ -9253,174 +9419,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-27T08:00:15-05:00"
-  },
-  {
-   "id": "cl:wDULLsYWF7meybjRBJaZjV",
-   "url": "https://www.craigslist.org/view/d/gwynedd-cozy-place-for-you-and-your/wDULLsYWF7meybjRBJaZjV",
-   "title": "A cozy place for you and your pets to call home. Pet friendly!",
-   "price": 1904,
-   "bedrooms": 1,
-   "sqft": 798,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:8PdTXUyDv5ivyYhHej11Nn",
-   "url": "https://www.craigslist.org/view/d/thorndale-huge-bed-apartment-with-huge/8PdTXUyDv5ivyYhHej11Nn",
-   "title": "HUGE 1 Bed Apartment With HUGE Kitchen!!!",
-   "price": 1925,
-   "bedrooms": 1,
-   "sqft": 910,
-   "location": "Thorndale",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-18T20:46:27-05:00"
-  },
-  {
-   "id": "cl:tUtGR3B8jhYj8WyazHQswN",
-   "url": "https://www.craigslist.org/view/d/thorndale-huge-bed-apartment-with-huge/tUtGR3B8jhYj8WyazHQswN",
-   "title": "HUGE 1 Bed Apartment With HUGE Kitchen!!!",
-   "price": 1925,
-   "bedrooms": 1,
-   "sqft": 910,
-   "location": "Thorndale",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-12-07T18:00:13-05:00"
-  },
-  {
-   "id": "cl:8FiqbtBQcPvcBnZxZ1eRpC",
-   "url": "https://www.craigslist.org/view/d/morrisville-1-on-the-delaware-canal/8FiqbtBQcPvcBnZxZ1eRpC",
-   "title": "3/1 on the Delaware Canal with paid utilities",
-   "price": 1995,
-   "bedrooms": 3,
-   "sqft": 1200,
-   "location": "Morrisville",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:t325eu5Y7ZWe1riVdRcbFH",
-   "url": "https://www.craigslist.org/view/d/upper-darby-duplex-house-for-rent-near/t325eu5Y7ZWe1riVdRcbFH",
-   "title": "Duplex house for rent near 69th Street",
-   "price": 1999,
-   "bedrooms": 3,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:2V6a9hM4ct4M9FrseHyoHF",
-   "url": "https://www.craigslist.org/view/d/philadelphia-bedrooms-and-25-townhouse/2V6a9hM4ct4M9FrseHyoHF",
-   "title": "3 bedrooms and 2.5 townhouse unit for rent",
-   "price": 2000,
-   "bedrooms": 3,
-   "sqft": 1800,
-   "location": "(Jamison)",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:7U4ykbqqMESFk1NSe8g91o",
-   "url": "https://www.craigslist.org/view/d/flourtown-bed-bathroom-apartment-for/7U4ykbqqMESFk1NSe8g91o",
-   "title": "2 Bed 1 bathroom apartment for rent",
-   "price": 2000,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": "Flourtown",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
   }
  ]
 }
