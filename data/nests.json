@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T18:00:12-05:00",
+ "generated_at": "2026-12-14T08:00:15-05:00",
  "last_check": {
-  "finished_at": "2026-12-13T18:00:11-05:00",
+  "finished_at": "2026-12-14T08:00:15-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 9
+  "new": 16
  },
  "nests": [
   {
@@ -290,6 +290,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-11T08:00:36-05:00"
+  },
+  {
+   "id": "cl:1Qz8Zg3kFsJXSp3GJeg3wh",
+   "url": "https://www.craigslist.org/view/d/philadelphia-single-room-occupancy/1Qz8Zg3kFsJXSp3GJeg3wh",
+   "title": "Single Room Occupancy Newly Renovated",
+   "price": 500,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Northeast Philadelphia",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-14T08:00:15-05:00"
   },
   {
    "id": "cl:2W7aF6SmeacuTtDX5kfVsd",
@@ -2291,6 +2314,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T00:18:41-05:00"
+  },
+  {
+   "id": "cl:38zB9c2nb1mi8husNgxzwD",
+   "url": "https://www.craigslist.org/view/d/philadelphia-beautiful-mid-rise/38zB9c2nb1mi8husNgxzwD",
+   "title": "Beautiful Mid-Rise Apartment Near Rittenhouse Square \u00e2 $500 Security",
+   "price": 1605,
+   "bedrooms": 2,
+   "sqft": 1026,
+   "location": "RITTENHOUSE SQUARE",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T08:00:15-05:00"
   },
   {
    "id": "cl:3Cuub9Zyst3cXXL8gL8NVp",
@@ -4355,6 +4401,54 @@
    "first_seen": "2026-11-23T08:00:14-05:00"
   },
   {
+   "id": "cl:dQTf5r4946JPzhECP3tnQo",
+   "url": "https://www.craigslist.org/view/d/philadelphia-charming-one-bedroom/dQTf5r4946JPzhECP3tnQo",
+   "title": "\u00f0 \u00bb **Charming One Bedroom Apartment Filled With Natural Sunshine** \u00f0 \u00bb",
+   "price": 700,
+   "bedrooms": 1,
+   "sqft": 744,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T08:00:15-05:00"
+  },
+  {
+   "id": "cl:fL7KhcVsUFXWV67xrtb5jZ",
+   "url": "https://www.craigslist.org/view/d/philadelphia-beautifully-renovated-one/fL7KhcVsUFXWV67xrtb5jZ",
+   "title": "Beautifully Renovated One Bedroom Apartment",
+   "price": 700,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T08:00:15-05:00"
+  },
+  {
    "id": "cl:iQ1rKtDCrDuiGMwNfJ6FjJ",
    "url": "https://www.craigslist.org/view/d/philadelphia-3009-hemberger-st/iQ1rKtDCrDuiGMwNfJ6FjJ",
    "title": "**3009 N Hemberger St------------- Philadelphia, PA 19132",
@@ -4403,6 +4497,30 @@
    "first_seen": "2026-12-12T18:00:14-05:00"
   },
   {
+   "id": "cl:mYSSY544FjEv8nXTRW3ro1",
+   "url": "https://www.craigslist.org/view/d/philadelphia-this-bedroom-15-bathroom/mYSSY544FjEv8nXTRW3ro1",
+   "title": "This 2-Bedroom/1.5-Bathroom Townhome",
+   "price": 700,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T08:00:15-05:00"
+  },
+  {
    "id": "cl:nXVwJjqbLXLnvNHmC7PZuu",
    "url": "https://www.craigslist.org/view/d/philadelphia-welcome-to-306-south-camac/nXVwJjqbLXLnvNHmC7PZuu",
    "title": "Welcome to 306 South Camac St-2bed /2bath home",
@@ -4425,6 +4543,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-17T16:23:59-05:00"
+  },
+  {
+   "id": "cl:nsA947Garp4LpD9GHpvdpa",
+   "url": "https://www.craigslist.org/view/d/philadelphia-bedroom-bathroom-home/nsA947Garp4LpD9GHpvdpa",
+   "title": "2 bedroom, 1 bathroom home available for rent",
+   "price": 700,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T08:00:15-05:00"
   },
   {
    "id": "cl:oaqgkFD4iLAYqY5cSXuSCX",
@@ -4523,6 +4665,30 @@
    "first_seen": "2026-11-19T19:36:39-05:00"
   },
   {
+   "id": "cl:utj2pXatYhCoQ493HJbz36",
+   "url": "https://www.craigslist.org/view/d/philadelphia-beautifully-updated/utj2pXatYhCoQ493HJbz36",
+   "title": "BEAUTIFULLY UPDATED 2-BEDROOM HOME",
+   "price": 700,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T08:00:15-05:00"
+  },
+  {
    "id": "cl:ooU7oveB3aAdmCea8epac9",
    "url": "https://www.craigslist.org/view/d/philadelphia-modern-apartment-with/ooU7oveB3aAdmCea8epac9",
    "title": "*Modern Apartment with Great Views!",
@@ -4569,6 +4735,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T08:00:14-05:00"
+  },
+  {
+   "id": "cl:cDowN722FKo77cJUEcHec6",
+   "url": "https://www.craigslist.org/view/d/philadelphia-bright-and-spacious-this/cDowN722FKo77cJUEcHec6",
+   "title": "Bright and spacious, this two-bedroom, one-bath apartment",
+   "price": 750,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T08:00:15-05:00"
   },
   {
    "id": "cl:dBsHNaQ8nRPPZ1yeHUgeuk",
@@ -4905,6 +5095,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-25T08:00:14-05:00"
+  },
+  {
+   "id": "cl:f3Y8NEYkAYgchkKxHep7AS",
+   "url": "https://www.craigslist.org/view/d/philadelphia-bright-and-cozy-one/f3Y8NEYkAYgchkKxHep7AS",
+   "title": "\u00f0 \u00bb **Bright And Cozy One Bedroom Apartment Available Now** \u00f0 \u00bb",
+   "price": 800,
+   "bedrooms": 1,
+   "sqft": 799,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T08:00:15-05:00"
   },
   {
    "id": "cl:f4pFMj71DmH4R2num8TFNT",
@@ -5963,6 +6177,30 @@
    "first_seen": "2026-11-21T22:24:19-05:00"
   },
   {
+   "id": "cl:1hmDnX47jBZSUHvsNAkr2v",
+   "url": "https://www.craigslist.org/view/d/philadelphia-available-now-bed-bath/1hmDnX47jBZSUHvsNAkr2v",
+   "title": "AVAILABLE NOW! \u00f0 4 BED / 2 BATH HOME !!!",
+   "price": 1200,
+   "bedrooms": 4,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T08:00:15-05:00"
+  },
+  {
    "id": "cl:24YnBZmDpzsGR28JgPNfGf",
    "url": "https://www.craigslist.org/view/d/philadelphia-two-story-3bed-home-with/24YnBZmDpzsGR28JgPNfGf",
    "title": "Two Story 3Bed Home With Fromt Porch",
@@ -6201,6 +6439,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T00:18:41-05:00"
+  },
+  {
+   "id": "cl:qCYUP26xZr1uWjNwHg9FrN",
+   "url": "https://www.craigslist.org/view/d/philadelphia-move-right-in-to-this/qCYUP26xZr1uWjNwHg9FrN",
+   "title": "Move right in to this stunning home",
+   "price": 1300,
+   "bedrooms": 3,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-14T08:00:15-05:00"
   },
   {
    "id": "cl:c5pdquL7yd4BtzktuN7MR7",
@@ -9159,270 +9421,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:cg6jxekeWr3pWuQRR8g2x5",
-   "url": "https://www.craigslist.org/view/d/north-wales-make-yourself-at-home-in/cg6jxekeWr3pWuQRR8g2x5",
-   "title": "Make yourself at home in comfort and style! 2 Bed / 2 Bath 932 SqFt",
-   "price": 2064,
-   "bedrooms": 2,
-   "sqft": 932,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-13T18:00:11-05:00"
-  },
-  {
-   "id": "cl:7FZnfREP9NeuxDQKbsQq5h",
-   "url": "https://www.craigslist.org/view/d/thorndale-huge-kitchen-ground-floor-bed/7FZnfREP9NeuxDQKbsQq5h",
-   "title": "HUGE Kitchen - Ground Floor 2 Bed, 2 Bath",
-   "price": 2080,
-   "bedrooms": 2,
-   "sqft": 1070,
-   "location": "Thorndale",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:wMwbWuCrKoe7tMUS83M76W",
-   "url": "https://www.craigslist.org/view/d/thorndale-huge-kitchen-ground-floor-bed/wMwbWuCrKoe7tMUS83M76W",
-   "title": "HUGE Kitchen - Ground Floor 2 Bed, 2 Bath",
-   "price": 2080,
-   "bedrooms": 2,
-   "sqft": 1070,
-   "location": "Thorndale",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-24T08:00:16-05:00"
-  },
-  {
-   "id": "cl:1LSVaPdkn4tHjRiaDyA4xA",
-   "url": "https://www.craigslist.org/view/d/thorndale-2nd-floor-bed-bath-with/1LSVaPdkn4tHjRiaDyA4xA",
-   "title": "2nd Floor 2 Bed, 2 Bath With Balcony and HUGE Kitchen!!!",
-   "price": 2090,
-   "bedrooms": 2,
-   "sqft": 1070,
-   "location": "Thorndale",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-12-07T18:00:13-05:00"
-  },
-  {
-   "id": "cl:61szFbPGd442ekoQrhjm9q",
-   "url": "https://www.craigslist.org/view/d/thorndale-2nd-floor-bed-bath-with/61szFbPGd442ekoQrhjm9q",
-   "title": "2nd Floor 2 Bed, 2 Bath With Balcony and HUGE Kitchen!!!",
-   "price": 2090,
-   "bedrooms": 2,
-   "sqft": 1070,
-   "location": "Thorndale",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-18T20:46:27-05:00"
-  },
-  {
-   "id": "cl:ojqKY6cVxRS36NkMpwGC3o",
-   "url": "https://www.craigslist.org/view/d/thorndale-awesome-balcony-overlooking/ojqKY6cVxRS36NkMpwGC3o",
-   "title": "Awesome Balcony Overlooking Golf Course!!",
-   "price": 2090,
-   "bedrooms": 2,
-   "sqft": 1070,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:qKP92EamywA7tWr8aeEMeg",
-   "url": "https://www.craigslist.org/view/d/thorndale-awesome-balcony-overlooking/qKP92EamywA7tWr8aeEMeg",
-   "title": "Awesome Balcony Overlooking Golf Course!!",
-   "price": 2090,
-   "bedrooms": 2,
-   "sqft": 1070,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-12-07T18:00:13-05:00"
-  },
-  {
-   "id": "cl:nSkHqrXQSyM2UDbEX7xn3h",
-   "url": "https://www.craigslist.org/view/d/north-wales-well-equipped-kitchen/nSkHqrXQSyM2UDbEX7xn3h",
-   "title": "Well-equipped kitchen! Dishwasher included! Hunt Club Apartments",
-   "price": 2114,
-   "bedrooms": 2,
-   "sqft": 932,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-12T08:00:12-05:00"
-  },
-  {
-   "id": "cl:7UBKPj1KPeVYvk6JZudT5j",
-   "url": "https://www.craigslist.org/view/d/north-wales-embrace-style-discover-our/7UBKPj1KPeVYvk6JZudT5j",
-   "title": "Embrace style. Discover our unique living spaces.",
-   "price": 2166,
-   "bedrooms": 1,
-   "sqft": 680,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-13T18:00:11-05:00"
-  },
-  {
-   "id": "cl:c2VyVf6o1VjnSQrWy5xBX3",
-   "url": "https://www.craigslist.org/view/d/north-wales-make-yourself-at-home/c2VyVf6o1VjnSQrWy5xBX3",
-   "title": "Make yourself at home! Beautiful 1 bed, 1 bath in North Wales",
-   "price": 2166,
-   "bedrooms": 1,
-   "sqft": 680,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T18:00:13-05:00"
-  },
-  {
-   "id": "cl:psNG2WfmyhvvTodwXzh1BS",
-   "url": "https://www.craigslist.org/view/d/north-wales-let-us-show-you-the-home-of/psNG2WfmyhvvTodwXzh1BS",
-   "title": "Let us show you the home of your dreams! Tour our 1 Bed, 1 bath!",
-   "price": 2166,
-   "bedrooms": 1,
-   "sqft": 680,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T18:00:13-05:00"
   }
  ]
 }
