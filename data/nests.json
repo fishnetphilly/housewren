@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T18:00:13-05:00",
+ "generated_at": "2026-12-15T08:00:19-05:00",
  "last_check": {
-  "finished_at": "2026-12-14T18:00:12-05:00",
+  "finished_at": "2026-12-15T08:00:18-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 16
+  "new": 10
  },
  "nests": [
   {
@@ -180,6 +180,28 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T00:18:41-05:00"
+  },
+  {
+   "id": "cl:tBLM7SBHpA3KkgzQUcXvY7",
+   "url": "https://www.craigslist.org/view/d/philadelphia-modern-apartment-with-walk/tBLM7SBHpA3KkgzQUcXvY7",
+   "title": "Modern Apartment with Walk-In Closet, In-Unit Laundry Luxury Amenities",
+   "price": 1912,
+   "bedrooms": 1,
+   "sqft": 658,
+   "location": "CENTER CITY",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-15T08:00:18-05:00"
   },
   {
    "id": "cl:9xSkPgu9Hmc3YWNjTu45Xy",
@@ -3464,6 +3486,29 @@
    "odd_price": false,
    "duplicate": true,
    "first_seen": "2026-12-10T08:00:26-05:00"
+  },
+  {
+   "id": "cl:oLfLfib48RGtC7WsKOW2kw",
+   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-apartment/oLfLfib48RGtC7WsKOW2kw",
+   "title": "$1600.00 - 2br - 1000ft2 - Spacious 2-Bedroom Apartment \u00e2 Mount Airy",
+   "price": null,
+   "bedrooms": null,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-15T08:00:18-05:00"
   },
   {
    "id": "cl:tFZLh2Lv8RGVOdtUrzW2CA",
@@ -7597,6 +7642,30 @@
    "first_seen": "2026-11-15T21:16:55-05:00"
   },
   {
+   "id": "cl:45aGLarx5wzQsSKSjfAQYq",
+   "url": "https://www.craigslist.org/view/d/philadelphia-this-bed-bath-home-is/45aGLarx5wzQsSKSjfAQYq",
+   "title": "This 2 bed, 1 bath home is newly renovated and ready for move-in",
+   "price": 800,
+   "bedrooms": 2,
+   "sqft": 900,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-15T08:00:18-05:00"
+  },
+  {
    "id": "cl:pvs5pwRzL2jNmrFRXFuif4",
    "url": "https://www.craigslist.org/view/d/collegeville-collegeville-rooms-for-rent/pvs5pwRzL2jNmrFRXFuif4",
    "title": "Collegeville rooms for rent",
@@ -7715,6 +7784,30 @@
    "odd_price": false,
    "duplicate": true,
    "first_seen": "2026-11-21T22:24:19-05:00"
+  },
+  {
+   "id": "cl:fVKeAKnHQ3uQ4VvAyNauqc",
+   "url": "https://www.craigslist.org/view/d/philadelphia-this-bed-bath-home-is/fVKeAKnHQ3uQ4VvAyNauqc",
+   "title": "This 3 bed, 1 bath home is newly renovated and ready for move-in",
+   "price": 900,
+   "bedrooms": 3,
+   "sqft": 940,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-15T08:00:18-05:00"
   },
   {
    "id": "cl:oNNv1nAQM7711QkchCGTFS",
@@ -9133,6 +9226,30 @@
    "first_seen": "2026-11-23T18:00:13-05:00"
   },
   {
+   "id": "cl:1zaDvSjPJqFgHCQPG12tif",
+   "url": "https://www.craigslist.org/view/d/oreland-month-free-spacious-2br-in/1zaDvSjPJqFgHCQPG12tif",
+   "title": "1 MONTH FREE! Spacious 2BR in Oreland \u00e2 Walk to Train",
+   "price": 1600,
+   "bedrooms": 2,
+   "sqft": 740,
+   "location": "Oreland",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-15T08:00:18-05:00"
+  },
+  {
    "id": "cl:hvv1QphPiFjUpdeFnE5oX4",
    "url": "https://www.craigslist.org/view/d/bridgeport-two-bedrooms-1600-month/hvv1QphPiFjUpdeFnE5oX4",
    "title": "Two Bedrooms. $1,600 a Month. Three Bills You Can Forget.",
@@ -9299,126 +9416,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-20T12:22:36-05:00"
-  },
-  {
-   "id": "cl:twKBnsEvkKw7Wx68fWmNkN",
-   "url": "https://www.craigslist.org/view/d/langhorne-bedroom-15-bath-for-rent-in/twKBnsEvkKw7Wx68fWmNkN",
-   "title": "2 bedroom 1.5 bath for rent in Yardley",
-   "price": 1700,
-   "bedrooms": 2,
-   "sqft": 1260,
-   "location": "Yardley, PA",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-18T08:00:19-05:00"
-  },
-  {
-   "id": "cl:at5XQiKBM4k37uQbSRjJfh",
-   "url": "https://www.craigslist.org/view/d/hatboro-renovated-bedroom-in-beautiful/at5XQiKBM4k37uQbSRjJfh",
-   "title": "Renovated 2 Bedroom in Beautiful Community with Amazing Reviews",
-   "price": 1835,
-   "bedrooms": 2,
-   "sqft": 950,
-   "location": "Hatboro",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-19T19:36:39-05:00"
-  },
-  {
-   "id": "cl:73FiPC6MiYApSjBqG4mjPi",
-   "url": "https://www.craigslist.org/view/d/kapolei-completely-remodeled-bed-1bath/73FiPC6MiYApSjBqG4mjPi",
-   "title": "Completely Remodeled 2-Bed, 1Bath Apartment | Brand-New Everything",
-   "price": 1850,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": "Kapolei, HI",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T08:00:14-05:00"
-  },
-  {
-   "id": "cl:fMTEB7RmPePdzEg8KbFyGC",
-   "url": "https://www.craigslist.org/view/d/gwynedd-celebrate-space-and-comfort-in/fMTEB7RmPePdzEg8KbFyGC",
-   "title": "Celebrate space and comfort in our 1 BR.",
-   "price": 1900,
-   "bedrooms": 1,
-   "sqft": 680,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:qmEZNNbBkBBAmgU6s6pdar",
-   "url": "https://www.craigslist.org/view/d/gwynedd-stop-by-today-at-the-bed-bath/qmEZNNbBkBBAmgU6s6pdar",
-   "title": "Stop by today at the 1 bed / 1 bath of your dreams! 798 Sq Ft!",
-   "price": 1904,
-   "bedrooms": 1,
-   "sqft": 798,
-   "location": "North Wales - Oxford Park",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-27T08:00:15-05:00"
   }
  ]
 }
