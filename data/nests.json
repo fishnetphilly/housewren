@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T18:00:13-05:00",
+ "generated_at": "2026-12-16T08:00:19-05:00",
  "last_check": {
-  "finished_at": "2026-12-15T18:00:12-05:00",
+  "finished_at": "2026-12-16T08:00:19-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 6
+  "new": 7
  },
  "nests": [
   {
@@ -2775,6 +2775,29 @@
    "first_seen": "2026-11-18T08:00:19-05:00"
   },
   {
+   "id": "cl:wGnbyqVYdWPbEMnYMvH9LX",
+   "url": "https://www.craigslist.org/view/d/philadelphia-elevated-living-in-east/wGnbyqVYdWPbEMnYMvH9LX",
+   "title": "\u00e2 \u00a8 Elevated Living in East Falls! \u00e2 \u00a8",
+   "price": 1999,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-16T08:00:18-05:00"
+  },
+  {
    "id": "cl:4jrWVfKBGZsrm6pJX57Q8S",
    "url": "https://www.craigslist.org/view/d/philadelphia-option-for-month-to-month/4jrWVfKBGZsrm6pJX57Q8S",
    "title": "****OPTION FOR MONTH TO MONTH **BLOCKS TO CLARK PARK ***",
@@ -4681,6 +4704,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-14T08:00:15-05:00"
+  },
+  {
+   "id": "cl:mqbzaoZ3n9oEX7wJFsMUeC",
+   "url": "https://www.craigslist.org/view/d/philadelphia-this-house-has-one-large/mqbzaoZ3n9oEX7wJFsMUeC",
+   "title": "This house has one large bedroom, one small bedroom",
+   "price": 700,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-16T08:00:18-05:00"
   },
   {
    "id": "cl:nXVwJjqbLXLnvNHmC7PZuu",
@@ -7496,6 +7543,29 @@
    "first_seen": "2026-12-13T08:00:12-05:00"
   },
   {
+   "id": "cl:rCEmHxT58RGPGZUleW8jZQ",
+   "url": "https://www.craigslist.org/view/d/philadelphia-upgraded-bed-bath-first/rCEmHxT58RGPGZUleW8jZQ",
+   "title": "$1550.00 - 2br - Upgraded 2 Bed, 1 Bath First-Floor Apartment with Off-Street Parking \u00e2",
+   "price": null,
+   "bedrooms": null,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-16T08:00:18-05:00"
+  },
+  {
    "id": "cl:4kKc8DHDumBWTikHMv6NKp",
    "url": "https://www.craigslist.org/view/d/dublin-looking-for-an-older-female/4kKc8DHDumBWTikHMv6NKp",
    "title": "looking for an older female roommate",
@@ -7950,6 +8020,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T18:00:13-05:00"
+  },
+  {
+   "id": "cl:nRXAmLXNm3S2t7ztkNYD2o",
+   "url": "https://www.craigslist.org/view/d/philadelphia-month-sublet/nRXAmLXNm3S2t7ztkNYD2o",
+   "title": "3 month Sublet",
+   "price": 950,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": null,
+   "type": "room",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-16T08:00:18-05:00"
   },
   {
    "id": "cl:8m6AZKZWhVHwzCfpT4kdEQ",
@@ -9318,102 +9412,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-15T08:00:18-05:00"
-  },
-  {
-   "id": "cl:hvv1QphPiFjUpdeFnE5oX4",
-   "url": "https://www.craigslist.org/view/d/bridgeport-two-bedrooms-1600-month/hvv1QphPiFjUpdeFnE5oX4",
-   "title": "Two Bedrooms. $1,600 a Month. Three Bills You Can Forget.",
-   "price": 1600,
-   "bedrooms": 2,
-   "sqft": 2600,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-11T18:00:22-05:00"
-  },
-  {
-   "id": "cl:fpC4ok3eLc9wZLNKTq5i4J",
-   "url": "https://www.craigslist.org/view/d/washington-crossing-yardleyriver-road-bd/fpC4ok3eLc9wZLNKTq5i4J",
-   "title": "Yardley.River Road. 1 Bd",
-   "price": 1620,
-   "bedrooms": 1,
-   "sqft": 0,
-   "location": "Yatdley",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-19T19:36:39-05:00"
-  },
-  {
-   "id": "cl:moRjMaFCWohMDzk335pjRn",
-   "url": "https://www.craigslist.org/view/d/royersford-renovated-br-bath-1st-flr/moRjMaFCWohMDzk335pjRn",
-   "title": "Renovated 2 BR 1 Bath 1st Flr Apartment",
-   "price": 1650,
-   "bedrooms": 2,
-   "sqft": 900,
-   "location": "Linfield",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-18T08:00:19-05:00"
-  },
-  {
-   "id": "cl:9nLyfagHrc6gV9zfqLskF3",
-   "url": "https://www.craigslist.org/view/d/trenton-just-listed-for-rent-in-yardley/9nLyfagHrc6gV9zfqLskF3",
-   "title": "Just listed for rent in Yardley Borough, PA!",
-   "price": 1700,
-   "bedrooms": 2,
-   "sqft": 1126,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-19T19:36:39-05:00"
   }
  ]
 }
