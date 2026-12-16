@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T08:00:19-05:00",
+ "generated_at": "2026-12-16T18:00:15-05:00",
  "last_check": {
-  "finished_at": "2026-12-16T08:00:19-05:00",
+  "finished_at": "2026-12-16T18:00:14-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 7
+  "new": 6
  },
  "nests": [
   {
@@ -657,6 +657,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-17T16:23:59-05:00"
+  },
+  {
+   "id": "cl:ppkNzYzeqUxVKCpHxyrbNV",
+   "url": "https://www.craigslist.org/view/d/philadelphia-university-room-for-rent/ppkNzYzeqUxVKCpHxyrbNV",
+   "title": "University room for rent",
+   "price": 800,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "West Philadelphia",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-16T18:00:14-05:00"
   },
   {
    "id": "cl:6ZH355SuPQ61co8yFtx4Sd",
@@ -1556,6 +1579,29 @@
    "first_seen": "2026-11-15T21:16:55-05:00"
   },
   {
+   "id": "cl:bggY6TtK1VcFwoz4FhcBM2",
+   "url": "https://www.craigslist.org/view/d/philadelphia-adorable-studio-with-free/bggY6TtK1VcFwoz4FhcBM2",
+   "title": "Adorable Studio with FREE Parking",
+   "price": 1275,
+   "bedrooms": 1,
+   "sqft": 625,
+   "location": "Manayunk",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-16T18:00:14-05:00"
+  },
+  {
    "id": "cl:8CrbyhGN2uDjAxYj2eBETs",
    "url": "https://www.craigslist.org/view/d/philadelphia-large-bedroom-condo-in-the/8CrbyhGN2uDjAxYj2eBETs",
    "title": "LARGE 1 bedroom condo in The Dorchester on Rittenhouse Square! Pet ok.",
@@ -1646,6 +1692,29 @@
    "odd_price": false,
    "duplicate": true,
    "first_seen": "2026-12-07T00:18:41-05:00"
+  },
+  {
+   "id": "cl:cYs5JjH8QsMj8cHDnTf8wj",
+   "url": "https://www.craigslist.org/view/d/philadelphia-bedroom-apartment/cYs5JjH8QsMj8cHDnTf8wj",
+   "title": "2 Bedroom Apartment Completely Renovated In Prime Area! Call Now",
+   "price": 1350,
+   "bedrooms": 2,
+   "sqft": 1450,
+   "location": "Northeast Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-16T18:00:14-05:00"
   },
   {
    "id": "cl:nRcoyJVz1PNXQ4LokEQgcc",
@@ -2198,6 +2267,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-13T08:00:12-05:00"
+  },
+  {
+   "id": "cl:sa8powHaiJETxLdM4VVPZC",
+   "url": "https://www.craigslist.org/view/d/philadelphia-available-one-bedroom-at/sa8powHaiJETxLdM4VVPZC",
+   "title": "Available One Bedroom at Lofts at Chimney Hill 211",
+   "price": 1565,
+   "bedrooms": 1,
+   "sqft": 825,
+   "location": "MANAYUNK",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-16T18:00:14-05:00"
   },
   {
    "id": "cl:agUnKVBDvvNRjWStSNEsgh",
@@ -9246,6 +9338,30 @@
    "first_seen": "2026-11-20T18:00:13-05:00"
   },
   {
+   "id": "cl:5xjjUr3cwnffKZ5aUN7UXd",
+   "url": "https://www.craigslist.org/view/d/clifton-heights-adorable-1bdrm-private/5xjjUr3cwnffKZ5aUN7UXd",
+   "title": "Adorable 1bdrm/private entrance/newer kit,minutes to I95/476,",
+   "price": 1450,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-16T18:00:14-05:00"
+  },
+  {
    "id": "cl:8jGTNNfJNBWM3PZWQpf5Bb",
    "url": "https://www.craigslist.org/view/d/blooming-glen-here-is-perfect-and/8jGTNNfJNBWM3PZWQpf5Bb",
    "title": "HERE IS A PERFECT AND COMFORTABLE PLACE FOR YOU",
@@ -9292,126 +9408,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-17T16:23:59-05:00"
-  },
-  {
-   "id": "cl:3YYA7b74T86nfEh9B8YAsw",
-   "url": "https://www.craigslist.org/view/d/philadelphia-bainbridge-street/3YYA7b74T86nfEh9B8YAsw",
-   "title": "Bainbridge Street",
-   "price": 1500,
-   "bedrooms": 1,
-   "sqft": 645,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:jmpeYRhniXMMKi2Fmn7pwE",
-   "url": "https://www.craigslist.org/view/d/wayne-252-aberdeen-ave/jmpeYRhniXMMKi2Fmn7pwE",
-   "title": "252 N Aberdeen Ave",
-   "price": 1500,
-   "bedrooms": 3,
-   "sqft": null,
-   "location": "252 N Aberdeen Ave, Wayne, PA",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:1xMNuAVnukcdA3iXNFsbhP",
-   "url": "https://www.craigslist.org/view/d/philadelphia-shining-1bed-1bath-apt/1xMNuAVnukcdA3iXNFsbhP",
-   "title": "Shining 1bed/1bath apt",
-   "price": 1508,
-   "bedrooms": 1,
-   "sqft": 1383,
-   "location": "Oakwood",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-13T08:00:12-05:00"
-  },
-  {
-   "id": "cl:2a2TwBRJwrjSkpEcuK5uhL",
-   "url": "https://www.craigslist.org/view/d/philadelphia-apt-for-rent/2a2TwBRJwrjSkpEcuK5uhL",
-   "title": "Apt For Rent",
-   "price": 1550,
-   "bedrooms": 1,
-   "sqft": 360,
-   "location": "Manyunk",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-23T18:00:13-05:00"
-  },
-  {
-   "id": "cl:1zaDvSjPJqFgHCQPG12tif",
-   "url": "https://www.craigslist.org/view/d/oreland-month-free-spacious-2br-in/1zaDvSjPJqFgHCQPG12tif",
-   "title": "1 MONTH FREE! Spacious 2BR in Oreland \u00e2 Walk to Train",
-   "price": 1600,
-   "bedrooms": 2,
-   "sqft": 740,
-   "location": "Oreland",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-15T08:00:18-05:00"
   }
  ]
 }
