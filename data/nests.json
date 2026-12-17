@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T18:00:15-05:00",
+ "generated_at": "2026-12-17T08:00:23-05:00",
  "last_check": {
-  "finished_at": "2026-12-16T18:00:14-05:00",
+  "finished_at": "2026-12-17T08:00:23-05:00",
   "outcome": "ok",
   "message": "finished",
   "new": 6
@@ -180,6 +180,50 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T00:18:41-05:00"
+  },
+  {
+   "id": "cl:uAvsCLTmsonweX5n3PXAhG",
+   "url": "https://www.craigslist.org/view/d/philadelphia-1br-1ba-in-northern/uAvsCLTmsonweX5n3PXAhG",
+   "title": "1BR/1BA in Northern Liberties \u00e2 in-unit W/D, parking \u00e2 $1,635",
+   "price": 1635,
+   "bedrooms": 1,
+   "sqft": 512,
+   "location": "Northern Liberties",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-17T08:00:23-05:00"
+  },
+  {
+   "id": "cl:w9YNQAiWApK2MXPSPpxirN",
+   "url": "https://www.craigslist.org/view/d/philadelphia-1br-1ba-in-lower/w9YNQAiWApK2MXPSPpxirN",
+   "title": "1BR/1BA in LOWER MOYAMENSING \u00e2 in-unit W/D, pets ok \u00e2 $1,635",
+   "price": 1635,
+   "bedrooms": 1,
+   "sqft": 581,
+   "location": "LOWER MOYAMENSING",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-17T08:00:23-05:00"
   },
   {
    "id": "cl:tBLM7SBHpA3KkgzQUcXvY7",
@@ -2267,6 +2311,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-13T08:00:12-05:00"
+  },
+  {
+   "id": "cl:jnLSp61qyoF3BCWsBQKnR4",
+   "url": "https://www.craigslist.org/view/d/philadelphia-0br-1ba-in-art-museum-area/jnLSp61qyoF3BCWsBQKnR4",
+   "title": "0BR/1BA in Art Museum Area \u00e2 parking, pets ok \u00e2 $1,501",
+   "price": 1501,
+   "bedrooms": null,
+   "sqft": 425,
+   "location": "Art Museum Area",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-17T08:00:23-05:00"
   },
   {
    "id": "cl:sa8powHaiJETxLdM4VVPZC",
@@ -7658,6 +7725,29 @@
    "first_seen": "2026-12-16T08:00:18-05:00"
   },
   {
+   "id": "cl:yIJUjrL58RGtOcflF",
+   "url": "https://www.craigslist.org/view/d/phoenixville-bright-2br-1ba-on-bridge/yIJUjrL58RGtOcflF",
+   "title": "$2195.00 - 2br - 720ft2 - Bright 2BR/1BA on Bridge St | $100 water sewer wifi trash and 2 parkin",
+   "price": null,
+   "bedrooms": null,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-17T08:00:23-05:00"
+  },
+  {
    "id": "cl:4kKc8DHDumBWTikHMv6NKp",
    "url": "https://www.craigslist.org/view/d/dublin-looking-for-an-older-female/4kKc8DHDumBWTikHMv6NKp",
    "title": "looking for an older female roommate",
@@ -8280,6 +8370,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-21T11:54:13-05:00"
+  },
+  {
+   "id": "cl:fYR5dRh2GMGmvNSMfWNsnP",
+   "url": "https://www.craigslist.org/view/d/southampton-apt-bedroom-bathroom/fYR5dRh2GMGmvNSMfWNsnP",
+   "title": "*Apt. 1 bedroom + bathroom + kitchen / private property/ Available Now",
+   "price": 1000,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Churchville, Richboro , Buck county",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-17T08:00:23-05:00"
   },
   {
    "id": "cl:tvCPP7wCLQUnvhFqe7XeGM",
@@ -9288,126 +9402,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-20T12:22:36-05:00"
-  },
-  {
-   "id": "cl:es2czBa6B2nz4ZNNGEj6Ci",
-   "url": "https://www.craigslist.org/view/d/parker-ford-second-floor-charming/es2czBa6B2nz4ZNNGEj6Ci",
-   "title": "Second Floor - Charming 1 bedroom",
-   "price": 1400,
-   "bedrooms": 1,
-   "sqft": 850,
-   "location": "1169 Main Street",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:wd5F3tj6iFQS63ByHGbRgL",
-   "url": "https://www.craigslist.org/view/d/buckingham-for-rent-quiet-country/wd5F3tj6iFQS63ByHGbRgL",
-   "title": "FOR RENT: Quiet Country Living Steps From Peddlers Village!",
-   "price": 1400,
-   "bedrooms": 1,
-   "sqft": 600,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-20T18:00:13-05:00"
-  },
-  {
-   "id": "cl:5xjjUr3cwnffKZ5aUN7UXd",
-   "url": "https://www.craigslist.org/view/d/clifton-heights-adorable-1bdrm-private/5xjjUr3cwnffKZ5aUN7UXd",
-   "title": "Adorable 1bdrm/private entrance/newer kit,minutes to I95/476,",
-   "price": 1450,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-16T18:00:14-05:00"
-  },
-  {
-   "id": "cl:8jGTNNfJNBWM3PZWQpf5Bb",
-   "url": "https://www.craigslist.org/view/d/blooming-glen-here-is-perfect-and/8jGTNNfJNBWM3PZWQpf5Bb",
-   "title": "HERE IS A PERFECT AND COMFORTABLE PLACE FOR YOU",
-   "price": 1478,
-   "bedrooms": 2,
-   "sqft": 1144,
-   "location": "Perkasie, PA",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-19T19:36:39-05:00"
-  },
-  {
-   "id": "cl:36eFivdZNcpUazuMSaAQmc",
-   "url": "https://www.craigslist.org/view/d/philadelphia-one-bedroom-unit/36eFivdZNcpUazuMSaAQmc",
-   "title": "ONE BEDROOM UNIT",
-   "price": 1500,
-   "bedrooms": 1,
-   "sqft": 964,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-17T16:23:59-05:00"
   }
  ]
 }
