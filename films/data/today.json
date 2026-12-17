@@ -1,99 +1,109 @@
 {
- "day": "2026-12-16",
- "made_at": "2026-12-16T06:40:05-05:00",
+ "day": "2026-12-17",
+ "made_at": "2026-12-17T06:40:25-05:00",
  "films": [
   {
-   "id": 494,
-   "title": "Monty Python's The Meaning of Life",
-   "year": 1983,
+   "id": 501,
+   "title": "The 13th Warrior",
+   "year": 1999,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/9yavZ9WgEZIpWi2EbVW8At9RPdo.jpg",
-   "overview": "Life's questions are 'answered' in a series of outrageous vignettes, beginning with a staid London insurance company which transforms before our eyes into a pirate ship. Then there's the National Health doctors who try to claim a healthy liver from a still-living donor. The world's most voracious glutton brings the art of vomiting to new heights before his spectacular demise.",
-   "because": "Because you rated Bo Burnham: Inside 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/pj1IQQ7ajwaOrjjTCxyM1L4mSnX.jpg",
+   "overview": "A Muslim ambassador exiled from his homeland joins a group of Vikings, initially offended by their behavior but growing to respect them. As they travel together, they learn of a legendary evil closing in and must unite to confront this formidable force.",
+   "because": "Because you rated Conan the Barbarian 5 stars"
   },
   {
-   "id": 495,
-   "title": "Death to 2020",
-   "year": 2020,
+   "id": 502,
+   "title": "The Doom Generation",
+   "year": 1995,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/w9FPFsPkeiBDn6WwDHFgniWdVJm.jpg",
-   "overview": "2020: A year so [insert adjective of choice here], even the creators of Black Mirror couldn't make it up… but that doesn't mean they don't have a little something to add. This comedy event that tells the story of the dreadful year that was — and perhaps still is? The documentary-style special weaves together some of the world's most (fictitious) renowned voices with real-life archival footage.",
-   "because": "Because you rated Bo Burnham: Inside 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/cRzRj2UBvIH8ryWhu5PNL2PzV7j.jpg",
+   "overview": "Jordan White and Amy Blue, two troubled teens, pick up an adolescent drifter, Xavier Red. Together, the threesome embarks on a sex- and violence-filled journey through a United States of psychos and quickie marts.",
+   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
   },
   {
-   "id": 496,
-   "title": "The Kentucky Fried Movie",
-   "year": 1977,
+   "id": 503,
+   "title": "Deep Cover",
+   "year": 1992,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/qk0iXBQgP6b4xfS2bIUNBSENJAn.jpg",
-   "overview": "A series of loosely connected skits that spoof news programs, commercials, porno films, kung-fu films, disaster films, blaxploitation films, spy films, mafia films, and the fear that somebody is watching you on the other side of the TV.",
-   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/etr2mCm7gMufAJkSLuB23XocDtd.jpg",
+   "overview": "Black police officer Russell Stevens applies for a special anti-drug squad which targets the highest boss of cocaine delivery to LA—the Colombian foreign minister's nephew. Russell works his way up from the bottom undercover, until he reaches the boss.",
+   "because": "Because you rated Training Day 5 stars"
   },
   {
-   "id": 497,
-   "title": "The Dictator",
-   "year": 2012,
+   "id": 504,
+   "title": "The Northman",
+   "year": 2022,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/n0W7kajF4GFMRk2c0wWwMQqTaDM.jpg",
-   "overview": "The heroic story of a dictator who risks his life to ensure that democracy would never come to the country he so lovingly oppressed.",
-   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/aSSJMnHknzKjlZ6zybwD7eyJ4Po.jpg",
+   "overview": "Prince Amleth is on the verge of becoming a man when his father is brutally murdered by his uncle, who kidnaps the boy's mother. Two decades later, Amleth is now a Viking who's on a mission to save his mother, kill his uncle and avenge his father.",
+   "because": "Because you rated Conan the Barbarian 5 stars"
   },
   {
-   "id": 498,
-   "title": "Dave Chappelle: The Dreamer",
-   "year": 2023,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/AfRIwykHu9taHgq9DHktdwVLmWC.jpg",
-   "overview": "From his onstage tackle to the slap heard round the world, Dave Chappelle lets loose in this freewheeling and unfiltered stand-up comedy special.",
-   "because": "Because you rated Bo Burnham: Inside 5 stars"
-  },
-  {
-   "id": 499,
-   "title": "In the Loop",
-   "year": 2009,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/jL6txnziFSeEifQkqnPBtaPaiXU.jpg",
-   "overview": "The US President and the UK Prime Minister are planning on launching a war in the Middle East, but—behind the scenes—government officials and advisers are either promoting the war or are trying to prevent it.",
-   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
-  },
-  {
-   "id": 500,
-   "title": "Saint Catherine",
-   "year": 2024,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/hBJdzKPeDaC96AzlrtMWBomYSZV.jpg",
-   "overview": "An orphaned girl is rescued from a satanic ritual and taken to Saint Catherine Institute for homeless youth. There she will learn new skills while facing demons that stalk her.",
-   "because": "Because you rated Carrie 5 stars"
-  },
-  {
-   "id": 342,
-   "title": "Fall 2: Deadpoint",
+   "id": 505,
+   "title": "Wasteman",
    "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
-   "overview": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival.",
+   "poster": "https://image.tmdb.org/t/p/w342/lKK9ImwpoTCwDZKgYpjIIJCnlf0.jpg",
+   "overview": "Taylor's hopes for a fresh start post-parole are jeopardised by cellmate Dee's arrival. As Dee takes Taylor under his wing, a vicious attack tests their bond, forcing Taylor to choose between protecting Dee and his own chances at freedom.",
+   "because": "Because you rated Bronson 5 stars"
+  },
+  {
+   "id": 506,
+   "title": "I'm Thinking of Ending Things",
+   "year": 2020,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/5ynWWapdl45hJXUh0KIevxSG9JQ.jpg",
+   "overview": "Nothing is as it seems when a woman experiencing misgivings about her new boyfriend joins him on a road trip to meet his parents at their remote farm.",
+   "because": "Because you rated The Double 5 stars"
+  },
+  {
+   "id": 507,
+   "title": "Havoc",
+   "year": 2025,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/r46leE6PSzLR3pnVzaxx5Q30yUF.jpg",
+   "overview": "When a drug heist swerves lethally out of control, a jaded cop fights his way through a corrupt city's criminal underworld to save a politician's son.",
+   "because": "Because you rated Training Day 5 stars"
+  },
+  {
+   "id": 325,
+   "title": "Heart of the Beast",
+   "year": 2026,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
+   "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
    "because": "From the classics deck: have you seen it?"
   },
   {
-   "id": 24,
-   "title": "Mr. Smith Goes to Washington",
-   "year": 1939,
+   "id": 350,
+   "title": "The Invisible Man",
+   "year": 1933,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/qZfL7UDj6KtkvAAQ5sv0v8ITKyM.jpg",
-   "overview": "After the death of a United States Senator, the idealistic Jefferson Smith is appointed as his replacement in Washington. The naive and earnest new senator soon finds himself battling political corruption.",
+   "poster": "https://image.tmdb.org/t/p/w342/ejoVwGmEbTBrf78tqnTSO5g8iVz.jpg",
+   "overview": "After experimenting on himself and becoming invisible, scientist Jack Griffin, now aggressive due to the drug's effects, seeks a way to reverse the experiment at any cost.",
    "because": "From the classics deck: have you seen it?"
   },
   {
-   "id": 346,
-   "title": "Stagecoach",
-   "year": 1939,
+   "id": 82,
+   "title": "The Godfather",
+   "year": 1972,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/zgMnfnwWZ3nkx4t0bUDEKtW24O8.jpg",
-   "overview": "A group of people traveling on a stagecoach find their journey complicated by the threat of Geronimo, and learn something about each other in the process.",
+   "poster": "https://image.tmdb.org/t/p/w342/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+   "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
    "because": "From the classics deck: have you seen it?"
   }
  ],
  "received": [
+  "mxq2kn6r1rgy9juu",
+  "mxq2lttcuv79x7sc",
+  "mxq2m4da9eufcb1z",
+  "mxq2m7os50vi38oq",
+  "mxq2magr3s8xjrz9",
+  "mxq2mhiwgl3aail2",
+  "mxq2mmn799iisyhz",
+  "mxq2mtloa0aues4a",
+  "mxq2mztf05xjhbvg",
+  "mxq2n2luzy2fk36m",
   "mxnmq8xek6l7zbmk",
   "mxnmqryh9bmb1jex",
   "mxnmsnjhpl4icm7t",
