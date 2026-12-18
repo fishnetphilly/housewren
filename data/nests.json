@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T18:00:18-05:00",
+ "generated_at": "2026-12-18T08:00:19-05:00",
  "last_check": {
-  "finished_at": "2026-12-17T18:00:18-05:00",
+  "finished_at": "2026-12-18T08:00:19-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 4
+  "new": 7
  },
  "nests": [
   {
@@ -6809,6 +6809,54 @@
    "first_seen": "2026-11-25T18:00:13-05:00"
   },
   {
+   "id": "cl:ionTMLUJ8vHbSVRyqzWW8v",
+   "url": "https://www.craigslist.org/view/d/philadelphia-updated-bedroom-trinity/ionTMLUJ8vHbSVRyqzWW8v",
+   "title": "UPDATED! 2 bedroom, Trinity-style home*Olde Kensington",
+   "price": 1225,
+   "bedrooms": 2,
+   "sqft": 700,
+   "location": "Olde Kensington",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T08:00:19-05:00"
+  },
+  {
+   "id": "cl:u6JYQC1MaENGmNk51aArob",
+   "url": "https://www.craigslist.org/view/d/philadelphia-updated-bedroom-bath/u6JYQC1MaENGmNk51aArob",
+   "title": "UPDATED! 2 bedroom, 1 bath Trinity-style home!!",
+   "price": 1225,
+   "bedrooms": 2,
+   "sqft": 700,
+   "location": "Olde Kensington",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T08:00:19-05:00"
+  },
+  {
    "id": "cl:b1j9VXzW5bZysxmRWXytqn",
    "url": "https://www.craigslist.org/view/d/philadelphia-spencer-place/b1j9VXzW5bZysxmRWXytqn",
    "title": "Spencer Place",
@@ -7191,6 +7239,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
+  },
+  {
+   "id": "cl:pwopWkgMLZZgBA65iKf48w",
+   "url": "https://www.craigslist.org/view/d/philadelphia-1806-green-street-unit-201/pwopWkgMLZZgBA65iKf48w",
+   "title": "1806 Green Street Unit-201",
+   "price": 1690,
+   "bedrooms": 1,
+   "sqft": 600,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T08:00:19-05:00"
   },
   {
    "id": "cl:bby6JAzmqWqnr9isYbGnth",
@@ -8444,6 +8516,30 @@
    "first_seen": "2026-12-09T18:00:33-05:00"
   },
   {
+   "id": "cl:ww3xLtt1eMRfvb75iotzPw",
+   "url": "https://www.craigslist.org/view/d/southampton-apt-bedroom-bathroom/ww3xLtt1eMRfvb75iotzPw",
+   "title": "*Apt. 1 bedroom + bathroom + kitchen / private property/ Available Now",
+   "price": 1000,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Churchville, Richboro , Buck county",
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-18T08:00:19-05:00"
+  },
+  {
    "id": "cl:fPfHCbLufxBojaHADzSVTh",
    "url": "https://www.craigslist.org/view/d/glenolden-natural-brightness-enhances/fPfHCbLufxBojaHADzSVTh",
    "title": "Natural brightness enhances every daily activity",
@@ -9286,102 +9382,6 @@
   {
    "id": "cl:ob7JCEccEkDALJqRtbtce9",
    "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-available/ob7JCEccEkDALJqRtbtce9",
-   "title": "Spacious 2 bedroom available now at 4159 Ridge ave!",
-   "price": 1390,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:qMsTvfcYJk2Z4ibQ2SreJb",
-   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-available/qMsTvfcYJk2Z4ibQ2SreJb",
-   "title": "Spacious 2 bedroom available now at 4159 Ridge ave!",
-   "price": 1390,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:rgF4GoGVzay4EPkRQ95jMM",
-   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-available/rgF4GoGVzay4EPkRQ95jMM",
-   "title": "Spacious 2 bedroom available now at 4159 Ridge ave!",
-   "price": 1390,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-16T18:00:13-05:00"
-  },
-  {
-   "id": "cl:rqVQNbYSZNv92L5JPbFQ43",
-   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-available/rqVQNbYSZNv92L5JPbFQ43",
-   "title": "Spacious 2 bedroom available now at 4159 Ridge ave!",
-   "price": 1390,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:vEavW1AXghwkJNTvrrAJcC",
-   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-available/vEavW1AXghwkJNTvrrAJcC",
    "title": "Spacious 2 bedroom available now at 4159 Ridge ave!",
    "price": 1390,
    "bedrooms": 2,
