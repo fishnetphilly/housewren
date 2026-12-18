@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T08:00:19-05:00",
+ "generated_at": "2026-12-18T18:00:16-05:00",
  "last_check": {
-  "finished_at": "2026-12-18T08:00:19-05:00",
+  "finished_at": "2026-12-18T18:00:16-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 7
+  "new": 13
  },
  "nests": [
   {
@@ -2405,6 +2405,29 @@
    "first_seen": "2026-11-15T21:16:55-05:00"
   },
   {
+   "id": "cl:gqCpp6SU3vYiM6wzhkG2pR",
+   "url": "https://www.craigslist.org/view/d/philadelphia-fully-renovated-bedroom/gqCpp6SU3vYiM6wzhkG2pR",
+   "title": "Fully Renovated 1 Bedroom Condo *ALL UTILITIES INCLUDED*",
+   "price": 1575,
+   "bedrooms": 1,
+   "sqft": 869,
+   "location": "Roxborough",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T18:00:15-05:00"
+  },
+  {
    "id": "cl:rjp1MJsYjfu5SWo8fvoxPZ",
    "url": "https://www.craigslist.org/view/d/philadelphia-brand-new-bedroom-by/rjp1MJsYjfu5SWo8fvoxPZ",
    "title": "Brand new 2 bedroom by woodcrest Garden$1600",
@@ -3881,6 +3904,54 @@
    "first_seen": "2026-11-15T21:16:56-05:00"
   },
   {
+   "id": "cl:51PAEFzxsFEeud2QdHwSdD",
+   "url": "https://www.craigslist.org/view/d/philadelphia-modern-pvt-room-ready-for/51PAEFzxsFEeud2QdHwSdD",
+   "title": "MODERN PVT ROOM READY FOR MOVE IN",
+   "price": 440,
+   "bedrooms": null,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T18:00:15-05:00"
+  },
+  {
+   "id": "cl:wH7zZKnX86JEAvzAsHM8DF",
+   "url": "https://www.craigslist.org/view/d/philadelphia-beautiful-pvt-room-ready/wH7zZKnX86JEAvzAsHM8DF",
+   "title": "BEAUTIFUL PVT ROOM READY FOR RENT",
+   "price": 460,
+   "bedrooms": null,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T18:00:15-05:00"
+  },
+  {
    "id": "cl:4VTDFUCH2eZ31ausT1YM6L",
    "url": "https://www.craigslist.org/view/d/philadelphia-furnished-room-for-rent/4VTDFUCH2eZ31ausT1YM6L",
    "title": "Furnished room for rent __utilities included",
@@ -4119,6 +4190,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-19T19:36:39-05:00"
+  },
+  {
+   "id": "cl:kgFLvDqCKpor947ioGTuCC",
+   "url": "https://www.craigslist.org/view/d/philadelphia-nice-and-clean-room-near/kgFLvDqCKpor947ioGTuCC",
+   "title": "Nice and clean room near public transportation",
+   "price": 550,
+   "bedrooms": null,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T18:00:15-05:00"
   },
   {
    "id": "cl:8VopJE3bs7C8syyLDaifUC",
@@ -5057,6 +5152,30 @@
    "first_seen": "2026-11-19T19:36:39-05:00"
   },
   {
+   "id": "cl:u5Li9qksmF94zLX1udiJ4j",
+   "url": "https://www.craigslist.org/view/d/philadelphia-cozy-one-bedroom-apartment/u5Li9qksmF94zLX1udiJ4j",
+   "title": "\u00f0 \u00bb **Cozy One Bedroom Apartment Filled With Warm Sunshine** \u00f0 \u00bb",
+   "price": 700,
+   "bedrooms": 1,
+   "sqft": 744,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T18:00:15-05:00"
+  },
+  {
    "id": "cl:utj2pXatYhCoQ493HJbz36",
    "url": "https://www.craigslist.org/view/d/philadelphia-beautifully-updated/utj2pXatYhCoQ493HJbz36",
    "title": "BEAUTIFULLY UPDATED 2-BEDROOM HOME",
@@ -5343,6 +5462,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-21T11:54:13-05:00"
+  },
+  {
+   "id": "cl:sRPubtwAVjAtJmAisuzBRW",
+   "url": "https://www.craigslist.org/view/d/philadelphia-bed-and-bath-house-for-rent/sRPubtwAVjAtJmAisuzBRW",
+   "title": "2 bed and 1 bath house for rent",
+   "price": 795,
+   "bedrooms": 2,
+   "sqft": 742,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T18:00:15-05:00"
   },
   {
    "id": "cl:37ohw43WLb5qK49HZNbDYq",
@@ -6471,6 +6614,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-12T18:00:14-05:00"
+  },
+  {
+   "id": "cl:x3W3RnP8mP57PS6M1H2q5M",
+   "url": "https://www.craigslist.org/view/d/philadelphia-renovated-bedroom-full/x3W3RnP8mP57PS6M1H2q5M",
+   "title": "\u00f0 \u00bb **Renovated 3 Bedroom, 2-full Bath Home** \u00f0 \u00bb",
+   "price": 1050,
+   "bedrooms": 3,
+   "sqft": 1110,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T18:00:15-05:00"
   },
   {
    "id": "cl:au1tSJbg2RY3eXDmbJS1oG",
@@ -7964,6 +8131,30 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:iBxu1aKhb6ohqvaBrEYLp2",
+   "url": "https://www.craigslist.org/view/d/media-safe-quiet-neighborhood/iBxu1aKhb6ohqvaBrEYLp2",
+   "title": "Safe quiet neighborhood",
+   "price": 525,
+   "bedrooms": 4,
+   "sqft": null,
+   "location": "Media",
+   "type": "room",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T18:00:15-05:00"
+  },
+  {
    "id": "cl:s2KzAPkKq7HG92iuEeGYhx",
    "url": "https://www.craigslist.org/view/d/media-happy-home-clean-quiet-safe-room/s2KzAPkKq7HG92iuEeGYhx",
    "title": "Happy home- Clean quiet, safe room in a cute walkable town!",
@@ -8034,6 +8225,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T00:18:41-05:00"
+  },
+  {
+   "id": "cl:6jJ7RJ3EKmu6S7Usy9u5cg",
+   "url": "https://www.craigslist.org/view/d/philadelphia-temple-unistudents-or/6jJ7RJ3EKmu6S7Usy9u5cg",
+   "title": "Temple Uni.Students or International students-1 Bed. Available,",
+   "price": 670,
+   "bedrooms": null,
+   "sqft": null,
+   "location": "Utilities Included Temple Uni- Main Campus ( 2026-2027)",
+   "type": "room",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T18:00:15-05:00"
   },
   {
    "id": "cl:vxuvXPSZF6gukqQjr2MomL",
@@ -8154,6 +8369,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-24T18:00:13-05:00"
+  },
+  {
+   "id": "cl:5X3dvUuyCL27SWkGXP8HMP",
+   "url": "https://www.craigslist.org/view/d/philadelphia-affordable-and-discover/5X3dvUuyCL27SWkGXP8HMP",
+   "title": "Affordable And Discover Your Next Home",
+   "price": 900,
+   "bedrooms": 3,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-18T18:00:15-05:00"
   },
   {
    "id": "cl:cbuAre9SXc87xCmPWZseSU",
@@ -9162,246 +9401,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-07T18:00:13-05:00"
-  },
-  {
-   "id": "cl:dcJdbuExA4kzSFjG4kD8FM",
-   "url": "https://www.craigslist.org/view/d/philadelphia-bed-15-bath-townhouse-for/dcJdbuExA4kzSFjG4kD8FM",
-   "title": "2 bed 1.5 bath townhouse for rent",
-   "price": 1250,
-   "bedrooms": 2,
-   "sqft": 940,
-   "location": "1833 Tree St",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-26T08:00:15-05:00"
-  },
-  {
-   "id": "cl:jMrhCvSdEotv5dq4iZJ7qm",
-   "url": "https://www.craigslist.org/view/d/philadelphia-residents-of-kennedy-house/jMrhCvSdEotv5dq4iZJ7qm",
-   "title": "Residents of Kennedy House co-op enjoy a robust suite of amenities...",
-   "price": 1284,
-   "bedrooms": 1,
-   "sqft": 678,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-26T08:00:15-05:00"
-  },
-  {
-   "id": "cl:eVvusibWeYyupN8tTtVKxG",
-   "url": "https://www.craigslist.org/view/d/sellersville-2br-1bth-second-floor/eVvusibWeYyupN8tTtVKxG",
-   "title": "2br 1bth second floor duplex apartment",
-   "price": 1300,
-   "bedrooms": 2,
-   "sqft": 990,
-   "location": "Perkasie, PA",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-17T16:23:59-05:00"
-  },
-  {
-   "id": "cl:iyf6tCPT2xqZyQdywetisC",
-   "url": "https://www.craigslist.org/view/d/valley-forge-one-bedroom-bathroom-house/iyf6tCPT2xqZyQdywetisC",
-   "title": "One bedroom/bathroom house",
-   "price": 1375,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": "Audubon/Eagleville",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:55-05:00"
-  },
-  {
-   "id": "cl:63atVcLNZAEwccgveDQtjd",
-   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-available/63atVcLNZAEwccgveDQtjd",
-   "title": "Spacious 2 bedroom available now at 4159 Ridge ave!",
-   "price": 1390,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:7TtrLeDQbmmgUHJxTBuw7E",
-   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-available/7TtrLeDQbmmgUHJxTBuw7E",
-   "title": "Spacious 2 bedroom available now at 4159 Ridge ave!",
-   "price": 1390,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:8ULn9MePZfm6WLR4EbJ121",
-   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-available/8ULn9MePZfm6WLR4EbJ121",
-   "title": "Spacious 2 bedroom available now at 4159 Ridge ave!",
-   "price": 1390,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-16T18:00:13-05:00"
-  },
-  {
-   "id": "cl:cPGxoWr9agNrU1JNwLqQAC",
-   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-available/cPGxoWr9agNrU1JNwLqQAC",
-   "title": "Spacious 2 bedroom available now at 4139 Ridge ave!",
-   "price": 1390,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-22T17:50:30-05:00"
-  },
-  {
-   "id": "cl:ch49UNnzYjFLhYzW45ifY7",
-   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-available/ch49UNnzYjFLhYzW45ifY7",
-   "title": "Spacious 2 bedroom available now at 4159 Ridge ave!",
-   "price": 1390,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-18T20:46:27-05:00"
-  },
-  {
-   "id": "cl:ob7JCEccEkDALJqRtbtce9",
-   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-bedroom-available/ob7JCEccEkDALJqRtbtce9",
-   "title": "Spacious 2 bedroom available now at 4159 Ridge ave!",
-   "price": 1390,
-   "bedrooms": 2,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-15T21:16:56-05:00"
   }
  ]
 }
