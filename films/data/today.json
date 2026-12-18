@@ -1,95 +1,95 @@
 {
- "day": "2026-12-17",
- "made_at": "2026-12-17T06:40:25-05:00",
+ "day": "2026-12-18",
+ "made_at": "2026-12-18T06:40:23-05:00",
  "films": [
   {
-   "id": 501,
-   "title": "The 13th Warrior",
-   "year": 1999,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/pj1IQQ7ajwaOrjjTCxyM1L4mSnX.jpg",
-   "overview": "A Muslim ambassador exiled from his homeland joins a group of Vikings, initially offended by their behavior but growing to respect them. As they travel together, they learn of a legendary evil closing in and must unite to confront this formidable force.",
-   "because": "Because you rated Conan the Barbarian 5 stars"
-  },
-  {
-   "id": 502,
-   "title": "The Doom Generation",
-   "year": 1995,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/cRzRj2UBvIH8ryWhu5PNL2PzV7j.jpg",
-   "overview": "Jordan White and Amy Blue, two troubled teens, pick up an adolescent drifter, Xavier Red. Together, the threesome embarks on a sex- and violence-filled journey through a United States of psychos and quickie marts.",
-   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
-  },
-  {
-   "id": 503,
-   "title": "Deep Cover",
-   "year": 1992,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/etr2mCm7gMufAJkSLuB23XocDtd.jpg",
-   "overview": "Black police officer Russell Stevens applies for a special anti-drug squad which targets the highest boss of cocaine delivery to LA—the Colombian foreign minister's nephew. Russell works his way up from the bottom undercover, until he reaches the boss.",
-   "because": "Because you rated Training Day 5 stars"
-  },
-  {
-   "id": 504,
-   "title": "The Northman",
-   "year": 2022,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/aSSJMnHknzKjlZ6zybwD7eyJ4Po.jpg",
-   "overview": "Prince Amleth is on the verge of becoming a man when his father is brutally murdered by his uncle, who kidnaps the boy's mother. Two decades later, Amleth is now a Viking who's on a mission to save his mother, kill his uncle and avenge his father.",
-   "because": "Because you rated Conan the Barbarian 5 stars"
-  },
-  {
-   "id": 505,
-   "title": "Wasteman",
-   "year": 2026,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/lKK9ImwpoTCwDZKgYpjIIJCnlf0.jpg",
-   "overview": "Taylor's hopes for a fresh start post-parole are jeopardised by cellmate Dee's arrival. As Dee takes Taylor under his wing, a vicious attack tests their bond, forcing Taylor to choose between protecting Dee and his own chances at freedom.",
-   "because": "Because you rated Bronson 5 stars"
-  },
-  {
-   "id": 506,
-   "title": "I'm Thinking of Ending Things",
+   "id": 508,
+   "title": "2 Minutes of Fame",
    "year": 2020,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/5ynWWapdl45hJXUh0KIevxSG9JQ.jpg",
-   "overview": "Nothing is as it seems when a woman experiencing misgivings about her new boyfriend joins him on a road trip to meet his parents at their remote farm.",
-   "because": "Because you rated The Double 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/qWrPZZL7CC3MqySlOzpXaUWjUrd.jpg",
+   "overview": "An up-and-coming stand-up comic moves to L.A. to pursue a film career after video clips of his act make him an online sensation.",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
   },
   {
-   "id": 507,
-   "title": "Havoc",
-   "year": 2025,
+   "id": 509,
+   "title": "God Is a Bullet",
+   "year": 2023,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/r46leE6PSzLR3pnVzaxx5Q30yUF.jpg",
-   "overview": "When a drug heist swerves lethally out of control, a jaded cop fights his way through a corrupt city's criminal underworld to save a politician's son.",
-   "because": "Because you rated Training Day 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
+   "overview": "Vice detective Bob Hightower finds his ex-wife murdered and daughter kidnapped by a cult. Frustrated by the botched official investigations, he quits the force and infiltrates the cult to hunt down the leader with the help of the cult’s only female victim escapee, Case Hardin.",
+   "because": "Because you rated The Exorcist 4.5 stars"
   },
   {
-   "id": 325,
-   "title": "Heart of the Beast",
+   "id": 510,
+   "title": "Hellbound: Hellraiser II",
+   "year": 1988,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/auPOq1wgZuYSaADejOskBKG6fuV.jpg",
+   "overview": "Now confined to a mental hospital, young Kirsty insists her supposedly dead father is actually stuck in Hell following his wife’s betrayal. Few believe the young woman’s lurid stories aside from the thrill-seeking Dr. Channard. Kirsty is undeterred and, with the help of a fellow patient, heads to Hell for a rescue.",
+   "because": "Because you rated Carrie 5 stars"
+  },
+  {
+   "id": 511,
+   "title": "The Onion Movie",
+   "year": 2008,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/AikMOGbaKpCzHnupsdBzyacsKC2.jpg",
+   "overview": "Venerable newscaster Norm Archer reports the latest news in politics, health, culture and entertainment - such as an automotive recall of decapitation-inducing \"Neckbelts\" and a study finding that \"depression hits losers hardest\". This compilation of bogus news stories, celebrity profiles, movie trailers and skits come courtesy of the ace satirists at The Onion.",
+   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
+  },
+  {
+   "id": 512,
+   "title": "South Park: Joining the Panderverse",
+   "year": 2023,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/18IsRVfs5MkkTcqTGlUAnka6sCh.jpg",
+   "overview": "Cartman's deeply disturbing dreams portend the end of the life he knows and loves. Meanwhile, the adults in South Park are wrestling with their own life decisions, as the advent of AI is turning their world upside down.",
+   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
+  },
+  {
+   "id": 513,
+   "title": "The Whole Nine Yards",
+   "year": 2000,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/rDV7ntPLY0ZDBT722Odsi80nFrn.jpg",
+   "overview": "After a mobster agrees to cooperate with an FBI investigation in order to stay out of prison, he's relocated by the authorities to a life of suburban anonymity as part of a witness protection program. It's not long before a couple of his new neighbours figure out his true identity and come knocking to see if he'd be up for one more hit—suburban style.",
+   "because": "Because you rated Hit Man 5 stars"
+  },
+  {
+   "id": 514,
+   "title": "Aziz Ansari: Nightclub Comedian",
+   "year": 2022,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/hgo2USQOTbiQR0HzwQQ7wuXSfCi.jpg",
+   "overview": "After another year of lockdowns, Aziz takes the stage to skewer pandemic life, quarantines, vaccine cards, celebrity side-gigs, smartphones and more.",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
+  },
+  {
+   "id": 333,
+   "title": "Apocalypse Z: New World",
    "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
-   "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+   "poster": "https://image.tmdb.org/t/p/w342/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
+   "overview": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
    "because": "From the classics deck: have you seen it?"
   },
   {
-   "id": 350,
-   "title": "The Invisible Man",
-   "year": 1933,
+   "id": 15,
+   "title": "Frankenstein",
+   "year": 1931,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/ejoVwGmEbTBrf78tqnTSO5g8iVz.jpg",
-   "overview": "After experimenting on himself and becoming invisible, scientist Jack Griffin, now aggressive due to the drug's effects, seeks a way to reverse the experiment at any cost.",
+   "poster": "https://image.tmdb.org/t/p/w342/mu6wHwH0IwCCaEYtpqujuPJYat1.jpg",
+   "overview": "Obsessed scientist Dr. Henry Frankenstein attempts to create life by assembling a creature from deceased body parts. Aided by his loyal misshapen assistant, Fritz, Frankenstein succeeds in animating his monster, but it flees into the countryside and begins to wreak havoc.",
    "because": "From the classics deck: have you seen it?"
   },
   {
-   "id": 82,
-   "title": "The Godfather",
-   "year": 1972,
+   "id": 312,
+   "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+   "year": 2025,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
-   "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+   "poster": "https://image.tmdb.org/t/p/w342/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+   "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
    "because": "From the classics deck: have you seen it?"
   }
  ],
