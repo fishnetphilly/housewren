@@ -1,95 +1,95 @@
 {
- "day": "2026-12-18",
- "made_at": "2026-12-18T06:40:23-05:00",
+ "day": "2026-12-19",
+ "made_at": "2026-12-19T06:40:06-05:00",
  "films": [
   {
-   "id": 508,
-   "title": "2 Minutes of Fame",
-   "year": 2020,
+   "id": 515,
+   "title": "The Substitute",
+   "year": 1996,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/qWrPZZL7CC3MqySlOzpXaUWjUrd.jpg",
-   "overview": "An up-and-coming stand-up comic moves to L.A. to pursue a film career after video clips of his act make him an online sensation.",
-   "because": "Because you rated Bo Burnham: Inside 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/7vfzvhPMNauUXrVxVOPEfpOsful.jpg",
+   "overview": "When an inner-city Miami schoolteacher gets her knee broken after standing up to the school's gang leader, her mercenary combat specialist boyfriend goes undercover as a substitute teacher to take down the punk. Soon he discovers a conspiracy of criminals at work, and must reassemble his team from his last jungle raid to stop them.",
+   "because": "Because you rated Bronson 5 stars"
   },
   {
-   "id": 509,
-   "title": "God Is a Bullet",
-   "year": 2023,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/5kiLS9nsSJxDdlYUyYGiSUt8Fi8.jpg",
-   "overview": "Vice detective Bob Hightower finds his ex-wife murdered and daughter kidnapped by a cult. Frustrated by the botched official investigations, he quits the force and infiltrates the cult to hunt down the leader with the help of the cult’s only female victim escapee, Case Hardin.",
-   "because": "Because you rated The Exorcist 4.5 stars"
-  },
-  {
-   "id": 510,
-   "title": "Hellbound: Hellraiser II",
+   "id": 516,
+   "title": "Red Heat",
    "year": 1988,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/auPOq1wgZuYSaADejOskBKG6fuV.jpg",
-   "overview": "Now confined to a mental hospital, young Kirsty insists her supposedly dead father is actually stuck in Hell following his wife’s betrayal. Few believe the young woman’s lurid stories aside from the thrill-seeking Dr. Channard. Kirsty is undeterred and, with the help of a fellow patient, heads to Hell for a rescue.",
-   "because": "Because you rated Carrie 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/AoJTHXmO01EZgT0p1YTsGBEQxLj.jpg",
+   "overview": "A tough Russian policeman is forced to partner up with a cocky Chicago police detective when he is sent to Chicago to apprehend a Georgian drug lord who killed his partner and fled the country.",
+   "because": "Because you rated Training Day 5 stars"
   },
   {
-   "id": 511,
-   "title": "The Onion Movie",
+   "id": 517,
+   "title": "The Rookie",
+   "year": 1990,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/pr37i12Qe1gGxMBf6GTIDZvfFIT.jpg",
+   "overview": "Veteran cop Nick Pulovski is used to playing musical partners; many of the partners he's had in the past have died on the job, and often as a result of Nick's risky tactics. But the rookie who's been assigned to help Nick bust a carjacking ring is almost as hotheaded as he is … and when Nick gets kidnapped, his newbie partner is his only hope.",
+   "because": "Because you rated Bronson 5 stars"
+  },
+  {
+   "id": 518,
+   "title": "Choke",
    "year": 2008,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/AikMOGbaKpCzHnupsdBzyacsKC2.jpg",
-   "overview": "Venerable newscaster Norm Archer reports the latest news in politics, health, culture and entertainment - such as an automotive recall of decapitation-inducing \"Neckbelts\" and a study finding that \"depression hits losers hardest\". This compilation of bogus news stories, celebrity profiles, movie trailers and skits come courtesy of the ace satirists at The Onion.",
-   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/7osy71os3YLiFpNYn567koOnAKZ.jpg",
+   "overview": "A sex-addicted con-man pays for his mother's hospital bills by playing on the sympathies of those who rescue him from choking to death.",
+   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
   },
   {
-   "id": 512,
-   "title": "South Park: Joining the Panderverse",
-   "year": 2023,
+   "id": 519,
+   "title": "Year of the Dragon",
+   "year": 1985,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/18IsRVfs5MkkTcqTGlUAnka6sCh.jpg",
-   "overview": "Cartman's deeply disturbing dreams portend the end of the life he knows and loves. Meanwhile, the adults in South Park are wrestling with their own life decisions, as the advent of AI is turning their world upside down.",
-   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/c8SfIgwR5mfu0c0qTBKbsvBfecJ.jpg",
+   "overview": "In New York, racist Capt. Stanley White becomes obsessed with destroying a Chinese-American drug ring run by Joey Tai, an up-and-coming young gangster as ambitious as he is ruthless. While pursuing an unauthorized investigation, White grows increasingly willing to violate police protocol, resorting to progressively violent measures -- even as his concerned wife, Connie, and his superiors beg him t",
+   "because": "Because you rated Training Day 5 stars"
   },
   {
-   "id": 513,
-   "title": "The Whole Nine Yards",
-   "year": 2000,
+   "id": 520,
+   "title": "Crown Vic",
+   "year": 2019,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/rDV7ntPLY0ZDBT722Odsi80nFrn.jpg",
-   "overview": "After a mobster agrees to cooperate with an FBI investigation in order to stay out of prison, he's relocated by the authorities to a life of suburban anonymity as part of a witness protection program. It's not long before a couple of his new neighbours figure out his true identity and come knocking to see if he'd be up for one more hit—suburban style.",
+   "poster": "https://image.tmdb.org/t/p/w342/aUFuuUMd4nMbt3pdzulnFRxbY6e.jpg",
+   "overview": "One memorable night in the life of veteran patrol officer Ray Mandel and his trainee, ambitious rookie cop Nick Holland in the LAPD's Olympic Division. With two cop killers on the loose and hunting for more targets, Mandel and Holland must contend with a city about to boil over, as well as Jack VanZandt, an unhinged rogue cop out for payback running wild in their patrol zone.",
+   "because": "Because you rated Training Day 5 stars"
+  },
+  {
+   "id": 521,
+   "title": "The Hard Way",
+   "year": 1991,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/k7RhWe8ebHGPp40DDTfFTEoL6CO.jpg",
+   "overview": "Seeking to raise his credibility as an actor and to land a role as a tough cop on a new show, Hollywood action star Nick Lang works a deal with New York City Police Capt. Brix, who by chance is one of his fans. Nick will be paired with detective Lt. John Moss and learn how to act like a real cop. But when Nick drives John crazy with questions and imitating him, he gets in the way of John's pursuit",
    "because": "Because you rated Hit Man 5 stars"
   },
   {
-   "id": 514,
-   "title": "Aziz Ansari: Nightclub Comedian",
-   "year": 2022,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/hgo2USQOTbiQR0HzwQQ7wuXSfCi.jpg",
-   "overview": "After another year of lockdowns, Aziz takes the stage to skewer pandemic life, quarantines, vaccine cards, celebrity side-gigs, smartphones and more.",
-   "because": "Because you rated Bo Burnham: Inside 5 stars"
-  },
-  {
-   "id": 333,
-   "title": "Apocalypse Z: New World",
+   "id": 337,
+   "title": "Battle Through the Heavens: The Battle of Two Emperors",
    "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
-   "overview": "The Canary Islands have become Europe’s last refuge following the outbreak of the TSJ virus. When a special mission sets out for the mainland in search of vital supplies, Roberto joins the team with questionable intentions. The dangerous operation turns into a desperate race for survival, and Roberto and his companions find themselves caught between hordes of infected and divided loyalties.",
+   "poster": "https://image.tmdb.org/t/p/w342/uEyFP5Z0IyQDLzzoOGRthambK7o.jpg",
+   "overview": "High above Canaan Academy, the Soul Clan and the Sky Mansion Alliance stand locked in a tense standoff over the legendary Ancient Emperor Tou She. Using the ancient jade, Hun Tiandi unseals the emperor's hidden cave, igniting a fierce battle for the ultimate opportunity to ascend to godhood. With the aid of the Nihility Devouring Flame, Hun Tiandi successfully claims the nascent Emperor Pill, whil",
    "because": "From the classics deck: have you seen it?"
   },
   {
-   "id": 15,
-   "title": "Frankenstein",
-   "year": 1931,
+   "id": 19,
+   "title": "Modern Times",
+   "year": 1936,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/mu6wHwH0IwCCaEYtpqujuPJYat1.jpg",
-   "overview": "Obsessed scientist Dr. Henry Frankenstein attempts to create life by assembling a creature from deceased body parts. Aided by his loyal misshapen assistant, Fritz, Frankenstein succeeds in animating his monster, but it flees into the countryside and begins to wreak havoc.",
+   "poster": "https://image.tmdb.org/t/p/w342/uEMekS25hwXrCJOZZ3NKMGcAFJo.jpg",
+   "overview": "A bumbling tramp desires to build a home with a young woman, yet is thwarted time and time again by his lack of experience and habit of being in the wrong place at the wrong time...",
    "because": "From the classics deck: have you seen it?"
   },
   {
-   "id": 312,
-   "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-   "year": 2025,
+   "id": 316,
+   "title": "Young Hearts",
+   "year": 2024,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
-   "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
+   "poster": "https://image.tmdb.org/t/p/w342/iGCtYxfuvXfy0BD5m6p7vKuPOxS.jpg",
+   "overview": "14-year-old Elias increasingly feels like an outsider in his village. When he meets his new neighbour of the same age, Alexander, Elias is confronted with his burgeoning sexuality.",
    "because": "From the classics deck: have you seen it?"
   }
  ],
