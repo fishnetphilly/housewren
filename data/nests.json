@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T18:00:16-05:00",
+ "generated_at": "2026-12-19T08:00:17-05:00",
  "last_check": {
-  "finished_at": "2026-12-18T18:00:16-05:00",
+  "finished_at": "2026-12-19T08:00:16-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 13
+  "new": 10
  },
  "nests": [
   {
@@ -540,6 +540,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-25T18:00:13-05:00"
+  },
+  {
+   "id": "cl:mKNdESFkuvTYxJikZXr3CC",
+   "url": "https://www.craigslist.org/view/d/philadelphia-spacious-rittenhouse/mKNdESFkuvTYxJikZXr3CC",
+   "title": "Spacious Rittenhouse Square Studio Only $695/Month",
+   "price": 695,
+   "bedrooms": null,
+   "sqft": 400,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-19T08:00:16-05:00"
   },
   {
    "id": "cl:fLhsQ13PrPi4dU5Na3R1sc",
@@ -7120,6 +7143,30 @@
    "first_seen": "2026-12-14T08:00:15-05:00"
   },
   {
+   "id": "cl:ubMqBpYaUwfz9TqYAykhL2",
+   "url": "https://www.craigslist.org/view/d/philadelphia-dauphin-st-bedroom-unit/ubMqBpYaUwfz9TqYAykhL2",
+   "title": "E Dauphin St! 1-bedroom unit truly a wonderful location!",
+   "price": 1300,
+   "bedrooms": 1,
+   "sqft": 800,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-19T08:00:16-05:00"
+  },
+  {
    "id": "cl:c5pdquL7yd4BtzktuN7MR7",
    "url": "https://www.craigslist.org/view/d/philadelphia-bedroom-7412-brackton-road/c5pdquL7yd4BtzktuN7MR7",
    "title": "$1450 2 bedroom 7412 brackton road - wirh balcony",
@@ -8155,6 +8202,30 @@
    "first_seen": "2026-12-18T18:00:15-05:00"
   },
   {
+   "id": "cl:xtKD6rdoAgQoTpayMiv5Y2",
+   "url": "https://www.craigslist.org/view/d/media-happy-home-clean-quiet-safe-room/xtKD6rdoAgQoTpayMiv5Y2",
+   "title": "Happy home- Clean quiet, safe room in a cute walkable town!",
+   "price": 525,
+   "bedrooms": 4,
+   "sqft": null,
+   "location": "Media",
+   "type": "room",
+   "area": "unclear",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-07T00:18:41-05:00"
+  },
+  {
    "id": "cl:s2KzAPkKq7HG92iuEeGYhx",
    "url": "https://www.craigslist.org/view/d/media-happy-home-clean-quiet-safe-room/s2KzAPkKq7HG92iuEeGYhx",
    "title": "Happy home- Clean quiet, safe room in a cute walkable town!",
@@ -8187,30 +8258,6 @@
    "sqft": null,
    "location": "Media",
    "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T00:18:41-05:00"
-  },
-  {
-   "id": "cl:xtKD6rdoAgQoTpayMiv5Y2",
-   "url": "https://www.craigslist.org/view/d/media-happy-home-clean-quiet-safe-room/xtKD6rdoAgQoTpayMiv5Y2",
-   "title": "Happy home- Clean quiet, safe room in a cute walkable town!",
-   "price": 600,
-   "bedrooms": 4,
-   "sqft": null,
-   "location": "Media",
-   "type": "room",
    "area": "unclear",
    "verified": false,
    "missing": [
@@ -9353,54 +9400,6 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-24T08:00:16-05:00"
-  },
-  {
-   "id": "cl:3xz1PzNmd42owrawGfnjiB",
-   "url": "https://www.craigslist.org/view/d/media-private-furnished-room-in/3xz1PzNmd42owrawGfnjiB",
-   "title": "Private Furnished Room in Historic House Near Media: Month-to-Month+",
-   "price": 1250,
-   "bedrooms": 1,
-   "sqft": 190,
-   "location": "Upper Providence, Media",
-   "type": "room",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-25T08:00:14-05:00"
-  },
-  {
-   "id": "cl:93p2kVdPnPG79bGVAGF7MY",
-   "url": "https://www.craigslist.org/view/d/media-one-bedroom-garage-apartment-for/93p2kVdPnPG79bGVAGF7MY",
-   "title": "One bedroom Garage Apartment for rent",
-   "price": 1250,
-   "bedrooms": 1,
-   "sqft": 850,
-   "location": "Rose Valley",
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-12-07T18:00:13-05:00"
   }
  ]
 }
