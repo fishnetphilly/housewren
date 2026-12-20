@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T18:00:14-05:00",
+ "generated_at": "2026-12-20T08:00:14-05:00",
  "last_check": {
-  "finished_at": "2026-12-19T18:00:14-05:00",
+  "finished_at": "2026-12-20T08:00:14-05:00",
   "outcome": "ok",
   "message": "finished",
-  "new": 12
+  "new": 16
  },
  "nests": [
   {
@@ -634,6 +634,29 @@
    "first_seen": "2026-11-20T12:22:36-05:00"
   },
   {
+   "id": "cl:sqd4teUYhoYazJjZVQMKuc",
+   "url": "https://www.craigslist.org/view/d/philadelphia-single-room-occupancy/sqd4teUYhoYazJjZVQMKuc",
+   "title": "Single Room Occupancy Newly Renovated",
+   "price": 750,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Northeast Philadelphia",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-20T08:00:14-05:00"
+  },
+  {
    "id": "cl:3tZyFvuxWgk9ZncdTpQjPc",
    "url": "https://www.craigslist.org/view/d/philadelphia-university-room-for-rent/3tZyFvuxWgk9ZncdTpQjPc",
    "title": "University room for rent",
@@ -747,6 +770,29 @@
    "odd_price": false,
    "duplicate": true,
    "first_seen": "2026-12-16T18:00:14-05:00"
+  },
+  {
+   "id": "cl:w2JQiB9bY2ctdZ79N22hMB",
+   "url": "https://www.craigslist.org/view/d/philadelphia-university-room-for-rent/w2JQiB9bY2ctdZ79N22hMB",
+   "title": "University room for rent",
+   "price": 800,
+   "bedrooms": 2,
+   "sqft": null,
+   "location": "West Philadelphia",
+   "type": "room",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-20T08:00:14-05:00"
   },
   {
    "id": "cl:6ZH355SuPQ61co8yFtx4Sd",
@@ -3693,6 +3739,29 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:HKY0AfX78RGk5rf4tG1Ymw",
+   "url": "https://www.craigslist.org/view/d/philadelphia-peridot-modern-furnished/HKY0AfX78RGk5rf4tG1Ymw",
+   "title": "$1345.00 - 1br - Peridot | Modern Furnished Private Room with TV in South Philly",
+   "price": null,
+   "bedrooms": null,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-20T08:00:14-05:00"
+  },
+  {
    "id": "cl:RBZdpfzp8RGbCtAGJ76Akg",
    "url": "https://www.craigslist.org/view/d/philadelphia-cozy-elegance-in-the-heart/RBZdpfzp8RGbCtAGJ76Akg",
    "title": "$1150.00 - 1br - Cozy Elegance in the Heart of South Philly - Quartz Suite",
@@ -3739,6 +3808,29 @@
    "first_seen": "2026-12-07T00:18:41-05:00"
   },
   {
+   "id": "cl:jhwfLPf78RGIB6Y",
+   "url": "https://www.craigslist.org/view/d/philadelphia-carnelian-fully-furnished/jhwfLPf78RGIB6Y",
+   "title": "$1295.00 - 1br - Carnelian | Fully Furnished Private Room in South Philly",
+   "price": null,
+   "bedrooms": null,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-20T08:00:14-05:00"
+  },
+  {
    "id": "cl:kKu40hn08RGu1pFPgaSRVg",
    "url": "https://www.craigslist.org/view/d/philadelphia-selenite-cozy-furnished/kKu40hn08RGu1pFPgaSRVg",
    "title": "$1295.00 - 1br - Selenite | Cozy Furnished Private Retreat in South Philly",
@@ -3783,6 +3875,29 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-12-15T08:00:18-05:00"
+  },
+  {
+   "id": "cl:rndGjvf78RGIB6Y",
+   "url": "https://www.craigslist.org/view/d/philadelphia-quartz-bright-and-cozy/rndGjvf78RGIB6Y",
+   "title": "$1150.00 - 1br - Quartz | Bright and Cozy Furnished Private Room in South Philly",
+   "price": null,
+   "bedrooms": null,
+   "sqft": null,
+   "location": null,
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom"
+   ],
+   "odd_price": false,
+   "duplicate": true,
+   "first_seen": "2026-12-20T08:00:14-05:00"
   },
   {
    "id": "cl:tFZLh2Lv8RGVOdtUrzW2CA",
@@ -4117,6 +4232,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-07T19:26:00-05:00"
+  },
+  {
+   "id": "cl:gSoTcw3LLd6E2JGfFQTqwb",
+   "url": "https://www.craigslist.org/view/d/philadelphia-gorgeous-bedroom-bath/gSoTcw3LLd6E2JGfFQTqwb",
+   "title": "Gorgeous 1 Bedroom/ 1 Bath Single-Family Home!!!",
+   "price": 510,
+   "bedrooms": 1,
+   "sqft": null,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-20T08:00:14-05:00"
   },
   {
    "id": "cl:hnPbZQAeFCiaj9PLbWXKRy",
@@ -4573,6 +4712,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-25T08:00:14-05:00"
+  },
+  {
+   "id": "cl:syzgMce2w3Bw1MEYvtG3wa",
+   "url": "https://www.craigslist.org/view/d/philadelphia-cozy-studio-apartment/syzgMce2w3Bw1MEYvtG3wa",
+   "title": "Cozy studio apartment",
+   "price": 625,
+   "bedrooms": null,
+   "sqft": 320,
+   "location": "Philadelphia",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-20T08:00:14-05:00"
   },
   {
    "id": "cl:8tR2ZVdGa1ipw2yb5m9Pse",
@@ -5125,6 +5288,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-17T16:23:59-05:00"
+  },
+  {
+   "id": "cl:qkvRHJ4qLdpycavukaMajX",
+   "url": "https://www.craigslist.org/view/d/philadelphia-charming-one-bedroom/qkvRHJ4qLdpycavukaMajX",
+   "title": "\u00f0 \u00bb **Charming One Bedroom Apartment With Bright Natural Interiors** \u00f0 \u00bb",
+   "price": 700,
+   "bedrooms": 1,
+   "sqft": 744,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-20T08:00:14-05:00"
   },
   {
    "id": "cl:qs5SHzF7H2yjgNdamEFxH5",
@@ -6709,6 +6896,30 @@
    "odd_price": false,
    "duplicate": false,
    "first_seen": "2026-11-15T21:16:55-05:00"
+  },
+  {
+   "id": "cl:kvdXgR8ZC9CW3iMXdUA5Ze",
+   "url": "https://www.craigslist.org/view/d/philadelphia-this-lovely-bedrooms-bath/kvdXgR8ZC9CW3iMXdUA5Ze",
+   "title": "\u00f0 \u00bb**This Lovely 3 Bedrooms & 1 Bath Single Family Home**\u00f0 \u00bb",
+   "price": 1035,
+   "bedrooms": 3,
+   "sqft": null,
+   "location": "Philadelphia, PA",
+   "type": "entire",
+   "area": "philadelphia",
+   "verified": false,
+   "missing": [
+    "Parking",
+    "On-site laundry",
+    "Heating",
+    "Air conditioning",
+    "Internet",
+    "No basement bedroom",
+    "Neighborhood"
+   ],
+   "odd_price": false,
+   "duplicate": false,
+   "first_seen": "2026-12-20T08:00:14-05:00"
   },
   {
    "id": "cl:jejpzkybUiFYWntHxVtcnJ",
@@ -9184,222 +9395,6 @@
    "odd_price": false,
    "duplicate": true,
    "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:h5KVUrBsWJSzoycvonw96H",
-   "url": "https://www.craigslist.org/view/d/philadelphia-great-bedroom-available/h5KVUrBsWJSzoycvonw96H",
-   "title": "Great 1 bedroom available now at 2254 Bryn Mawr ave",
-   "price": 1090,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:icvxFSSM4ESzjy24x7d6Vk",
-   "url": "https://www.craigslist.org/view/d/philadelphia-great-bedroom-available/icvxFSSM4ESzjy24x7d6Vk",
-   "title": "Great 1 bedroom available now at 2254 Bryn Mawr ave!",
-   "price": 1090,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-16T18:00:13-05:00"
-  },
-  {
-   "id": "cl:ifJC7kzU2brGJabC6K6ayy",
-   "url": "https://www.craigslist.org/view/d/philadelphia-renovated-bedroom/ifJC7kzU2brGJabC6K6ayy",
-   "title": "Renovated 1 bedroom available now at 2254 Bryn Mawr ave!",
-   "price": 1090,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": false,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:rwnzrm4ctU1ey1cTtAUvXv",
-   "url": "https://www.craigslist.org/view/d/philadelphia-great-bedroom-available/rwnzrm4ctU1ey1cTtAUvXv",
-   "title": "Great 1 bedroom available now at 2254 Bryn Mawr ave!",
-   "price": 1090,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:trTXjS3RyB1nDnWtVucQsV",
-   "url": "https://www.craigslist.org/view/d/philadelphia-great-bedroom-available/trTXjS3RyB1nDnWtVucQsV",
-   "title": "Great 1 bedroom available now at 2254 Bryn Mawr ave!",
-   "price": 1090,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:ucV7iWf5zaLkqsjujnGT6v",
-   "url": "https://www.craigslist.org/view/d/philadelphia-great-bedroom-available/ucV7iWf5zaLkqsjujnGT6v",
-   "title": "Great 1 bedroom available now at 2254 Bryn Mawr ave!",
-   "price": 1090,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-16T18:00:13-05:00"
-  },
-  {
-   "id": "cl:vFYB3YpJsSp3jJWeLMbdfS",
-   "url": "https://www.craigslist.org/view/d/philadelphia-great-bedroom-available/vFYB3YpJsSp3jJWeLMbdfS",
-   "title": "Great 1 bedroom available now at 2254 Bryn Mawr ave!",
-   "price": 1090,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:wDhgxDkxpKYEpqgj6rYiE9",
-   "url": "https://www.craigslist.org/view/d/philadelphia-great-bedroom-available/wDhgxDkxpKYEpqgj6rYiE9",
-   "title": "Great 1 bedroom available now at 2254 Bryn Mawr ave!",
-   "price": 1090,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-15T21:16:56-05:00"
-  },
-  {
-   "id": "cl:wMoLGGVhkfy1dUV4ZeZmJD",
-   "url": "https://www.craigslist.org/view/d/philadelphia-great-bedroom-available/wMoLGGVhkfy1dUV4ZeZmJD",
-   "title": "Great 1 bedroom available now at 2254 Bryn Mawr ave!",
-   "price": 1090,
-   "bedrooms": 1,
-   "sqft": null,
-   "location": null,
-   "type": "entire",
-   "area": "unclear",
-   "verified": false,
-   "missing": [
-    "Parking",
-    "On-site laundry",
-    "Heating",
-    "Air conditioning",
-    "Internet",
-    "No basement bedroom",
-    "Neighborhood"
-   ],
-   "odd_price": false,
-   "duplicate": true,
-   "first_seen": "2026-11-22T17:50:30-05:00"
   }
  ]
 }
