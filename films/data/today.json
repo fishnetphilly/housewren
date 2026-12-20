@@ -1,95 +1,95 @@
 {
- "day": "2026-12-19",
- "made_at": "2026-12-19T06:40:06-05:00",
+ "day": "2026-12-20",
+ "made_at": "2026-12-20T06:40:06-05:00",
  "films": [
   {
-   "id": 515,
-   "title": "The Substitute",
-   "year": 1996,
+   "id": 522,
+   "title": "Dave Chappelle: The Unstoppable...",
+   "year": 2025,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/7vfzvhPMNauUXrVxVOPEfpOsful.jpg",
-   "overview": "When an inner-city Miami schoolteacher gets her knee broken after standing up to the school's gang leader, her mercenary combat specialist boyfriend goes undercover as a substitute teacher to take down the punk. Soon he discovers a conspiracy of criminals at work, and must reassemble his team from his last jungle raid to stop them.",
-   "because": "Because you rated Bronson 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/534y0Pt72VEAUTV3THKpMxzCoB3.jpg",
+   "overview": "Facing a world gone sideways, comedy icon Dave Chappelle delivers bold truths and potent punchlines in this no-holds-barred special.",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
   },
   {
-   "id": 516,
-   "title": "Red Heat",
-   "year": 1988,
+   "id": 523,
+   "title": "Carrie",
+   "year": 2002,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/AoJTHXmO01EZgT0p1YTsGBEQxLj.jpg",
-   "overview": "A tough Russian policeman is forced to partner up with a cocky Chicago police detective when he is sent to Chicago to apprehend a Georgian drug lord who killed his partner and fled the country.",
-   "because": "Because you rated Training Day 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/30wtkJVv6Zjl3joUX7tmrgGJVBZ.jpg",
+   "overview": "An awkward, telekinetic teenage girl's lonely life is dominated by relentless bullying at school and an oppressive religious fanatic mother at home. When her tormentors pull a humiliating prank at the senior prom, she unleashes a horrifying chaos on everyone, leaving nothing but destruction in her wake.",
+   "because": "Because you rated Carrie 5 stars"
   },
   {
-   "id": 517,
-   "title": "The Rookie",
-   "year": 1990,
+   "id": 524,
+   "title": "Hellraiser",
+   "year": 1987,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/pr37i12Qe1gGxMBf6GTIDZvfFIT.jpg",
-   "overview": "Veteran cop Nick Pulovski is used to playing musical partners; many of the partners he's had in the past have died on the job, and often as a result of Nick's risky tactics. But the rookie who's been assigned to help Nick bust a carjacking ring is almost as hotheaded as he is … and when Nick gets kidnapped, his newbie partner is his only hope.",
-   "because": "Because you rated Bronson 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/3Z0oPHyLnk3Vx6ZMC1MiVwIrKhO.jpg",
+   "overview": "A hedonistic man finds a mysterious puzzle box that summons a group of gruesome beings known as the Cenobites. These otherworldly entities open the doors to a dominion where pain and pleasure are indivisible.",
+   "because": "Because you rated The Exorcist 4.5 stars"
   },
   {
-   "id": 518,
-   "title": "Choke",
-   "year": 2008,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/7osy71os3YLiFpNYn567koOnAKZ.jpg",
-   "overview": "A sex-addicted con-man pays for his mother's hospital bills by playing on the sympathies of those who rescue him from choking to death.",
-   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
-  },
-  {
-   "id": 519,
-   "title": "Year of the Dragon",
-   "year": 1985,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/c8SfIgwR5mfu0c0qTBKbsvBfecJ.jpg",
-   "overview": "In New York, racist Capt. Stanley White becomes obsessed with destroying a Chinese-American drug ring run by Joey Tai, an up-and-coming young gangster as ambitious as he is ruthless. While pursuing an unauthorized investigation, White grows increasingly willing to violate police protocol, resorting to progressively violent measures -- even as his concerned wife, Connie, and his superiors beg him t",
-   "because": "Because you rated Training Day 5 stars"
-  },
-  {
-   "id": 520,
-   "title": "Crown Vic",
-   "year": 2019,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/aUFuuUMd4nMbt3pdzulnFRxbY6e.jpg",
-   "overview": "One memorable night in the life of veteran patrol officer Ray Mandel and his trainee, ambitious rookie cop Nick Holland in the LAPD's Olympic Division. With two cop killers on the loose and hunting for more targets, Mandel and Holland must contend with a city about to boil over, as well as Jack VanZandt, an unhinged rogue cop out for payback running wild in their patrol zone.",
-   "because": "Because you rated Training Day 5 stars"
-  },
-  {
-   "id": 521,
-   "title": "The Hard Way",
-   "year": 1991,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/k7RhWe8ebHGPp40DDTfFTEoL6CO.jpg",
-   "overview": "Seeking to raise his credibility as an actor and to land a role as a tough cop on a new show, Hollywood action star Nick Lang works a deal with New York City Police Capt. Brix, who by chance is one of his fans. Nick will be paired with detective Lt. John Moss and learn how to act like a real cop. But when Nick drives John crazy with questions and imitating him, he gets in the way of John's pursuit",
-   "because": "Because you rated Hit Man 5 stars"
-  },
-  {
-   "id": 337,
-   "title": "Battle Through the Heavens: The Battle of Two Emperors",
-   "year": 2026,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/uEyFP5Z0IyQDLzzoOGRthambK7o.jpg",
-   "overview": "High above Canaan Academy, the Soul Clan and the Sky Mansion Alliance stand locked in a tense standoff over the legendary Ancient Emperor Tou She. Using the ancient jade, Hun Tiandi unseals the emperor's hidden cave, igniting a fierce battle for the ultimate opportunity to ascend to godhood. With the aid of the Nihility Devouring Flame, Hun Tiandi successfully claims the nascent Emperor Pill, whil",
-   "because": "From the classics deck: have you seen it?"
-  },
-  {
-   "id": 19,
-   "title": "Modern Times",
-   "year": 1936,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/uEMekS25hwXrCJOZZ3NKMGcAFJo.jpg",
-   "overview": "A bumbling tramp desires to build a home with a young woman, yet is thwarted time and time again by his lack of experience and habit of being in the wrong place at the wrong time...",
-   "because": "From the classics deck: have you seen it?"
-  },
-  {
-   "id": 316,
-   "title": "Young Hearts",
+   "id": 525,
+   "title": "Jimmy Carr: Natural Born Killer",
    "year": 2024,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/iGCtYxfuvXfy0BD5m6p7vKuPOxS.jpg",
-   "overview": "14-year-old Elias increasingly feels like an outsider in his village. When he meets his new neighbour of the same age, Alexander, Elias is confronted with his burgeoning sexuality.",
+   "poster": "https://image.tmdb.org/t/p/w342/5ntu2EZsk1HDaV7OjhZJT7OumSt.jpg",
+   "overview": "Jimmy Carr refutes the idea that you can't joke about anything these days with his edgy takes on gun control, religion, cancel culture and consent.",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
+  },
+  {
+   "id": 526,
+   "title": "Jackass Presents: Bad Grandpa",
+   "year": 2013,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/dDSMzBEaM0LYSy9Muo0zsCo77Vh.jpg",
+   "overview": "86-year-old Irving Zisman is on a journey across America with the most unlikely companion: his 8 year-old grandson, Billy.",
+   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
+  },
+  {
+   "id": 527,
+   "title": "Class of 1984",
+   "year": 1982,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/qIu9UGDLeACl7YGuAAgTFfQ0j8I.jpg",
+   "overview": "Andy is a new teacher at an inner city high school that is unlike any he has seen before. There are metal detectors at the front door and the place is basically run by a tough kid named Peter Stegman. Soon, Andy and Stegman become enemies and Stegman will stop at nothing to protect his turf and drug dealing business.",
+   "because": "Because you rated Whiplash 5 stars"
+  },
+  {
+   "id": 528,
+   "title": "Anchorman 2: The Legend Continues",
+   "year": 2013,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/BAdmxMdCqzjs6hx3KuEtnoWP8d.jpg",
+   "overview": "With the 70s behind him, San Diego's top rated newsman, Ron Burgundy, returns to take New York's first 24-hour news channel by storm.",
+   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
+  },
+  {
+   "id": 341,
+   "title": "The Mongoose",
+   "year": 2026,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
+   "overview": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
+   "because": "From the classics deck: have you seen it?"
+  },
+  {
+   "id": 23,
+   "title": "Gone with the Wind",
+   "year": 1939,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/lNz2Ow0wGCAvzckW7EOjE03KcYv.jpg",
+   "overview": "The spoiled daughter of a Georgia plantation owner conducts a tumultuous romance with a cynical profiteer during the American Civil War and Reconstruction Era.",
+   "because": "From the classics deck: have you seen it?"
+  },
+  {
+   "id": 320,
+   "title": "My Dearest Assassin",
+   "year": 2026,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/ul4dQcA68mtSx8J56N5gEcaCCtP.jpg",
+   "overview": "Hunted for her rare blood type, a caged woman vows to fight alongside the assassin she loves to protect their future when an old enemy resurfaces.",
    "because": "From the classics deck: have you seen it?"
   }
  ],
