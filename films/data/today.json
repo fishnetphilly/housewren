@@ -1,95 +1,95 @@
 {
- "day": "2026-12-21",
- "made_at": "2026-12-21T06:40:30-05:00",
+ "day": "2026-12-22",
+ "made_at": "2026-12-22T06:40:13-05:00",
  "films": [
   {
-   "id": 529,
-   "title": "Daybreak Express",
-   "year": 1957,
+   "id": 535,
+   "title": "Motherless Brooklyn",
+   "year": 2019,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/1rmVFYVga9bAgDc13sLPIbdA4Kp.jpg",
-   "overview": "Set to a classic Duke Ellington recording \"Daybreak Express\", this is a five-minute short of the soon-to-be-demolished Third Avenue elevated subway station in New York City.",
-   "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/2wm20cbkH1L8nA54Gtwfgz2hTqo.jpg",
+   "overview": "New York City, 1957. Lionel Essrog, a private detective living with Tourette syndrome, tries to solve the murder of his mentor and best friend, armed only with vague clues and the strength of his obsessive mind.",
+   "because": "Because you rated Whiplash 5 stars"
   },
   {
-   "id": 530,
-   "title": "Thursday",
-   "year": 1998,
+   "id": 536,
+   "title": "Project X",
+   "year": 2012,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/pbfBCMSzmKlAHZUDwsrtmG7GZP3.jpg",
-   "overview": "A former Los Angeles drug dealer moves far away to Texas, making a new life for himself as a married architect in the suburbs. His old crime partner unexpectedly shows up with heroin and gangster business, attracting a slew of violent unsavory characters.",
-   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/lUPDGT3lyRrq8SvWuNWG2DP64bR.jpg",
+   "overview": "Three high school seniors throw a party to make a name for themselves. As the night progresses, things spiral out of control as word of the party spreads.",
+   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
   },
   {
-   "id": 531,
-   "title": "South Central",
-   "year": 1992,
+   "id": 537,
+   "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
+   "year": 1985,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/huOFp6gtLYVGZw585fWLabQrzrL.jpg",
-   "overview": "During a 10-year sentence for murdering the leader of a rival South Central Los Angeles gang, Bobby Johnson finds religion and rehabilitation with the help of Muslim inmate Ali. Upon his release, Bobby returns home to find that his young son, Jimmie, has joined the Deuces, his old crew. Tensions rise as Bobby struggles to convince Jimmie to leave the gang that was his only family during the painfu",
-   "because": "Because you rated Bronson 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/53kxYw0G3o55yJ23K7s7KMaOyAM.jpg",
+   "overview": "A teenage boy is haunted in his dreams by deceased child murderer Freddy Krueger, who is out to possess him in order to continue his reign of terror in the real world.",
+   "because": "Because you rated The Exorcist 4.5 stars"
   },
   {
-   "id": 532,
-   "title": "Fritz the Cat",
-   "year": 1972,
+   "id": 538,
+   "title": "Sound of Metal",
+   "year": 2020,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/q0UOEBPQKZykmB1hz7yzHJNybLn.jpg",
-   "overview": "In late 1960s New York City, fed up with monotonous college life and police repression, free-spirited Fritz, an impenitent seducer and unrestrained party-animal, decides to explore the world. And just like that, as he flees NYC, heading to San Francisco, Fritz embarks on an endless adventure of illumination. Immersed in a world surrounded by drugs and sex, Fritz participates in mad orgies, brings ",
-   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/3178oOJKKPDeQ2legWQvMPpllv.jpg",
+   "overview": "Metal drummer Ruben begins to lose his hearing. When a doctor tells him his condition will worsen, he thinks his career and life is over. His girlfriend Lou checks the former addict into a rehab for the deaf hoping it will prevent a relapse and help him adapt to his new life. After being welcomed and accepted just as he is, Ruben must choose between his new normal and the life he once knew.",
+   "because": "Because you rated Whiplash 5 stars"
   },
   {
-   "id": 190,
-   "title": "Fight Club",
-   "year": 1999,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
-   "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
-   "because": "Because you rated The Double 5 stars"
-  },
-  {
-   "id": 533,
-   "title": "The Shepherd: Border Patrol",
-   "year": 2008,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/gntsO8yN1xiFp1CldoJkk0jzxh7.jpg",
-   "overview": "A Texas cop battles ex-navy seals who are trying to traffic drugs from Mexico into the USA.",
-   "because": "Because you rated Training Day 5 stars"
-  },
-  {
-   "id": 534,
-   "title": "Who Is Cletis Tout?",
+   "id": 539,
+   "title": "Not Another Teen Movie",
    "year": 2001,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/udHRTgyZa1Fh2ryrUbInDviJl6T.jpg",
-   "overview": "With a hitman’s gun aimed at him, Finch tells the story of how he broke out of jail, fell in love, and took the identity of a man wanted by the Mafia.",
-   "because": "Because you rated Hit Man 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/9ZaGxvj1mqdKVLpSloq4mzS7SK6.jpg",
+   "overview": "On a bet, a gridiron hero at John Hughes High School sets out to turn a bespectacled plain Jane into a beautiful and popular prom queen in this outrageous send-up of the teen movies of the 1980s and '90s.",
+   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
   },
   {
-   "id": 345,
-   "title": "Freaks",
-   "year": 1932,
+   "id": 540,
+   "title": "Weird Science",
+   "year": 1985,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/fX2Wxd0W9E7eVClUd8kJTfennoV.jpg",
-   "overview": "A circus' beautiful trapeze artist agrees to marry the leader of side-show performers, but his deformed friends discover she is only marrying him for his inheritance.",
-   "because": "From the classics deck: have you seen it?"
+   "poster": "https://image.tmdb.org/t/p/w342/jaEauZd2joSAKn42D83gm3S0y3F.jpg",
+   "overview": "Two unpopular teenagers, Gary and Wyatt, fail at all attempts to be accepted by their peers. Their desperation to be liked leads them to \"create\" a woman via their computer. Their living and breathing creation is a gorgeous woman, Lisa, whose purpose is to boost their confidence level by putting them into situations which require Gary and Wyatt to act like men.",
+   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
   },
   {
-   "id": 324,
-   "title": "The Odyssey",
+   "id": 541,
+   "title": "The Crush",
+   "year": 1993,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/4B0eHFjUYYZlkE1fthC29KVC4CS.jpg",
+   "overview": "A precocious and obsessive teenager develops a crush on a naive writer with harrowing consequences.",
+   "because": "Because you rated Whiplash 5 stars"
+  },
+  {
+   "id": 328,
+   "title": "Resident Evil",
    "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-   "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+   "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
    "because": "From the classics deck: have you seen it?"
   },
   {
-   "id": 349,
-   "title": "The Lady Vanishes",
-   "year": 1938,
+   "id": 332,
+   "title": "Never Surrender",
+   "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/c1t9LB76LvEARPanfEzXmkm7fwY.jpg",
-   "overview": "On a train headed for England a group of travelers is delayed by an avalanche. Holed up in a hotel in a fictional European country, young Iris befriends elderly Miss Froy. When the train resumes, Iris suffers a bout of unconsciousness and wakes to find the old woman has disappeared. The other passengers ominously deny Miss Froy ever existed, so Iris begins to investigate with another traveler and,",
+   "poster": "https://image.tmdb.org/t/p/w342/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
+   "overview": "When a deadly gang descends on his remote home, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.",
+   "because": "From the classics deck: have you seen it?"
+  },
+  {
+   "id": 14,
+   "title": "M",
+   "year": 1931,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/bTdZk3q2DWpBRnLiaaItKFWOVhI.jpg",
+   "overview": "In this classic German thriller, Hans Beckert, a serial killer who preys on children, becomes the focus of a massive Berlin police manhunt. Beckert's heinous crimes are so repellant and disruptive to city life that he is even targeted by others in the seedy underworld network. With both cops and criminals in pursuit, the murderer soon realizes that people are on his trail, sending him into a tense",
    "because": "From the classics deck: have you seen it?"
   }
  ],
