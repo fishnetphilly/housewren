@@ -1,96 +1,69 @@
 {
- "day": "2026-12-22",
- "made_at": "2026-12-22T06:40:13-05:00",
+ "day": "2026-12-23",
+ "made_at": "2026-12-23T06:40:01-05:00",
  "films": [
   {
-   "id": 535,
-   "title": "Motherless Brooklyn",
-   "year": 2019,
+   "id": 542,
+   "title": "Adam Sandler: Love You",
+   "year": 2024,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/2wm20cbkH1L8nA54Gtwfgz2hTqo.jpg",
-   "overview": "New York City, 1957. Lionel Essrog, a private detective living with Tourette syndrome, tries to solve the murder of his mentor and best friend, armed only with vague clues and the strength of his obsessive mind.",
-   "because": "Because you rated Whiplash 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/qiLCOoJoMrheVzbgrurjp57upf8.jpg",
+   "overview": "Adam Sandler hits the stage for a thrillingly unpredictable comedy special featuring songs, jokes, party-crashing dogs and plenty of love.",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
   },
   {
-   "id": 536,
-   "title": "Project X",
-   "year": 2012,
+   "id": 543,
+   "title": "Midnight Express",
+   "year": 1978,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/lUPDGT3lyRrq8SvWuNWG2DP64bR.jpg",
-   "overview": "Three high school seniors throw a party to make a name for themselves. As the night progresses, things spiral out of control as word of the party spreads.",
-   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/mIzGfVCSWmmYjLIIbA2BX3rlV56.jpg",
+   "overview": "Billy Hayes is caught attempting to smuggle drugs out of a country. The courts decide to make an example of him, sentencing him to more than 30 years in prison. Hayes has two opportunities for release: the appeals made by his lawyer, his family, and the American government, or the \"Midnight Express\".",
+   "because": "Because you rated Bronson 5 stars"
   },
   {
-   "id": 537,
-   "title": "A Nightmare on Elm Street Part 2: Freddy's Revenge",
-   "year": 1985,
+   "id": 544,
+   "title": "Out for Justice",
+   "year": 1991,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/53kxYw0G3o55yJ23K7s7KMaOyAM.jpg",
-   "overview": "A teenage boy is haunted in his dreams by deceased child murderer Freddy Krueger, who is out to possess him in order to continue his reign of terror in the real world.",
-   "because": "Because you rated The Exorcist 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/nmfM1diysOyrX4JbvwS7uOomyes.jpg",
+   "overview": "Gino Felino is an NYPD detective from Brooklyn who knows everyone and everything in his neighborhood. Killing his partner was someone's big mistake... because he's now out for justice.",
+   "because": "Because you rated Training Day 5 stars"
   },
   {
-   "id": 538,
-   "title": "Sound of Metal",
-   "year": 2020,
+   "id": 545,
+   "title": "Excalibur",
+   "year": 1981,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/3178oOJKKPDeQ2legWQvMPpllv.jpg",
-   "overview": "Metal drummer Ruben begins to lose his hearing. When a doctor tells him his condition will worsen, he thinks his career and life is over. His girlfriend Lou checks the former addict into a rehab for the deaf hoping it will prevent a relapse and help him adapt to his new life. After being welcomed and accepted just as he is, Ruben must choose between his new normal and the life he once knew.",
-   "because": "Because you rated Whiplash 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/cTWF6zkr5mUOnheowKODIijWYcN.jpg",
+   "overview": "Arthur fulfills his fate by bringing together the Knights of the Round Table at Camelot and unifying the country. However, this flawed monarch faces greater tests ahead in pursuit of love, the Holy Grail, and his nation's survival.",
+   "because": "Because you rated Conan the Barbarian 5 stars"
   },
   {
-   "id": 539,
-   "title": "Not Another Teen Movie",
-   "year": 2001,
+   "id": 546,
+   "title": "Selena Gomez: My Mind & Me",
+   "year": 2022,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/9ZaGxvj1mqdKVLpSloq4mzS7SK6.jpg",
-   "overview": "On a bet, a gridiron hero at John Hughes High School sets out to turn a bespectacled plain Jane into a beautiful and popular prom queen in this outrageous send-up of the teen movies of the 1980s and '90s.",
-   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+   "overview": "After years in the limelight, Selena Gomez achieves unimaginable stardom. But just as she reaches a new peak, an unexpected turn pulls her into darkness. This uniquely raw and intimate documentary spans her six-year journey into a new light.",
+   "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
   },
   {
-   "id": 540,
-   "title": "Weird Science",
-   "year": 1985,
+   "id": 547,
+   "title": "Coffy",
+   "year": 1973,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/jaEauZd2joSAKn42D83gm3S0y3F.jpg",
-   "overview": "Two unpopular teenagers, Gary and Wyatt, fail at all attempts to be accepted by their peers. Their desperation to be liked leads them to \"create\" a woman via their computer. Their living and breathing creation is a gorgeous woman, Lisa, whose purpose is to boost their confidence level by putting them into situations which require Gary and Wyatt to act like men.",
-   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/sN00Cvlahl6JLC2TAUBL0jZOqD3.jpg",
+   "overview": "After her younger sister gets involved in drugs and is severely injured by contaminated heroin, a nurse sets out on a mission of vengeance and vigilante justice, killing drug dealers, pimps, and mobsters who cross her path.",
+   "because": "Because you rated Training Day 5 stars"
   },
   {
-   "id": 541,
-   "title": "The Crush",
-   "year": 1993,
+   "id": 548,
+   "title": "Mr. Right",
+   "year": 2016,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/4B0eHFjUYYZlkE1fthC29KVC4CS.jpg",
-   "overview": "A precocious and obsessive teenager develops a crush on a naive writer with harrowing consequences.",
-   "because": "Because you rated Whiplash 5 stars"
-  },
-  {
-   "id": 328,
-   "title": "Resident Evil",
-   "year": 2026,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-   "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-   "because": "From the classics deck: have you seen it?"
-  },
-  {
-   "id": 332,
-   "title": "Never Surrender",
-   "year": 2026,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-   "overview": "When a deadly gang descends on his remote home, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.",
-   "because": "From the classics deck: have you seen it?"
-  },
-  {
-   "id": 14,
-   "title": "M",
-   "year": 1931,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/bTdZk3q2DWpBRnLiaaItKFWOVhI.jpg",
-   "overview": "In this classic German thriller, Hans Beckert, a serial killer who preys on children, becomes the focus of a massive Berlin police manhunt. Beckert's heinous crimes are so repellant and disruptive to city life that he is even targeted by others in the seedy underworld network. With both cops and criminals in pursuit, the murderer soon realizes that people are on his trail, sending him into a tense",
-   "because": "From the classics deck: have you seen it?"
+   "poster": "https://image.tmdb.org/t/p/w342/aSx5YUCLcSUAR4nt93aeIpZYHF6.jpg",
+   "overview": "A girl falls for the \"perfect\" guy, who happens to have a very fatal flaw: he's a hitman on the run from the crime cartels who employ him.",
+   "because": "Because you rated Hit Man 5 stars"
   }
  ],
  "received": [
