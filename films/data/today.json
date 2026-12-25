@@ -1,69 +1,69 @@
 {
- "day": "2026-12-24",
- "made_at": "2026-12-24T06:40:05-05:00",
+ "day": "2026-12-25",
+ "made_at": "2026-12-25T06:40:25-05:00",
  "films": [
   {
-   "id": 549,
-   "title": "Cobweb",
-   "year": 2023,
+   "id": 556,
+   "title": "Foxfire",
+   "year": 1996,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/cGXFosYUHYjjdKrOmA0bbjvzhKz.jpg",
-   "overview": "Eight year old Peter is plagued by a mysterious, constant tapping from inside his bedroom wall—one that his parents insist is all in his imagination. As Peter's fear intensifies, he believes that his parents could be hiding a terrible, dangerous secret and questions their trustworthiness.",
-   "because": "Because you rated Carrie 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/ywrSScJT43HerqWPlMu8nigLFzg.jpg",
+   "overview": "The story of five teenage girls who form an unlikely bond after beating up a teacher who has sexually harassed them. They build a solid friendship but their wild ways begin to get out of control.",
+   "because": "Because you rated Bronson 5 stars"
   },
   {
-   "id": 550,
-   "title": "Bugonia",
-   "year": 2025,
+   "id": 557,
+   "title": "End of Watch",
+   "year": 2012,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/rSdOua3wKMEaFWDcKAYWRjXQWOt.jpg",
-   "overview": "Two conspiracy obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
-   "because": "Because you rated Borat Subsequent Moviefilm: Delivery of Prodigious Bribe to American Regime for Make Benefit Once Glorious Nation of Kazakhstan 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/pDeVKQICkcdwwjHxGj0MeS14YJ6.jpg",
+   "overview": "Two young officers are marked for death after confiscating a small cache of money and firearms from the members of a notorious cartel during a routine traffic stop.",
+   "because": "Because you rated Training Day 5 stars"
   },
   {
-   "id": 551,
-   "title": "House of 1000 Corpses",
-   "year": 2003,
+   "id": 558,
+   "title": "A Prayer Before Dawn",
+   "year": 2018,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/29c2qgXmSREosLBevOILEuMWzQC.jpg",
-   "overview": "Two teenage couples traveling across the backwoods of Texas searching for urban legends of serial killers end up as prisoners of a bizarre and sadistic backwater family of serial killers.",
-   "because": "Because you rated The Exorcist 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/49V6hN1ypr5ryFMh8wZewaU7OoI.jpg",
+   "overview": "The amazing true story of Billy Moore, an English boxer incarcerated in Thailand’s most notorious prison. Thrown into a world of drugs and violence, he finds his best chance to escape is to fight his way out in prison Muay Thai tournaments.",
+   "because": "Because you rated Bronson 5 stars"
   },
   {
-   "id": 552,
-   "title": "Mr. Brooks",
-   "year": 2007,
+   "id": 559,
+   "title": "Stay",
+   "year": 2005,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/yYleq0qmb67Ig2ViY3hFmUOrH77.jpg",
-   "overview": "A psychological thriller about a man who is sometimes controlled by his murder-and-mayhem-loving alter ego.",
-   "because": "Because you rated Green Room 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/nrLZVP8jG0KBcabahRPp6UP7Oy2.jpg",
+   "overview": "Psychiatrist Sam Foster has a new patient, Henry Letham, who claims to be suicidal. In trying to diagnose him, Sam visits Henry's prior therapist and also finds Henry's mother -- even though Henry has said that he murdered both of his parents. As reality starts to contradict fact, Sam spirals into an unstable mental state. Then he finds a clue as to how and when Henry may try to kill himself, and ",
+   "because": "Because you rated The Double 5 stars"
   },
   {
-   "id": 553,
-   "title": "The Wrath of Becky",
-   "year": 2023,
+   "id": 560,
+   "title": "Ricky Gervais: Humanity",
+   "year": 2018,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/k9NeWFZCC7XKDdh9HK8cZBqZmHD.jpg",
-   "overview": "Two years after she escaped a violent attack on her family, 16-year-old Becky attempts to rebuild her life in the care of an older woman -- a kindred spirit named Elena. However, when a violent group known as the Noble Men break into their home, attack them and take their beloved dog, Becky must return to her old ways to protect herself and her loved ones.",
-   "because": "Because you rated Green Room 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
+   "overview": "In his first special in seven years, Ricky Gervais slings his trademark snark at celebrity, mortality and a society that takes everything personally.",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
   },
   {
-   "id": 554,
-   "title": "The Unholy",
-   "year": 2021,
+   "id": 561,
+   "title": "Highlander",
+   "year": 1986,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/bShgiEQoPnWdw4LBrYT5u18JF34.jpg",
-   "overview": "Alice is a young hearing-impaired girl who, after a supposed visitation from the Virgin Mary, is inexplicably able to hear, speak and heal the sick. As word spreads and people from near and far flock to witness her miracles, a disgraced journalist hoping to revive his career visits the small New England town to investigate. When terrifying events begin to happen all around, he starts to question i",
-   "because": "Because you rated Silent Hill 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/8Z8dptJEypuLoOQro1WugD855YE.jpg",
+   "overview": "He fought his first battle on the Scottish Highlands in 1536. He will fight his greatest battle on the streets of New York City in 1986. His name is Connor MacLeod. He is immortal.",
+   "because": "Because you rated Conan the Barbarian 5 stars"
   },
   {
-   "id": 555,
-   "title": "The Only Living Pickpocket in New York",
+   "id": 562,
+   "title": "Marty, Life Is Short",
    "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
-   "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the l",
-   "because": "Because you rated Whiplash 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/z4QdUukg4FnbcwM6qeP6ZCoQZhf.jpg",
+   "overview": "Martin Short looks back on a life fueled by joy in this documentary with classic clips, fresh interviews and star-studded, never-before-seen home movies.",
+   "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
   }
  ],
  "received": [
