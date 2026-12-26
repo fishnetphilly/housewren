@@ -1,69 +1,69 @@
 {
- "day": "2026-12-25",
- "made_at": "2026-12-25T06:40:25-05:00",
+ "day": "2026-12-26",
+ "made_at": "2026-12-26T06:40:29-05:00",
  "films": [
   {
-   "id": 556,
-   "title": "Foxfire",
-   "year": 1996,
+   "id": 111,
+   "title": "The Shining",
+   "year": 1980,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/ywrSScJT43HerqWPlMu8nigLFzg.jpg",
-   "overview": "The story of five teenage girls who form an unlikely bond after beating up a teacher who has sexually harassed them. They build a solid friendship but their wild ways begin to get out of control.",
-   "because": "Because you rated Bronson 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
+   "overview": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
+   "because": "Because you rated Carrie 5 stars"
   },
   {
-   "id": 557,
-   "title": "End of Watch",
-   "year": 2012,
+   "id": 563,
+   "title": "You're Next",
+   "year": 2013,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/pDeVKQICkcdwwjHxGj0MeS14YJ6.jpg",
-   "overview": "Two young officers are marked for death after confiscating a small cache of money and firearms from the members of a notorious cartel during a routine traffic stop.",
-   "because": "Because you rated Training Day 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/l163jakfKvchUTVTtBi0KA7ZhIc.jpg",
+   "overview": "When the Davison family comes under attack during their wedding anniversary getaway, the gang of mysterious killers soon learns that one of their victims harbors a secret talent for fighting back.",
+   "because": "Because you rated Green Room 4.5 stars"
   },
   {
-   "id": 558,
-   "title": "A Prayer Before Dawn",
-   "year": 2018,
+   "id": 564,
+   "title": "The Deliverance",
+   "year": 2024,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/49V6hN1ypr5ryFMh8wZewaU7OoI.jpg",
-   "overview": "The amazing true story of Billy Moore, an English boxer incarcerated in Thailand’s most notorious prison. Thrown into a world of drugs and violence, he finds his best chance to escape is to fight his way out in prison Muay Thai tournaments.",
-   "because": "Because you rated Bronson 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
+   "overview": "Ebony Jackson, a struggling single mother fighting her personal demons, moves her family into a new home for a fresh start. But when strange occurrences inside the home raise the suspicions of Child Protective Services and threaten to tear the family apart, Ebony soon finds herself locked in a battle for her life and the souls of her children.",
+   "because": "Because you rated Carrie 5 stars"
   },
   {
-   "id": 559,
-   "title": "Stay",
-   "year": 2005,
+   "id": 565,
+   "title": "The Believers",
+   "year": 1987,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/nrLZVP8jG0KBcabahRPp6UP7Oy2.jpg",
-   "overview": "Psychiatrist Sam Foster has a new patient, Henry Letham, who claims to be suicidal. In trying to diagnose him, Sam visits Henry's prior therapist and also finds Henry's mother -- even though Henry has said that he murdered both of his parents. As reality starts to contradict fact, Sam spirals into an unstable mental state. Then he finds a clue as to how and when Henry may try to kill himself, and ",
-   "because": "Because you rated The Double 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/wMDOgjHoDdKKj3UNZzjP8AW0wxR.jpg",
+   "overview": "Mourning the accidental death of his wife and having just moved to New York with his young son, laconic police psychologist Cal Jamison is reluctantly drawn into a series of grisly, ritualistic murders involving the immolation of two youths.",
+   "because": "Because you rated The Exorcist 4.5 stars"
   },
   {
-   "id": 560,
-   "title": "Ricky Gervais: Humanity",
-   "year": 2018,
+   "id": 566,
+   "title": "Saw V",
+   "year": 2008,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/mTGuQL74RnxHvTUmBTIAR4h2xmL.jpg",
-   "overview": "In his first special in seven years, Ricky Gervais slings his trademark snark at celebrity, mortality and a society that takes everything personally.",
-   "because": "Because you rated Bo Burnham: Inside 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/rKl79KqLXg60KFyKsLe4wSSjQ08.jpg",
+   "overview": "Following Jigsaw's grisly demise, Detective Mark Hoffman is commended as a hero, but Agent Strahm is suspicious, and delves into Hoffman's past. Meanwhile, another group of people are put through a series of gruesome tests.",
+   "because": "Because you rated Green Room 4.5 stars"
   },
   {
-   "id": 561,
-   "title": "Highlander",
-   "year": 1986,
+   "id": 567,
+   "title": "Grindhouse",
+   "year": 2007,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/8Z8dptJEypuLoOQro1WugD855YE.jpg",
-   "overview": "He fought his first battle on the Scottish Highlands in 1536. He will fight his greatest battle on the streets of New York City in 1986. His name is Connor MacLeod. He is immortal.",
-   "because": "Because you rated Conan the Barbarian 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/tvMBwJlmQTIQf5EBjHzzyE9tjcN.jpg",
+   "overview": "Grindhouse combines Robert Rodriguez's Planet Terror, a horror comedy about a group of survivors who battle zombie-like creatures, and Quentin Tarantino's Death Proof, an action thriller about a murderous stuntman who kills young women with modified vehicles. It is presented as a double feature with fictitious exploitation trailers preceding each segment.",
+   "because": "Because you rated Green Room 4.5 stars"
   },
   {
-   "id": 562,
-   "title": "Marty, Life Is Short",
-   "year": 2026,
+   "id": 568,
+   "title": "Mercy Black",
+   "year": 2019,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/z4QdUukg4FnbcwM6qeP6ZCoQZhf.jpg",
-   "overview": "Martin Short looks back on a life fueled by joy in this documentary with classic clips, fresh interviews and star-studded, never-before-seen home movies.",
-   "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/6e0eblwQS11J5ZBb5PNoigCKWGB.jpg",
+   "overview": "A woman is sent to a mental institution after stabbing her classmate in an attempt to conjure an evil spirit called, Mercy Black. Fifteen years later she's released, and must save her nephew, who has become obsessed with the phenomenon.",
+   "because": "Because you rated Silent Hill 4.5 stars"
   }
  ],
  "received": [
