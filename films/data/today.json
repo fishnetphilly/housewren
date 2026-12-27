@@ -1,69 +1,69 @@
 {
- "day": "2026-12-26",
- "made_at": "2026-12-26T06:40:29-05:00",
+ "day": "2026-12-27",
+ "made_at": "2026-12-27T06:40:24-05:00",
  "films": [
   {
-   "id": 111,
-   "title": "The Shining",
-   "year": 1980,
+   "id": 569,
+   "title": "Hooking Up",
+   "year": 2020,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/uAR0AWqhQL1hQa69UDEbb2rE5Wx.jpg",
-   "overview": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within.",
-   "because": "Because you rated Carrie 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/y5QXP7qdwtPRiZy6cQTjRoaTXuW.jpg",
+   "overview": "Bailey and Darla embark upon a misguided and mutually deceitful form of therapy, one in which they must drive across the country, re-enacting Darla's colorful history as a sex addict. As their true motivations for the road trip come to light, the unlikely pair force one another to confront their issues, discovering that there might actually be more to love than just sex.",
+   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
   },
   {
-   "id": 563,
-   "title": "You're Next",
-   "year": 2013,
+   "id": 570,
+   "title": "Undisputed II: Last Man Standing",
+   "year": 2006,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/l163jakfKvchUTVTtBi0KA7ZhIc.jpg",
-   "overview": "When the Davison family comes under attack during their wedding anniversary getaway, the gang of mysterious killers soon learns that one of their victims harbors a secret talent for fighting back.",
-   "because": "Because you rated Green Room 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/2gMCokqpIJoh6u5o06LlOZWsI3k.jpg",
+   "overview": "Heavyweight Champ George \"Iceman\" Chambers is sent to a Russian jail on trumped-up drug charges. In order to win his freedom he must fight against the jailhouse fighting champ Uri Boyka in a battle to the death. This time he is not fighting for a title, he is fighting for his life!",
+   "because": "Because you rated Bronson 5 stars"
   },
   {
-   "id": 564,
-   "title": "The Deliverance",
-   "year": 2024,
+   "id": 571,
+   "title": "Exit Wounds",
+   "year": 2001,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
-   "overview": "Ebony Jackson, a struggling single mother fighting her personal demons, moves her family into a new home for a fresh start. But when strange occurrences inside the home raise the suspicions of Child Protective Services and threaten to tear the family apart, Ebony soon finds herself locked in a battle for her life and the souls of her children.",
-   "because": "Because you rated Carrie 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/tGIJhBejmredgUZRNdteZyiahag.jpg",
+   "overview": "Maverick cop Orin Boyd always brings down the domestic terrorists he tracks, but he ruffles feathers with his unorthodox techniques -- and soon finds himself reassigned to the toughest district in Detroit. When he discovers a group of detectives secretly operating a drug ring, Boyd joins forces with an unlikely ally -- gangster Latrell Walker -- to bring down the rotten cops.",
+   "because": "Because you rated Training Day 5 stars"
   },
   {
-   "id": 565,
-   "title": "The Believers",
-   "year": 1987,
+   "id": 572,
+   "title": "Sin City",
+   "year": 2005,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/wMDOgjHoDdKKj3UNZzjP8AW0wxR.jpg",
-   "overview": "Mourning the accidental death of his wife and having just moved to New York with his young son, laconic police psychologist Cal Jamison is reluctantly drawn into a series of grisly, ritualistic murders involving the immolation of two youths.",
-   "because": "Because you rated The Exorcist 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/cByFo9vMktkRsZ6ji6FvOZggBWv.jpg",
+   "overview": "Welcome to Sin City. This town beckons to the tough, the corrupt, the brokenhearted. Some call it dark… Hard-boiled. Then there are those who call it home — Crooked cops, sexy dames, desperate vigilantes. Some are seeking revenge, others lust after redemption, and then there are those hoping for a little of both. A universe of unlikely and reluctant heroes still trying to do the right thing in a c",
+   "because": "Because you rated The Double 5 stars"
   },
   {
-   "id": 566,
-   "title": "Saw V",
-   "year": 2008,
+   "id": 573,
+   "title": "The Corruptor",
+   "year": 1999,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/rKl79KqLXg60KFyKsLe4wSSjQ08.jpg",
-   "overview": "Following Jigsaw's grisly demise, Detective Mark Hoffman is commended as a hero, but Agent Strahm is suspicious, and delves into Hoffman's past. Meanwhile, another group of people are put through a series of gruesome tests.",
-   "because": "Because you rated Green Room 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/1Eg34AuZG1jtAvdM8xGHW5jiwCF.jpg",
+   "overview": "Danny is a young cop partnered with Nick, a seasoned but ethically tainted veteran. As the two try to stop a gang war in Chinatown, Danny relies on Nick but grows increasingly uncomfortable with the way Nick gets things done.",
+   "because": "Because you rated Training Day 5 stars"
   },
   {
-   "id": 567,
-   "title": "Grindhouse",
-   "year": 2007,
+   "id": 574,
+   "title": "Deep Cover",
+   "year": 2025,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/tvMBwJlmQTIQf5EBjHzzyE9tjcN.jpg",
-   "overview": "Grindhouse combines Robert Rodriguez's Planet Terror, a horror comedy about a group of survivors who battle zombie-like creatures, and Quentin Tarantino's Death Proof, an action thriller about a murderous stuntman who kills young women with modified vehicles. It is presented as a double feature with fictitious exploitation trailers preceding each segment.",
-   "because": "Because you rated Green Room 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/1vXTHTbSQJs9r2hp4Uk08XzKwPp.jpg",
+   "overview": "Kat is an improv comedy teacher beginning to question if she’s missed her shot at success. When an undercover cop offers her the role of a lifetime, she recruits two of her students to infiltrate London’s gangland by impersonating dangerous criminals.",
+   "because": "Because you rated Hit Man 5 stars"
   },
   {
-   "id": 568,
-   "title": "Mercy Black",
-   "year": 2019,
+   "id": 575,
+   "title": "Bo Burnham: Make Happy",
+   "year": 2016,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/6e0eblwQS11J5ZBb5PNoigCKWGB.jpg",
-   "overview": "A woman is sent to a mental institution after stabbing her classmate in an attempt to conjure an evil spirit called, Mercy Black. Fifteen years later she's released, and must save her nephew, who has become obsessed with the phenomenon.",
-   "because": "Because you rated Silent Hill 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/qVThhskXZZHDfj4m8jOx2CxIVIW.jpg",
+   "overview": "Combining his trademark wit and self-deprecating humor with original music, Bo Burnham offers up his unique twist on life in this stand-up special about  life, death, sexuality, hypocrisy, mental illness and Pringles cans.",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
   }
  ],
  "received": [
