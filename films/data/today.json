@@ -1,69 +1,69 @@
 {
- "day": "2026-12-28",
- "made_at": "2026-12-28T06:40:10-05:00",
+ "day": "2026-12-29",
+ "made_at": "2026-12-29T06:40:06-05:00",
  "films": [
   {
-   "id": 576,
-   "title": "Two Witches",
+   "id": 583,
+   "title": "Ricky Gervais: Armageddon",
    "year": 2023,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/a6JHz23BOfbzWxL5JsrBWQHqMuh.jpg",
-   "overview": "A matriarchal witch passes on her sinister inheritance to her grand-daughter, triggering the most horrific curses.",
-   "because": "Because you rated The Exorcist 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/i4fbnHXE7qW6AT41xv9XLekvJeZ.jpg",
+   "overview": "Ricky Gervais dishes out controversial takes on political correctness and oversensitivity in a taboo-busting comedy special about the end of humanity.",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
   },
   {
-   "id": 577,
-   "title": "Psycho Killer",
-   "year": 2026,
+   "id": 584,
+   "title": "Last Knights",
+   "year": 2015,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/5xgxxmLivJXL8aF0HdZfpx8aAIo.jpg",
-   "overview": "Following the brutal murder of her husband, a Kansas highway patrol officer sets out on a journey to track down the perpetrator. As the hunt progresses, she comes to realize the man responsible is a sadistic serial killer, and the depth of his mental depravity and his sinister agenda is more twisted than anyone could have imagined.",
-   "because": "Because you rated Green Room 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/kDDwAQHkqPy8RYQc38lFTuRw8Ro.jpg",
+   "overview": "When an evil emperor executes their leader, his band of knights – bound by duty and honour – embarks on a journey of vengeance that will not come to an end until they've destroyed their mortal foe.",
+   "because": "Because you rated Conan the Barbarian 5 stars"
   },
   {
-   "id": 578,
-   "title": "Cunk on Life",
+   "id": 585,
+   "title": "Self Reliance",
    "year": 2024,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/zZx5a595bYuNxd8TdoRflxATFML.jpg",
-   "overview": "Pioneering documentary maker Philomena Cunk returns with her most ambitious quest to date: venturing right up the universe and everything to examine life and existence in an attempt to find out the point of it all. Along the way, she interrogates experts on subjects from the big bang to biology and art to artificial intelligence. Really get to the nub of it.",
-   "because": "Because you rated Borat Subsequent Moviefilm: Delivery of Prodigious Bribe to American Regime for Make Benefit Once Glorious Nation of Kazakhstan 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/hlSWmmuuLeV1p3YcIkU59khEHLY.jpg",
+   "overview": "When a man is offered a million dollars to play a game in which hunters try to kill him, he thinks he has found the perfect loophole: they can only attack when he’s alone. His only problem is that none of his friends or family believe the game is real. Forced to seek companionship in unexpected places, he navigates the bizarre challenge with humor, paranoia, and a surprising search for connection.",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
   },
   {
-   "id": 579,
-   "title": "Play Dead",
-   "year": 2025,
+   "id": 586,
+   "title": "Spun",
+   "year": 2003,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
-   "overview": "A woman wakes up injured in a basement surrounded by corpses. To survive, she pretends to be dead while a grotesque ritual unfolds in the house above.",
-   "because": "Because you rated The Exorcist 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/aRSDMzIYX3xuziQVJYnEtMaaVzt.jpg",
+   "overview": "Over the course of three days, Ross, a college dropout addicted to crystal-meth, encounters a variety of oddball folks – including a stripper named Nikki and her boyfriend, the local meth producer, The Cook – but all he really wants to do is hook up with his ex-girlfriend, Amy.",
+   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
   },
   {
-   "id": 580,
-   "title": "Rampage",
-   "year": 2009,
+   "id": 587,
+   "title": "Chris Rock: Selective Outrage",
+   "year": 2023,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/xZZlA5obgTrQMyAF16yqCiVxHlO.jpg",
-   "overview": "The boredom of small town life is eating Bill Williamson alive. Feeling constrained and claustrophobic in the meaningless drudgery of everyday life and helpless against overwhelming global dissolution, Bill begins a descent into madness. His shockingly violent plan will shake the very foundations of society by painting the streets red with blood.",
-   "because": "Because you rated Green Room 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/hGTJfBzS8rpNQiitbg6ZnwnD6um.jpg",
+   "overview": "Chris Rock delivers an electric stand-up set on non-racist yoga pants, spoiling his kids, the Kardashians and his thoughts on the Will Smith fiasco.",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
   },
   {
-   "id": 581,
-   "title": "No One Lives",
-   "year": 2013,
+   "id": 588,
+   "title": "Louis C.K.: Ridiculous",
+   "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/d9wDmRcQngl9Jo7Go3EU7f2W15m.jpg",
-   "overview": "A gang of ruthless highway killers kidnap a wealthy couple traveling cross country only to shockingly discover that things are not what they seem.",
-   "because": "Because you rated Green Room 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/7HDsSxJ4Vve54cNmpk7Qtmai77n.jpg",
+   "overview": "From a bee getting shot in New York City to paying strangers to take his aging father, Louis C.K. unleashes the ridiculous thoughts in his mind.",
+   "because": "Because you rated Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan 5 stars"
   },
   {
-   "id": 582,
-   "title": "Fragile",
-   "year": 2005,
+   "id": 589,
+   "title": "Husbands",
+   "year": 1970,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/s7gCOegufXiQR48IhuTsPNy0Fav.jpg",
-   "overview": "Haunted by memories of a patient's death, a nurse  takes a job at an antiquated hospital for children. Soon she learns that the kids fear a ghost that prowls the floors and will not allow anyone to leave. Amy tries to protect them and convince the other staffers of the evil that lurks there.",
-   "because": "Because you rated Silent Hill 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/482OpzSoSeAVx7KDJlWupLNIf0r.jpg",
+   "overview": "A common friend's sudden death brings three men, married with children, to reconsider their lives and ultimately leave the country together. But mindless enthusiasm for regained freedom will be short-lived.",
+   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
   }
  ],
  "received": [
