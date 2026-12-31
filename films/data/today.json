@@ -1,69 +1,69 @@
 {
- "day": "2026-12-30",
- "made_at": "2026-12-30T06:40:06-05:00",
+ "day": "2026-12-31",
+ "made_at": "2026-12-31T06:40:16-05:00",
  "films": [
   {
-   "id": 590,
-   "title": "A Nightmare on Elm Street",
-   "year": 1984,
+   "id": 597,
+   "title": "Neverwas",
+   "year": 2005,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/wGTpGGRMZmyFCcrY2YoxVTIBlli.jpg",
-   "overview": "Teenagers in a small town are dropping like flies, apparently in the grip of mass hysteria causing their suicides. A cop's daughter, Nancy Thompson, traces the cause to child molester Fred Krueger, who was burned alive by angry parents many years before. Krueger has now come back in the dreams of his killers' children, claiming their lives as his revenge. Nancy and her boyfriend, Glen, must devise",
-   "because": "Because you rated The Exorcist 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/c5iWZcsBb3bNO2AijsXyQWXl2e8.jpg",
+   "overview": "Zach Riley is a psychiatrist, who leaves a job at a prestigious university, to take up a job at the privately run mental institution, Millwood. What he doesn't reveal at the time of his appointment is that this was the very place where his novelist father, T.L. Pierson, spent many years of his life.",
+   "because": "Because you rated The Double 5 stars"
   },
   {
-   "id": 591,
-   "title": "Mortal Kombat Legends: Scorpion's Revenge",
-   "year": 2020,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/iBvo3qOPcmhlqAaJcXcQHtx2qLk.jpg",
-   "overview": "After the vicious slaughter of his family by stone-cold mercenary Sub-Zero, Hanzo Hasashi is exiled to the torturous Netherrealm. There, in exchange for his servitude to the sinister Quan Chi, he’s given a chance to avenge his family – and is resurrected as Scorpion, a lost soul bent on revenge. Back on Earthrealm, Lord Raiden gathers a team of elite warriors – Shaolin monk Liu Kang, Special Force",
-   "because": "Because you rated Conan the Barbarian 5 stars"
-  },
-  {
-   "id": 592,
-   "title": "Lockbox",
+   "id": 598,
+   "title": "Pizza Movie",
    "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/eRLuOfJyVJBN6htK6pGoVDUxkPa.jpg",
-   "overview": "A woman puts her life on the line to protect her troubled and enigmatic cousin, who has been targeted and hunted by a powerful supernatural force.",
-   "because": "Because you rated The Exorcist 4.5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/3rovbwvxJ5eQrWrQnF1VfJoPcMD.jpg",
+   "overview": "A group of college students go downstairs to their dorm lobby to get a delivery pizza. There's only one issue: They're insanely high on a homemade drug, turning their simple journey down two sets of stairs into a mind-bendingly transformative quest.",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
   },
   {
-   "id": 593,
-   "title": "Dracula Untold",
-   "year": 2014,
+   "id": 599,
+   "title": "Supersonic",
+   "year": 2016,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/bR5WxAytrI8fgoxNhaxey6bxicZ.jpg",
-   "overview": "Vlad Tepes is a great hero, but when he learns the Sultan is preparing for battle and needs to form an army of 1,000 boys, he vows to find a way to protect his family. Vlad turns to dark forces in order to get the power to destroy his enemies and agrees to go from hero to monster as he's turned into the mythological vampire, Dracula.",
-   "because": "Because you rated Conan the Barbarian 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/gMHLEKTB22J212To1gSnundcIhH.jpg",
+   "overview": "Supersonic charts the meteoric rise of Oasis from the council estates of Manchester to some of the biggest concerts of all time in just three short years.  This palpable, raw and moving film shines a light on one of the most genre and generation-defining British bands that has ever existed and features candid new interviews with Noel and Liam Gallagher, their mother, and members of the band and ro",
+   "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
   },
   {
-   "id": 594,
-   "title": "Gladiator II",
+   "id": 600,
+   "title": "Flashback",
+   "year": 1990,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/zHJbL26SdgeWbKFJVKNfEI4LJwS.jpg",
+   "overview": "A hippie radical, Huey Walker has been a fugitive for decades, accused of a crime that he may not have committed. Finally apprehended, Walker is escorted to trial by uptight 20-something FBI agent John Buckner. While the two seem to be polar opposites, it turns out that Buckner may have more in common with Walker than is initially apparent, a point that is driven home when the pair faces off again",
+   "because": "Because you rated Hit Man 5 stars"
+  },
+  {
+   "id": 601,
+   "title": "Piece by Piece",
    "year": 2024,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg",
-   "overview": "Years after witnessing the death of the revered hero Maximus at the hands of his uncle, Lucius is forced to enter the Colosseum after his home is conquered by the tyrannical Emperors who now lead Rome with an iron fist. With rage in his heart and the future of the Empire at stake, Lucius must look to his past to find strength and honor to return the glory of Rome to its people.",
-   "because": "Because you rated Conan the Barbarian 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/fmOPcP8WRvm8cok4Hz3REwD7rlJ.jpg",
+   "overview": "A unique cinematic experience that invites audiences on a vibrant journey through the life of cultural icon Pharrell Williams. Told through the lens of LEGO® animation, turn up the volume on your imagination and witness the evolution of one of music's most innovative minds.",
+   "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
   },
   {
-   "id": 595,
-   "title": "Deathstalker",
-   "year": 2025,
+   "id": 602,
+   "title": "Mexicali",
+   "year": 2026,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/nEI3DnzQC1afAjJOAizx6UX27pL.jpg",
-   "overview": "A powerful swordsman known as Deathstalker recovers a cursed amulet from a corpse-strewn battlefield. Marked by dark magic and hunted by monstrous assassins, he must face the rising evil and break the curse.",
-   "because": "Because you rated Conan the Barbarian 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
+   "overview": "A former special forces contractor is forced out of retirement as an avocado farmer in Mexico when local gangsters try to force him and his family off their farm.",
+   "because": "Because you rated Bronson 5 stars"
   },
   {
-   "id": 596,
-   "title": "Immortals",
-   "year": 2011,
+   "id": 603,
+   "title": "Dope",
+   "year": 2015,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/2oo3JspWdCHj3RClVjT4gp4u2b0.jpg",
-   "overview": "Theseus is a mortal man chosen by Zeus to lead the fight against the ruthless King Hyperion, who is on a rampage across Greece to obtain a weapon that can destroy humanity.",
-   "because": "Because you rated Conan the Barbarian 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/n6u00imN7AX2NiyWUc5kTgHXmEf.jpg",
+   "overview": "Malcolm is carefully surviving life in a tough neighborhood in Los Angeles while juggling college applications, academic interviews, and the SAT. A chance invitation to an underground party leads him into an adventure that could allow him to go from being a geek, to being dope, to ultimately being himself.",
+   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
   }
  ],
  "received": [
