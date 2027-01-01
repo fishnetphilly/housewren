@@ -1,69 +1,69 @@
 {
- "day": "2026-12-31",
- "made_at": "2026-12-31T06:40:16-05:00",
+ "day": "2027-01-01",
+ "made_at": "2027-01-01T06:40:16-05:00",
  "films": [
   {
-   "id": 597,
-   "title": "Neverwas",
-   "year": 2005,
+   "id": 604,
+   "title": "Western Stars",
+   "year": 2019,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/c5iWZcsBb3bNO2AijsXyQWXl2e8.jpg",
-   "overview": "Zach Riley is a psychiatrist, who leaves a job at a prestigious university, to take up a job at the privately run mental institution, Millwood. What he doesn't reveal at the time of his appointment is that this was the very place where his novelist father, T.L. Pierson, spent many years of his life.",
-   "because": "Because you rated The Double 5 stars"
-  },
-  {
-   "id": 598,
-   "title": "Pizza Movie",
-   "year": 2026,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/3rovbwvxJ5eQrWrQnF1VfJoPcMD.jpg",
-   "overview": "A group of college students go downstairs to their dorm lobby to get a delivery pizza. There's only one issue: They're insanely high on a homemade drug, turning their simple journey down two sets of stairs into a mind-bendingly transformative quest.",
-   "because": "Because you rated Bo Burnham: Inside 5 stars"
-  },
-  {
-   "id": 599,
-   "title": "Supersonic",
-   "year": 2016,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/gMHLEKTB22J212To1gSnundcIhH.jpg",
-   "overview": "Supersonic charts the meteoric rise of Oasis from the council estates of Manchester to some of the biggest concerts of all time in just three short years.  This palpable, raw and moving film shines a light on one of the most genre and generation-defining British bands that has ever existed and features candid new interviews with Noel and Liam Gallagher, their mother, and members of the band and ro",
+   "poster": "https://image.tmdb.org/t/p/w342/aT5lsPynkYhDgFZH48jdNLobnZY.jpg",
+   "overview": "The incomparable Bruce Springsteen performs his critically acclaimed latest album and muses on life, rock, and the American dream, in this intimate and personal concert film co-directed by Thom Zimny and Springsteen himself.",
    "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
   },
   {
-   "id": 600,
-   "title": "Flashback",
-   "year": 1990,
+   "id": 605,
+   "title": "Come See Me in the Good Light",
+   "year": 2025,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/zHJbL26SdgeWbKFJVKNfEI4LJwS.jpg",
-   "overview": "A hippie radical, Huey Walker has been a fugitive for decades, accused of a crime that he may not have committed. Finally apprehended, Walker is escorted to trial by uptight 20-something FBI agent John Buckner. While the two seem to be polar opposites, it turns out that Buckner may have more in common with Walker than is initially apparent, a point that is driven home when the pair faces off again",
-   "because": "Because you rated Hit Man 5 stars"
-  },
-  {
-   "id": 601,
-   "title": "Piece by Piece",
-   "year": 2024,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/fmOPcP8WRvm8cok4Hz3REwD7rlJ.jpg",
-   "overview": "A unique cinematic experience that invites audiences on a vibrant journey through the life of cultural icon Pharrell Williams. Told through the lens of LEGO® animation, turn up the volume on your imagination and witness the evolution of one of music's most innovative minds.",
+   "poster": "https://image.tmdb.org/t/p/w342/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+   "overview": "In an intimate and joyful story of love in the face of loss, celebrated poets Andrea Gibson and Megan Falley find strength—and unexpected hilarity—in what might be their final year together.",
    "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
   },
   {
-   "id": 602,
-   "title": "Mexicali",
-   "year": 2026,
+   "id": 606,
+   "title": "Spies in Disguise",
+   "year": 2019,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/kQbmqipH7YvmILnB0PF8faOEcUp.jpg",
-   "overview": "A former special forces contractor is forced out of retirement as an avocado farmer in Mexico when local gangsters try to force him and his family off their farm.",
-   "because": "Because you rated Bronson 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/z52xI0MnoX1rqySFJYnmBqHbXRn.jpg",
+   "overview": "Super spy Lance Sterling and scientist Walter Beckett are almost exact opposites. Lance is smooth, suave and debonair. Walter is… not. But what Walter lacks in social skills he makes up for in smarts and invention, creating the awesome gadgets Lance uses on his epic missions. But when events take an unexpected turn, Walter and Lance suddenly have to rely on each other in a whole new way.",
+   "because": "Because you rated Hoppers 4 stars"
   },
   {
-   "id": 603,
-   "title": "Dope",
+   "id": 607,
+   "title": "Threesome",
+   "year": 1994,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/vR6qwjChOV4Z9940VA9chucNpne.jpg",
+   "overview": "At a sizable public college, high-minded student Eddy is forced to room with the slovenly Stuart, but the pair strike up a surprising friendship. When attractive co-ed Alex is assigned to live with the two male students because of her gender-neutral name, a roundabout love triangle ensues. Eddy secretly yearns for Stuart, who wants Alex, but she prefers Eddy. The complex situation leads to sexual ",
+   "because": "Because you rated Shithouse 4 stars"
+  },
+  {
+   "id": 608,
+   "title": "Matchstick Men",
+   "year": 2003,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/cIWQzIoWOvx0piZM0UpiHMhzHWW.jpg",
+   "overview": "A phobic con artist and his protege are on the verge of pulling off a lucrative swindle when the con artist's teenage daughter arrives unexpectedly.",
+   "because": "Because you rated Kajillionaire 4 stars"
+  },
+  {
+   "id": 609,
+   "title": "The DUFF",
    "year": 2015,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/n6u00imN7AX2NiyWUc5kTgHXmEf.jpg",
-   "overview": "Malcolm is carefully surviving life in a tough neighborhood in Los Angeles while juggling college applications, academic interviews, and the SAT. A chance invitation to an underground party leads him into an adventure that could allow him to go from being a geek, to being dope, to ultimately being himself.",
-   "because": "Because you rated Fear and Loathing in Las Vegas 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/aHzdMSKwq9ucnP2yXl5zYIfKgGl.jpg",
+   "overview": "Bianca's universe turns upside down when she learns that her high school refers to her as a ‘DUFF' (Designated Ugly Fat Friend). Hoping to erase that label, she enlists the help of a charming jock and her favorite teacher. Together they'll face the school's mean girl and remind everyone that we are all someone's DUFF… and that's totally fine.",
+   "because": "Because you rated Clueless 4 stars"
+  },
+  {
+   "id": 610,
+   "title": "Tom and Jerry: Robin Hood and His Merry Mouse",
+   "year": 2012,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/qVFVRLNrccHdPHqrrqtKT0L6oWs.jpg",
+   "overview": "Robin Hood steals from the rich and give to the poor, and needs the help of Tom and Jerry! Your favorite daring duo aims to beloved medieval tale in a new film is all for one and one for all!",
+   "because": "Because you rated Robin Hood: Men in Tights 4 stars"
   }
  ],
  "received": [
