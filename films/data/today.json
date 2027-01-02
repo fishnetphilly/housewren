@@ -1,69 +1,69 @@
 {
- "day": "2027-01-01",
- "made_at": "2027-01-01T06:40:16-05:00",
+ "day": "2027-01-02",
+ "made_at": "2027-01-02T06:40:09-05:00",
  "films": [
   {
-   "id": 604,
-   "title": "Western Stars",
+   "id": 611,
+   "title": "Jimmy Carr: His Dark Material",
+   "year": 2021,
+   "director": null,
+   "poster": "https://image.tmdb.org/t/p/w342/i0JKuE6hyWw3bwEY3Yi7BYPh7dy.jpg",
+   "overview": "Jimmy Carr finds humor in the darkest of places in this stand-up special that features his dry, sardonic wit — and some jokes he calls \"career enders.\"",
+   "because": "Because you rated Bo Burnham: Inside 5 stars"
+  },
+  {
+   "id": 612,
+   "title": "Beats",
    "year": 2019,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/aT5lsPynkYhDgFZH48jdNLobnZY.jpg",
-   "overview": "The incomparable Bruce Springsteen performs his critically acclaimed latest album and muses on life, rock, and the American dream, in this intimate and personal concert film co-directed by Thom Zimny and Springsteen himself.",
-   "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/b8P13nIvkkizVBzd2RpegsRt5zP.jpg",
+   "overview": "An agoraphobic hip-hop prodigy and a disgraced former music manager cross paths in Chicago’s South Side and help each other face demons of their pasts.",
+   "because": "Because you rated Whiplash 5 stars"
   },
   {
-   "id": 605,
-   "title": "Come See Me in the Good Light",
-   "year": 2025,
+   "id": 613,
+   "title": "American Gangster",
+   "year": 2007,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
-   "overview": "In an intimate and joyful story of love in the face of loss, celebrated poets Andrea Gibson and Megan Falley find strength—and unexpected hilarity—in what might be their final year together.",
-   "because": "Because you rated Hi, How Are You Daniel Johnston? 5 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/sX9idXDqRUxE5ffww3n3RV5gL55.jpg",
+   "overview": "Loosely based on the criminal career of Frank Lucas, a gangster from La Grange, North Carolina, who smuggled heroin into the United States on American service planes returning from the Vietnam War, before being detained by a task force led by Newark Detective Richie Roberts.",
+   "because": "Because you rated Training Day 5 stars"
   },
   {
-   "id": 606,
-   "title": "Spies in Disguise",
-   "year": 2019,
+   "id": 614,
+   "title": "22 Jump Street",
+   "year": 2014,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/z52xI0MnoX1rqySFJYnmBqHbXRn.jpg",
-   "overview": "Super spy Lance Sterling and scientist Walter Beckett are almost exact opposites. Lance is smooth, suave and debonair. Walter is… not. But what Walter lacks in social skills he makes up for in smarts and invention, creating the awesome gadgets Lance uses on his epic missions. But when events take an unexpected turn, Walter and Lance suddenly have to rely on each other in a whole new way.",
-   "because": "Because you rated Hoppers 4 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/850chzYHYbT3IISl6Q7dbBuFP2B.jpg",
+   "overview": "After making their way through high school (twice), big changes are in store for officers Schmidt and Jenko when they go deep undercover at a local college. But when Jenko meets a kindred spirit on the football team, and Schmidt infiltrates the bohemian art major scene, they begin to question their partnership. Now they don't have to just crack the case - they have to figure out if they can have a",
+   "because": "Because you rated Hit Man 5 stars"
   },
   {
-   "id": 607,
-   "title": "Threesome",
-   "year": 1994,
+   "id": 615,
+   "title": "Coda",
+   "year": 2020,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/vR6qwjChOV4Z9940VA9chucNpne.jpg",
-   "overview": "At a sizable public college, high-minded student Eddy is forced to room with the slovenly Stuart, but the pair strike up a surprising friendship. When attractive co-ed Alex is assigned to live with the two male students because of her gender-neutral name, a roundabout love triangle ensues. Eddy secretly yearns for Stuart, who wants Alex, but she prefers Eddy. The complex situation leads to sexual ",
-   "because": "Because you rated Shithouse 4 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/v8w80VLACr7wz97dlGK8GvNIGbP.jpg",
+   "overview": "A famous pianist at the twilight of his career meets a free-spirited music critic who soon becomes his rock as his mental state deteriorates.",
+   "because": "Because you rated Whiplash 5 stars"
   },
   {
-   "id": 608,
-   "title": "Matchstick Men",
-   "year": 2003,
+   "id": 616,
+   "title": "In the Blood",
+   "year": 2014,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/cIWQzIoWOvx0piZM0UpiHMhzHWW.jpg",
-   "overview": "A phobic con artist and his protege are on the verge of pulling off a lucrative swindle when the con artist's teenage daughter arrives unexpectedly.",
-   "because": "Because you rated Kajillionaire 4 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/zLqmFJWiXnkhKFmx1dbsARwNWgu.jpg",
+   "overview": "When her husband goes missing during their Caribbean vacation, a woman sets off on her own to take down the men she thinks are responsible.",
+   "because": "Because you rated Bronson 5 stars"
   },
   {
-   "id": 609,
-   "title": "The DUFF",
-   "year": 2015,
+   "id": 617,
+   "title": "Heatwave",
+   "year": 2022,
    "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/aHzdMSKwq9ucnP2yXl5zYIfKgGl.jpg",
-   "overview": "Bianca's universe turns upside down when she learns that her high school refers to her as a ‘DUFF' (Designated Ugly Fat Friend). Hoping to erase that label, she enlists the help of a charming jock and her favorite teacher. Together they'll face the school's mean girl and remind everyone that we are all someone's DUFF… and that's totally fine.",
-   "because": "Because you rated Clueless 4 stars"
-  },
-  {
-   "id": 610,
-   "title": "Tom and Jerry: Robin Hood and His Merry Mouse",
-   "year": 2012,
-   "director": null,
-   "poster": "https://image.tmdb.org/t/p/w342/qVFVRLNrccHdPHqrrqtKT0L6oWs.jpg",
-   "overview": "Robin Hood steals from the rich and give to the poor, and needs the help of Tom and Jerry! Your favorite daring duo aims to beloved medieval tale in a new film is all for one and one for all!",
-   "because": "Because you rated Robin Hood: Men in Tights 4 stars"
+   "poster": "https://image.tmdb.org/t/p/w342/rtbZAMcriHlHmB24GhBRlLa29dA.jpg",
+   "overview": "A woman's life takes an unexpected turn when she falls for her boss's wife. She must soon defend herself as she becomes entangled in a web of malice.",
+   "because": "Because you rated The Double 5 stars"
   }
  ],
  "received": [
